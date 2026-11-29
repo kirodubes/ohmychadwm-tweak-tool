@@ -194,6 +194,8 @@ then the Kiro default from `/etc/skel`. The cursor size is the exception: GTK 3 
   var is set, so an Apply that only rewrites the line (Style Dark) left the window light until the restart was added.
 - **Light/dark = `gtk_interface_color_scheme`, not `gtk_application_prefer_dark_theme`.** adw-gtk3(-dark) is one
   stylesheet with `@media (prefers-color-scheme: dark)`; prefer-dark from settings.ini leaves the scheme DEFAULT (light).
+  Setting it reloads the theme, and GTK 4.24 unregisters an Arc theme's `gtk.gresource` during that reload, so the
+  window goes see-through even on a fresh start. `_pin_gresource()` registers it a second time first: never drop it.
 - **App placement** (2026-11-21) edits the `rules[]` table in place, no managed block: the shipped Gimp/Firefox
   rules are the user's to change too. It replaces or removes only *plain* rules (instance and title `NULL`) for the
   exact class; rules with an instance, a title or a tag mask other than `0`/`1 << n` are listed, marked as hand

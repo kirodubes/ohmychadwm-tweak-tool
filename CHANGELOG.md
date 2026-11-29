@@ -1,5 +1,30 @@
 # CHANGELOG
 
+## 2026.11.29
+
+### What Changed
+- **Fix: the app window went see-through (only the pictures and text over the wallpaper) with an Arc theme.** Seen
+  on the VM: Look page, Theme Arc-Dark, Style Light, Apply. The window lost its whole style, and it stayed that way
+  after a reboot. Every Arc theme (Arc, Arc-Dark, Arc-Lighter) broke, with Style Light and with Style Dark. The
+  restart after a theme change (2026.11.20) could not help, because the fresh start broke in the same way. The
+  window now keeps the Arc style.
+
+### Technical Details
+- GTK 4.24.2 reloads the theme when the app sets `gtk_interface_color_scheme` at start (it is always DEFAULT
+  before, so this happens on every start) and unregisters the theme's `gtk.gresource` while it does. The reloaded
+  `gtk.css` then fails: `Theme parser error: gtk.css:1:1-66: Failed to import: The resource at
+  "/org/gnome/arc-theme/gtk-main-dark.css" does not exist`. Reproduced outside the app with a bare
+  `Gtk.Application` that sets the scheme in `startup`: LIGHT and DARK both fail, DEFAULT does not.
+- `_pin_gresource()` registers the theme's gresource a second time (`Gio.resources_register`) just before the scheme
+  is set, so GTK's unregister leaves our copy in place. Tested on the VM: Arc-Dark + Light at start, and a live
+  switch to Arc (self-restart) both render with no parser error.
+- `_gresource_path()` split out of `_gresource_theme()` so both share the theme-dir lookup.
+
+### Files Modified
+- `usr/share/ohmychadwm-tweak-tool/ohmychadwm-tweak-tool.py`
+- `CLAUDE.md`
+- `CHANGELOG.md`
+
 ## 2026.11.28
 
 ### What Changed

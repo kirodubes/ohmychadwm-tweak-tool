@@ -38,10 +38,30 @@ _THEME_DIRS = ("~/.themes", "~/.local/share/themes", "/usr/share/themes")
 _RESTART_POLL_MS = 500
 
 
+def _gresource_path(name):
+    if not name:
+        return None
+    for d in _THEME_DIRS:
+        path = os.path.join(os.path.expanduser(d), name, "gtk-4.0", "gtk.gresource")
+        if os.path.isfile(path):
+            return path
+    return None
+
+
 def _gresource_theme(name):
     """Return True when the GTK theme keeps its GTK 4 stylesheet in a gresource (Arc, Arc-Dark, Arc-Lighter)."""
-    return bool(name) and any(os.path.isfile(os.path.join(os.path.expanduser(d), name, "gtk-4.0", "gtk.gresource"))
-                              for d in _THEME_DIRS)
+    return _gresource_path(name) is not None
+
+
+def _pin_gresource(name):
+    # GTK 4.24 reloads the theme when the colour scheme is set and unregisters the theme's gresource as it does, so
+    # the reload finds no stylesheet and the window is see-through. A second registration of our own keeps it there.
+    path = _gresource_path(name)
+    if path:
+        try:
+            Gio.resources_register(Gio.Resource.load(path))
+        except GLib.Error as e:
+            log.log_warn(f"could not load {path}: {e.message}")
 
 
 def _forced_theme():
@@ -117,6 +137,7 @@ class TweakApp(Gtk.Application):
             # GTK 4.24 drops an Arc theme's stylesheet when light/dark changes in an open window: see-through
             self._restart_soon()
             return
+        _pin_gresource(settings.props.gtk_theme_name)
         settings.props.gtk_interface_color_scheme = want
 
     def _on_theme_changed(self):
