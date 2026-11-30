@@ -186,9 +186,15 @@ def screensaver_off():
         return False
 
 
-def _width(out):
-    w, h = (int(n) for n in out.mode.split("x"))
-    return h if out.rotate in ("left", "right") else w
+def mode_size(mode, rotate="normal"):
+    """Return the (width, height) a WxH mode takes on the desktop with this rotation."""
+    w, h = (int(n) for n in mode.split("x"))
+    return (h, w) if rotate in ("left", "right") else (w, h)
+
+
+def size(out):
+    """Return the (width, height) an enabled output takes on the desktop."""
+    return mode_size(out.mode, out.rotate)
 
 
 def left_to_right(outputs):
@@ -196,38 +202,178 @@ def left_to_right(outputs):
     return [o.name for o in sorted((o for o in outputs if o.mode), key=lambda o: (o.x, o.y))]
 
 
-def plan(outputs, wanted, primary, order=None):
+# ── Arrangement geometry ─────────────────────────────────────────────────────
+# rects = {name: (x, y, w, h)} in real pixels, screens that are on. The rules follow XFCE's display dialog
+# (xfce4-settings keep_output_snapped: no overlap, every screen touches, top-left at 0,0) and Plasma's KScreen
+# (maintainSnapping: a size change moves the screens right of / below the changed one along).
+
+MAGNET = 160  # px: a lined-up edge wins over the exact drop spot within this distance (Plasma snaps within 80)
+
+def rects(outputs):
+    """Return {name: (x, y, w, h)} for the enabled outputs."""
+    return {o.name: (o.x, o.y, *size(o)) for o in outputs if o.mode}
+
+
+def normalize(layout):
+    """Return layout shifted so the left-most and top-most edges are at 0 (xrandr refuses negative positions)."""
+    if not layout:
+        return {}
+    dx = min(r[0] for r in layout.values())
+    dy = min(r[1] for r in layout.values())
+    return {name: (x - dx, y - dy, w, h) for name, (x, y, w, h) in layout.items()}
+
+
+def overlap(a0, a1, b0, b1):
+    """Return how far the spans a0..a1 and b0..b1 overlap (0 or less when they don't)."""
+    return min(a1, b1) - max(a0, b0)
+
+
+def _touch(a, b):
+    ax, ay, aw, ah = a
+    bx, by, bw, bh = b
+    if (ax + aw == bx or bx + bw == ax) and overlap(ay, ay + ah, by, by + bh) > 0:
+        return True
+    return (ay + ah == by or by + bh == ay) and overlap(ax, ax + aw, bx, bx + bw) > 0
+
+
+def aligned(layout):
+    """Return True when no screens overlap and they form one connected block (the pointer can reach every one)."""
+    names = list(layout)
+    for i, a in enumerate(names):
+        for b in names[i + 1:]:
+            ra, rb = layout[a], layout[b]
+            if (overlap(ra[0], ra[0] + ra[2], rb[0], rb[0] + rb[2]) > 0
+                    and overlap(ra[1], ra[1] + ra[3], rb[1], rb[1] + rb[3]) > 0):
+                return False
+    if len(names) < 2:
+        return True
+    seen, todo = {names[0]}, [names[0]]
+    while todo:
+        cur = todo.pop()
+        for other in names:
+            if other not in seen and _touch(layout[cur], layout[other]):
+                seen.add(other)
+                todo.append(other)
+    return len(seen) == len(names)
+
+
+def snap(layout, name, x, y):
+    """Return layout with name moved to the valid spot nearest (x, y): flush against a side of another screen,
+    with edges lined up when they are within MAGNET of each other. Unchanged when no spot is valid."""
+    _x0, _y0, w, h = layout[name]
+    spots = [(x, y, 0)]
+    for other, (ox, oy, ow, oh) in layout.items():
+        if other == name:
+            continue
+        for cx in (ox + ow, ox - w):
+            spots += [(cx, y, 0), (cx, oy, MAGNET), (cx, oy + oh - h, MAGNET)]
+        for cy in (oy + oh, oy - h):
+            spots += [(x, cy, 0), (ox, cy, MAGNET), (ox + ow - w, cy, MAGNET)]
+    spots.sort(key=lambda p: ((p[0] - x) ** 2 + (p[1] - y) ** 2) ** 0.5 - p[2])
+    for sx, sy, _bonus in spots:
+        trial = {**layout, name: (sx, sy, w, h)}
+        if aligned(trial):
+            return trial
+    return layout
+
+
+def drop(layout, name, x, y):
+    """Return the normalized layout after name was dropped with its top-left at (x, y).
+
+    Dropped across a row of screens, it is put in that row at the place its centre points to and the row closes up
+    around it, so dragging the right screen to the far left reorders the row. Anywhere else it snaps to the nearest
+    valid spot. When nothing fits, the layout stays as it was.
+    """
+    _x0, _y0, w, h = layout[name]
+    others = {k: v for k, v in layout.items() if k != name}
+    if not others:
+        return {name: (0, 0, w, h)}
+    centre_x, centre_y = x + w / 2, y + h / 2
+    row = sorted((k for k, (_ox, oy, _ow, oh) in others.items() if oy <= centre_y < oy + oh),
+                 key=lambda k: others[k][0])
+    if row:
+        idx = sum(1 for k in row if others[k][0] + others[k][2] / 2 < centre_x)
+        seq = row[:idx] + [name] + row[idx:]
+        ref_y = others[row[idx - 1] if idx > 0 else row[0]][1]
+        trial, cur = dict(others), min(others[k][0] for k in row)
+        for k in seq:
+            kw, kh = (w, h) if k == name else others[k][2:]
+            trial[k] = (cur, ref_y if k == name else others[k][1], kw, kh)
+            cur += kw
+        if aligned(trial):
+            return normalize(trial)
+    moved = snap(layout, name, x, y)
+    if moved is layout:
+        moved = snap({**remove(layout, name), name: layout[name]}, name, x, y)
+    return normalize(moved) if aligned(moved) else normalize(layout)
+
+
+def remove(layout, name):
+    """Return layout without name; the screens right of it (or below it) in its row (column) close the gap."""
+    x0, y0, w, h = layout[name]
+    out = {}
+    for k, (x, y, kw, kh) in layout.items():
+        if k == name:
+            continue
+        if x >= x0 + w and overlap(y, y + kh, y0, y0 + h) > 0:
+            x -= w
+        elif y >= y0 + h and overlap(x, x + kw, x0, x0 + w) > 0:
+            y -= h
+        out[k] = (x, y, kw, kh)
+    return normalize(out)
+
+
+def add(layout, name, w, h):
+    """Return layout with name added at the far right, top-aligned with the screen it joins."""
+    if not layout:
+        return {name: (0, 0, w, h)}
+    right = max(layout.values(), key=lambda r: r[0] + r[2])
+    return normalize({**layout, name: (right[0] + right[2], right[1], w, h)})
+
+
+def resize(layout, name, w, h):
+    """Return layout with name at size (w, h); screens right of / below its old centre move along (Plasma)."""
+    x0, y0, ow, oh = layout[name]
+    cx, cy, dw, dh = x0 + ow / 2, y0 + oh / 2, w - ow, h - oh
+    out = {}
+    for k, (x, y, kw, kh) in layout.items():
+        if k == name:
+            out[k] = (x0, y0, w, h)
+            continue
+        out[k] = (x + dw if x >= cx else x, y + dh if y >= cy else y, kw, kh)
+    if not aligned(out):
+        out = snap(out, name, x0, y0)
+    return normalize(out)
+
+
+def plan(outputs, wanted, primary, positions=None):
     """Return new [Output] with wanted {name: (mode or None, rate)} applied and primary set.
 
-    order is the wanted left-to-right list of output names. When it differs from the current order, or a width
-    changes, the enabled outputs are placed side by side again (in order, else in their current order), so they
-    never overlap; otherwise every position stays as it is.
+    positions {name: (x, y)} places the enabled outputs exactly (the Displays canvas). Without it the current
+    arrangement is kept: a screen turned off closes up, one turned on joins at the right, a size change moves the
+    screens after it along.
     """
-    new, reflow = [], False
+    layout = rects(outputs)
+    new = []
     for out in outputs:
         out = Output(**{**out.__dict__, "modes": out.modes})
         if out.name in wanted:
             mode, rate = wanted[out.name]
-            old_width = _width(out) if out.mode else None
+            was_on = out.mode is not None
             out.mode, out.rate = mode, (rate if mode else None)
-            if (_width(out) if out.mode else None) != old_width:
-                reflow = True
+            if was_on and not mode:
+                layout = remove(layout, out.name)
+            elif mode and not was_on:
+                layout = add(layout, out.name, *size(out))
+            elif mode and size(out) != layout[out.name][2:]:
+                layout = resize(layout, out.name, *size(out))
         out.primary = out.name == primary and out.mode is not None
         new.append(out)
-    enabled = [o for o in new if o.mode]
-    if order:
-        rank = {name: i for i, name in enumerate(order)}
-        wanted_order = [o.name for o in sorted(enabled, key=lambda o: (rank.get(o.name, len(rank)), o.x))]
-        if wanted_order != left_to_right(enabled):
-            reflow = True
-    else:
-        rank = None
-    if reflow:
-        x = 0
-        key = (lambda o: (rank.get(o.name, len(rank)), o.x)) if rank else (lambda o: o.x)
-        for out in sorted(enabled, key=key):
-            out.x, out.y = x, 0
-            x += _width(out)
+    if positions:
+        layout = normalize({n: (*positions.get(n, r[:2]), *r[2:]) for n, r in layout.items()})
+    for out in new:
+        if out.mode and out.name in layout:
+            out.x, out.y = layout[out.name][:2]
     return new
 
 
@@ -332,8 +478,8 @@ def _run(script):
     return proc.returncode == 0, proc.stderr.strip()
 
 
-def switch(wanted, primary, order=None):
-    """Apply wanted {name: (mode or None, rate)} in order (left to right) now without saving.
+def switch(wanted, primary, positions=None):
+    """Apply wanted {name: (mode or None, rate)} at positions {name: (x, y)} now without saving.
 
     Return (ok, message, new_script, old_script).
     """
@@ -342,7 +488,7 @@ def switch(wanted, primary, order=None):
     except (OSError, subprocess.CalledProcessError) as e:
         return False, _("xrandr failed: {error}").format(error=e), None, None
     old = build_script(outputs)
-    new = build_script(plan(outputs, wanted, primary, order), parse_ids(_prop_text()))
+    new = build_script(plan(outputs, wanted, primary, positions), parse_ids(_prop_text()))
     if new is None:
         return False, _("At least one display has to stay on."), None, None
     ok, err = _run(new)

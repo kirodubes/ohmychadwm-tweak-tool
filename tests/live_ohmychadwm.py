@@ -541,6 +541,36 @@ def build_steps():
              lambda: check("Displays: original mode back", live_mode(st["out"]) == st["mode0"], ""),
              until=lambda: "saved" in last_status("ott_page_displays")[0], settle=1500))
 
+    # canvas (two or more displays on): move the left-most box one place right, try it, then Revert
+    def act_canvas():
+        dp.refresh()
+        st["order0"] = ott_display.left_to_right(ott_display.query())
+        st["answer"] = "Revert"
+        st["canvas_moved"] = bool(dp._canvas) and dp._canvas.move(st["order0"][0], "right")
+        if st["canvas_moved"]:
+            dp._on_apply(None)
+
+    def chk_canvas():
+        if not st["canvas_moved"]:
+            record("Displays: canvas reorder", "SKIP", "fewer than two displays on")
+            return
+        now = ott_display.left_to_right(ott_display.query())
+        check("Displays: a canvas move is live during the countdown", now[:2] == st["order0"][1::-1],
+              f"{st['order0']} -> {now}; screenshot {shot('display-canvas')}")
+        dialog = find_toplevel("Keep this change?")
+        btn = find_button(dialog, "Revert") if dialog else None
+        if btn:
+            btn.emit("clicked")
+
+    add(Step("display canvas move", act_canvas, chk_canvas,
+             until=lambda: not st.get("canvas_moved") or dialog_up(), settle=2500))
+    add(Step("display canvas reverted", lambda: None,
+             lambda: check("Displays: Revert puts the old order back",
+                           not st["canvas_moved"]
+                           or ott_display.left_to_right(ott_display.query()) == st["order0"], ""),
+             until=lambda: not st["canvas_moved"] or "reverted" in last_status("ott_page_displays")[0],
+             settle=1500))
+
     # ── Mouse & touchpad ─────────────────────────────────────────────────────
     ip = PAGES["Mouse & touchpad"]
 

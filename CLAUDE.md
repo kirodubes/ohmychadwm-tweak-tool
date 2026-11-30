@@ -135,9 +135,16 @@ then the Kiro default from `/etc/skel`. The cursor size is the exception: GTK 3 
   put a backup back inside a `.d` folder.
 - **Displays**: changes run now, and only **Keep** (15 s countdown, else revert) writes `~/.screenlayout/<user>.sh`,
   the file `run.sh` runs at login, in arandr's format. `--rate` is only written when it isn't the mode's default,
-  because arandr itself never writes one. When a width changes, enabled outputs are re-placed side by side.
-  The "Position N from the left" dropdowns pass `order` to `plan()`; a changed order uses the same side-by-side
-  reflow (y = 0, no stacking above/below), so a vertical layout made in arandr is flattened only when the order changes.
+  because arandr itself never writes one.
+  **Canvas (2026-11-30, replaced the "Position N from the left" menus):** `ott_arrange.Arrangement` draws numbered
+  boxes; Apply passes `canvas.positions()` to `plan(positions=…)`. All geometry is toolkit-free in `ott_display`
+  (`aligned/normalize/snap/drop/resize/remove/add`) and tested by `tests/test_display_layout.py` (run it after any
+  change there). Rules, from XFCE's `keep_output_snapped` and Plasma's `maintainSnapping`: no overlap, **one
+  connected block** (Apply refuses otherwise: chadwm can't move the pointer across a gap), top-left at 0,0 (xrandr
+  refuses negative `--pos`), a drop across a row inserts by the box centre and closes the row up, a size change moves
+  the screens right of / below the changed one along (a stack survives a mode change). The box number = Identify's
+  number = the number in front of the row, fixed while the page is open; keep all three in step. Arrow keys move the
+  selected box one place (non-mouse path; the 2026-11-30 nouveau cursor offset made the mouse useless there).
   Row labels carry the EDID model (`parse_models()` on `xrandr --prop`). Saved layouts carry `# ott-monitor <output> <EDID id>`
   lines, and every `--first-login` start runs `heal_layout()`: two GPUs get their connector names in driver load order,
   which changes between boots (riker: BenQ `HDMI-1-3` ↔ `HDMI-1-1`), so a saved screen is found again by its id. The same start runs `screensaver_off()` (`xset s off`):

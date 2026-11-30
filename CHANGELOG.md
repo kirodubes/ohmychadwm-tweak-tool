@@ -1,5 +1,48 @@
 # CHANGELOG
 
+## 2026.11.30
+
+### What Changed
+- **Displays: drag the screens into place.** With two or more displays, the page now shows them as numbered boxes
+  on a canvas, like Plasma and XFCE do. Drag a box to where that screen stands on your desk (or click it and use the
+  arrow keys), then Apply and Keep. The "Position N from the left" menus are gone: on riker with three screens
+  (2026-11-30) Erik found them hard to use ("I often do not get it"), and they could only make a single row.
+- **The number on each box is the number Identify shows on that screen**, and the settings row of each screen starts
+  with it, so you always know which screen you are moving. The rows are sorted by that number. Identify stays,
+  and **Esc now closes its cards** (Erik's wish after the riker test).
+- Screens can also be stacked above and below each other now. Every display has to touch another one; Apply says so
+  when they don't.
+- A change of resolution keeps the arrangement: the screens after the changed one move along, instead of the whole
+  layout being flattened into one row.
+
+### Technical Details
+- Geometry, toolkit-free, in `ott_display` (rects `{name: (x, y, w, h)}`): `aligned()` (no overlap, one connected
+  block), `normalize()` (top-left at 0,0, xrandr refuses negative positions), `snap()` (XFCE's
+  `keep_output_snapped` idea: candidates flush against every side of every other screen, sorted by distance, first
+  valid wins; lined-up edges get a `MAGNET` of 160 px), `drop()` (dropped across a row = inserted in that row by
+  its centre and the row closes up, else `snap()`), `resize()` (Plasma's `maintainSnapping`: screens right of /
+  below the old centre move by the size change), `remove()` / `add()`. `plan()` takes `positions` instead of
+  `order`. `size()` / `mode_size()` replace `_width()` and know the rotation.
+- New `ott_arrange.Arrangement` (Gtk.DrawingArea): scales and draws the boxes (number, model, output, Primary tag,
+  selected outline), `GestureDrag` shows the box under the pointer and calls `drop()` on release, the arrow keys
+  call `drop()` with a target one place over. Numbers are fixed while the page is open (left to right, then the
+  screens that are off), the same numbers Identify uses.
+- Plasma's and XFCE's code were read first (kscreen `kcm/output_model.cpp`, xfce4-settings
+  `dialogs/display-settings/main.c`).
+- New `tests/test_display_layout.py` (no X, no GTK): 27 checks, including riker's reorder, a stack, a refused drop
+  onto another screen, a resize and `heal()` on a stacked layout with renamed outputs (HDMI-1 → HDMI-0). The live
+  test matches the 4-value rows again (it unpacked 4 while the page had 5) and moves a box through the canvas.
+- Two new strings, translated in all 13 languages.
+
+### Files Modified
+- `usr/share/ohmychadwm-tweak-tool/ott_arrange.py` (new)
+- `usr/share/ohmychadwm-tweak-tool/ott_display.py`
+- `usr/share/ohmychadwm-tweak-tool/ott_page_displays.py`
+- `tests/test_display_layout.py` (new), `tests/live_ohmychadwm.py`
+- `po/*.po`, `po/ohmychadwm-tweak-tool.pot`, `usr/share/locale/*/LC_MESSAGES/ohmychadwm-tweak-tool.mo`
+- `CLAUDE.md`, `README.md`
+- `CHANGELOG.md`
+
 ## 2026.11.29
 
 ### What Changed
@@ -22,7 +65,7 @@
 
 ### Files Modified
 - `usr/share/ohmychadwm-tweak-tool/ohmychadwm-tweak-tool.py`
-- `CLAUDE.md`
+- `CLAUDE.md`, `README.md`
 - `CHANGELOG.md`
 
 ## 2026.11.28
@@ -168,7 +211,7 @@
 - `usr/share/ohmychadwm-tweak-tool/thumbs/*.jpg` (new)
 - `usr/share/backgrounds/ohmychadwm-tweak-tool/kiro-wallpaper.jpg` (new), `build/sync-assets.sh` (new), `up.sh`
 - `po/*.po`, `po/ohmychadwm-tweak-tool.pot`, `usr/share/locale/*/LC_MESSAGES/ohmychadwm-tweak-tool.mo`
-- `CLAUDE.md`
+- `CLAUDE.md`, `README.md`
 
 ## 2026.11.24
 
@@ -218,7 +261,7 @@
 ### Files Modified
 - `usr/share/ohmychadwm-tweak-tool/ohmychadwm-tweak-tool.py`
 - `usr/share/ohmychadwm-tweak-tool/ott_gui.py`
-- `CLAUDE.md`
+- `CLAUDE.md`, `README.md`
 
 ## 2026.11.21
 
@@ -332,7 +375,7 @@
 - `usr/share/ohmychadwm-tweak-tool/ott_search.py`
 - `usr/share/ohmychadwm-tweak-tool/ohmychadwm-tweak-tool.py`
 - `po/*.po`, `po/ohmychadwm-tweak-tool.pot`, `usr/share/locale/*/LC_MESSAGES/ohmychadwm-tweak-tool.mo`
-- `CLAUDE.md`
+- `CLAUDE.md`, `README.md`
 
 ## 2026.11.20
 

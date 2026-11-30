@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ohmychadwm-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 20:34+0100\n"
+"POT-Creation-Date: 2026-11-30 16:17+0100\n"
 "PO-Revision-Date: 2026-10-31 12:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Romanian\n"
@@ -80,43 +80,48 @@ msgstr "Vizualizator PDF"
 msgid "Mail"
 msgstr "E-mail"
 
+#: usr/share/ohmychadwm-tweak-tool/ott_arrange.py:166
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:109
+msgid "Primary"
+msgstr "Principal"
+
 #: usr/share/ohmychadwm-tweak-tool/ott_chadwm.py:226
 msgid "Compile failed:"
 msgstr "Compilarea a eșuat:"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:216
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:489
 #, python-brace-format
 msgid "xrandr failed: {error}"
 msgstr "xrandr a eșuat: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:220
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:198
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:493
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:228
 msgid "At least one display has to stay on."
 msgstr "Cel puțin un ecran trebuie să rămână pornit."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:224
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:497
 #, python-brace-format
 msgid "xrandr could not use this layout: {error}"
 msgstr "xrandr nu a putut folosi acest aranjament: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:225
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:498
 msgid "Display layout changed."
 msgstr "Aranjamentul ecranelor a fost schimbat."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:231
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:504
 msgid "There is no previous layout to go back to."
 msgstr "Nu există un aranjament anterior la care să revii."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:233
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:506
 msgid "Display layout reverted, nothing saved."
 msgstr "Aranjamentul ecranelor a fost restabilit, fără să se salveze nimic."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:233
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:506
 #, python-brace-format
 msgid "Revert failed: {error}"
 msgstr "Restabilirea a eșuat: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:251
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:524
 #, python-brace-format
 msgid "Layout kept and saved to {path}, so every login uses it."
 msgstr ""
@@ -166,7 +171,7 @@ msgstr "Tastatură"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:47
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:238
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:55
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:56
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:33
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:34
 msgid "Displays"
@@ -577,7 +582,7 @@ msgstr "Ce aplicație deschide linkurile, dosarele și fișierele (xdg-mime)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:82
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:89
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:121
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:135
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:84
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:294
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:206
@@ -717,7 +722,7 @@ msgstr ""
 msgid "Installing the new Ohmychadwm was cancelled or failed."
 msgstr "Instalarea noii versiuni Ohmychadwm a fost anulată sau a eșuat."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:57
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:58
 msgid ""
 "You are not in an Ohmychadwm session: a change shows right away, but the "
 "saved layout is only used at your Ohmychadwm logins. This desktop keeps its "
@@ -727,7 +732,7 @@ msgstr ""
 "aranjamentul salvat este folosit doar când te autentifici în Ohmychadwm. "
 "Acest desktop își păstrează propriile setări pentru ecrane."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:62
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:63
 #, python-brace-format
 msgid ""
 "Changes are used right away. Keep them within {seconds} seconds and they are "
@@ -738,48 +743,45 @@ msgstr ""
 "secunde pentru a le salva în {path} (format arandr, deci îl poți edita și cu "
 "arandr) pentru fiecare autentificare. Altfel, revine aranjamentul anterior."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:69
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:70
 #, python-brace-format
 msgid "xrandr could not read the displays: {error}"
 msgstr "xrandr nu a putut citi ecranele: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:73
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:74
 msgid "xrandr reports no connected display."
 msgstr "xrandr nu detectează niciun ecran conectat."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:82
-#, python-brace-format
-msgid "Position {number} from the left"
-msgstr "Poziția {number} de la stânga"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:88
+msgid ""
+"Drag the displays into the order they have on your desk, or click one and "
+"use the arrow keys. The numbers are the ones Identify shows."
+msgstr "Trage ecranele în ordinea în care stau pe birou sau dă clic pe unul și folosește săgețile. Numerele sunt cele pe care le arată „Identifică”."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:93
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:107
 msgid "On"
 msgstr "Pornit"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:95
-msgid "Primary"
-msgstr "Principal"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:117
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:131
 msgid "Identify"
 msgstr "Identifică"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:118
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:132
 msgid ""
 "Show each display's position, model and name on that display for a few "
 "seconds"
 msgstr ""
 "Arată pentru câteva secunde pe fiecare ecran poziția, modelul și numele lui"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:201
-msgid "Two displays have the same position: give each display its own place."
-msgstr "Două ecrane au aceeași poziție: dă fiecărui ecran locul său."
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:233
+msgid "Every display has to touch another one: drag them together first."
+msgstr "Fiecare ecran trebuie să atingă un altul: apropie-le mai întâi."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:207
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:239
 msgid "Switching…"
 msgstr "Se schimbă…"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:223
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:255
 msgid "Keep this display layout?"
 msgstr "Păstrezi acest aranjament al ecranelor?"
 
@@ -2219,6 +2221,14 @@ msgstr ""
 #: po/ohmychadwm-tweak-tool.desktop.in:10
 msgid "theme;icons;cursor;font;appearance;gtk;lxappearance;chadwm;ohmychadwm;bar;gaps;wallpaper;display;mouse;touchpad;startup;keys"
 msgstr "temă;pictograme;cursor;font;aspect;gtk;lxappearance;chadwm;ohmychadwm;bară;spații;fundal;ecran;mouse;touchpad;pornire;scurtături"
+
+#, python-brace-format
+#~ msgid "Position {number} from the left"
+#~ msgstr "Poziția {number} de la stânga"
+
+#~ msgid ""
+#~ "Two displays have the same position: give each display its own place."
+#~ msgstr "Două ecrane au aceeași poziție: dă fiecărui ecran locul său."
 
 #~ msgid "the wallpaper (kiro-atelier-wallpapers)"
 #~ msgstr "imaginea de fundal (kiro-atelier-wallpapers)"
