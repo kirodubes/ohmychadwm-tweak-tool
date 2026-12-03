@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 07:52+0100\n"
+"POT-Creation-Date: 2026-12-03 08:06+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1592,7 +1592,7 @@ msgstr ""
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:198
 msgid ""
-"A terminal window opened. The looks become usable as their parts come in."
+"A terminal window opened. The looks use each part as soon as it is installed."
 msgstr ""
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:218

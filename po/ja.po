@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ohmychadwm-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 07:52+0100\n"
+"POT-Creation-Date: 2026-12-03 08:03+0100\n"
 "PO-Revision-Date: 2026-10-31 12:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Japanese\n"
@@ -123,8 +123,7 @@ msgstr "元に戻せませんでした：{error}"
 #: usr/share/ohmychadwm-tweak-tool/ott_display.py:524
 #, python-brace-format
 msgid "Layout kept and saved to {path}, so every login uses it."
-msgstr ""
-"レイアウトを保持し、{path} に保存しました。毎回のログイン時に使用されます。"
+msgstr "レイアウトを保持し、{path} に保存しました。毎回のログイン時に使用されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:35
 msgid "best value — almost all goes to the project"
@@ -210,14 +209,8 @@ msgid "Support Kiro"
 msgstr "Kiro を支援"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:72
-msgid ""
-"Kiro and its tools are built by one person, for the community — and kept "
-"free. If the Ohmychadwm Tweak Tool saves you time, a little support keeps "
-"the work going. Thank you for being here."
-msgstr ""
-"Kiro とそのツールは、コミュニティのために一人で開発され、無料で提供されていま"
-"す。Ohmychadwm Tweak Tool が時間の節約に役立ったら、少しのご支援が開発の継続"
-"につながります。ご利用いただきありがとうございます。"
+msgid "Kiro and its tools are built by one person, for the community — and kept free. If the Ohmychadwm Tweak Tool saves you time, a little support keeps the work going. Thank you for being here."
+msgstr "Kiro とそのツールは、コミュニティのために一人で開発され、無料で提供されています。Ohmychadwm Tweak Tool が時間の節約に役立ったら、少しのご支援が開発の継続につながります。ご利用いただきありがとうございます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:90
 msgid "Close"
@@ -551,23 +544,16 @@ msgid "Terminal & file manager"
 msgstr "ターミナルとファイルマネージャー"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:45
-msgid ""
-"What the keys open. Written into ~/.config/ohmychadwm/sxhkd/sxhkdrc and used "
-"right away."
-msgstr ""
-"キーで開くアプリです。~/.config/ohmychadwm/sxhkd/sxhkdrc に書き込まれ、すぐに"
-"反映されます。"
+msgid "What the keys open. Written into ~/.config/ohmychadwm/sxhkd/sxhkdrc and used right away."
+msgstr "キーで開くアプリです。~/.config/ohmychadwm/sxhkd/sxhkdrc に書き込まれ、すぐに反映されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:49
 msgid "Terminal"
 msgstr "ターミナル"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:63
-msgid ""
-"~/.config/ohmychadwm is not set up for this user, so the keys can't be set."
-msgstr ""
-"このユーザーでは ~/.config/ohmychadwm が設定されていないため、キーを設定でき"
-"ません。"
+msgid "~/.config/ohmychadwm is not set up for this user, so the keys can't be set."
+msgstr "このユーザーでは ~/.config/ohmychadwm が設定されていないため、キーを設定できません。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:65
 msgid "File types"
@@ -646,31 +632,19 @@ msgstr "バーを自動的に隠すまでの時間"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:32
 msgid "Seconds without use before the bar hides; 0 = never"
-msgstr ""
-"操作がない状態が続いてからバーを隠すまでの秒数です。0 の場合は常に表示しま"
-"す。"
+msgstr "操作がない状態が続いてからバーを隠すまでの秒数です。0 の場合は常に表示します。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:55
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:258
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:146
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:31
-msgid ""
-"~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once "
-"first."
-msgstr ""
-"このユーザーでは ~/.config/ohmychadwm が設定されていません。先に Ohmychadwm "
-"に一度ログインしてください。"
+msgid "~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once first."
+msgstr "このユーザーでは ~/.config/ohmychadwm が設定されていません。先に Ohmychadwm に一度ログインしてください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:62
 #, python-brace-format
-msgid ""
-"Starts from what the bar theme “{theme}” sets; anything you change here "
-"stays when you pick another theme. Applying recompiles Ohmychadwm (asks your "
-"password once)."
-msgstr ""
-"バーのテーマ「{theme}」の設定値から始まります。ここで変更した設定は、別のテー"
-"マを選んでも保持されます。適用すると Ohmychadwm が再コンパイルされます（パス"
-"ワードを 1 回求められます）。"
+msgid "Starts from what the bar theme “{theme}” sets; anything you change here stays when you pick another theme. Applying recompiles Ohmychadwm (asks your password once)."
+msgstr "バーのテーマ「{theme}」の設定値から始まります。ここで変更した設定は、別のテーマを選んでも保持されます。適用すると Ohmychadwm が再コンパイルされます（パスワードを 1 回求められます）。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:83
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:81
@@ -710,8 +684,7 @@ msgstr "適用しました。次回の Ohmychadwm ログイン時に反映され
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:444
 #, python-brace-format
 msgid "Installing the new Ohmychadwm was cancelled or failed: {error}"
-msgstr ""
-"新しい Ohmychadwm のインストールがキャンセルされたか、失敗しました：{error}"
+msgstr "新しい Ohmychadwm のインストールがキャンセルされたか、失敗しました：{error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:166
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:445
@@ -719,25 +692,13 @@ msgid "Installing the new Ohmychadwm was cancelled or failed."
 msgstr "新しい Ohmychadwm のインストールがキャンセルされたか、失敗しました。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:58
-msgid ""
-"You are not in an Ohmychadwm session: a change shows right away, but the "
-"saved layout is only used at your Ohmychadwm logins. This desktop keeps its "
-"own display settings."
-msgstr ""
-"Ohmychadwm のセッションではありません。変更はすぐに反映されますが、保存したレ"
-"イアウトは Ohmychadwm にログインしたときだけ使われます。このデスクトップでは"
-"独自のディスプレイ設定が使われます。"
+msgid "You are not in an Ohmychadwm session: a change shows right away, but the saved layout is only used at your Ohmychadwm logins. This desktop keeps its own display settings."
+msgstr "Ohmychadwm のセッションではありません。変更はすぐに反映されますが、保存したレイアウトは Ohmychadwm にログインしたときだけ使われます。このデスクトップでは独自のディスプレイ設定が使われます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:63
 #, python-brace-format
-msgid ""
-"Changes are used right away. Keep them within {seconds} seconds and they are "
-"saved to {path} (arandr format, so arandr can edit it too) for every login, "
-"otherwise the old layout comes back."
-msgstr ""
-"変更はすぐに反映されます。{seconds} 秒以内に保持を選ぶと、{path} に保存され、"
-"毎回のログイン時に使われます（arandr 形式のため、arandr でも編集できます）。"
-"そうしないと、以前のレイアウトに戻ります。"
+msgid "Changes are used right away. Keep them within {seconds} seconds and they are saved to {path} (arandr format, so arandr can edit it too) for every login, otherwise the old layout comes back."
+msgstr "変更はすぐに反映されます。{seconds} 秒以内に保持を選ぶと、{path} に保存され、毎回のログイン時に使われます（arandr 形式のため、arandr でも編集できます）。そうしないと、以前のレイアウトに戻ります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:70
 #, python-brace-format
@@ -749,12 +710,8 @@ msgid "xrandr reports no connected display."
 msgstr "xrandr によると、接続されたディスプレイはありません。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:88
-msgid ""
-"Drag the displays into the order they have on your desk, or click one and "
-"use the arrow keys. The numbers are the ones Identify shows."
-msgstr ""
-"ディスプレイを机の上と同じ順番にドラッグするか、1 つをクリックして矢印キーで"
-"動かしてください。番号は「識別」で表示される番号と同じです。"
+msgid "Drag the displays into the order they have on your desk, or click one and use the arrow keys. The numbers are the ones Identify shows."
+msgstr "ディスプレイを机の上と同じ順番にドラッグするか、1 つをクリックして矢印キーで動かしてください。番号は「識別」で表示される番号と同じです。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:107
 msgid "On"
@@ -765,16 +722,12 @@ msgid "Identify"
 msgstr "識別"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:132
-msgid ""
-"Show each display's position, model and name on that display for a few "
-"seconds"
+msgid "Show each display's position, model and name on that display for a few seconds"
 msgstr "各ディスプレイに、その位置・モデル・名前を数秒間表示します"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:236
 msgid "Every display has to touch another one: drag them together first."
-msgstr ""
-"すべてのディスプレイが別のディスプレイに接している必要があります。先に寄せて"
-"ください。"
+msgstr "すべてのディスプレイが別のディスプレイに接している必要があります。先に寄せてください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:242
 msgid "Switching…"
@@ -838,19 +791,12 @@ msgstr "タッチパッド"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:62
 #, python-brace-format
-msgid ""
-"Changes are used right away. Save keeps them for every login ({path}, asks "
-"your password once)."
-msgstr ""
-"変更はすぐに反映されます。保存すると毎回のログイン時に使われます（{path} に保"
-"存。パスワードを 1 回求められます）。"
+msgid "Changes are used right away. Save keeps them for every login ({path}, asks your password once)."
+msgstr "変更はすぐに反映されます。保存すると毎回のログイン時に使われます（{path} に保存。パスワードを 1 回求められます）。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:66
-msgid ""
-"No mouse or touchpad was found through xinput (is xorg-xinput installed?)."
-msgstr ""
-"xinput でマウスまたはタッチパッドが見つかりませんでした（xorg-xinput がインス"
-"トールされていますか？）。"
+msgid "No mouse or touchpad was found through xinput (is xorg-xinput installed?)."
+msgstr "xinput でマウスまたはタッチパッドが見つかりませんでした（xorg-xinput がインストールされていますか？）。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:96
 msgid "Defaults"
@@ -897,12 +843,8 @@ msgstr "キー配列"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:50
 #, python-brace-format
-msgid ""
-"Pick the layout you type with. Add a second one to switch between them with "
-"{keys}."
-msgstr ""
-"入力に使うキー配列を選んでください。2 つ目を追加すると {keys} で切り替えられ"
-"ます。"
+msgid "Pick the layout you type with. Add a second one to switch between them with {keys}."
+msgstr "入力に使うキー配列を選んでください。2 つ目を追加すると {keys} で切り替えられます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:55
 msgid "First layout"
@@ -921,14 +863,8 @@ msgid "Workspace keys"
 msgstr "ワークスペースキー"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:63
-msgid ""
-"The keys Ohmychadwm listens for to switch workspaces. AZERTY keyboards have "
-"no plain number keys, so they need their own set. Changing it rebuilds "
-"Ohmychadwm."
-msgstr ""
-"Ohmychadwm がワークスペースの切り替えに使うキーです。AZERTY キーボードには直"
-"接の数字キーがないため、専用のセットが必要です。変更すると Ohmychadwm を再コ"
-"ンパイルします。"
+msgid "The keys Ohmychadwm listens for to switch workspaces. AZERTY keyboards have no plain number keys, so they need their own set. Changing it rebuilds Ohmychadwm."
+msgstr "Ohmychadwm がワークスペースの切り替えに使うキーです。AZERTY キーボードには直接の数字キーがないため、専用のセットが必要です。変更すると Ohmychadwm を再コンパイルします。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:66
 msgid "QWERTY (US / world)"
@@ -939,12 +875,8 @@ msgid "AZERTY (Belgian / French)"
 msgstr "AZERTY（ベルギー / フランス）"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:130
-msgid ""
-"Your first layout and the workspace keys don't match: the workspace keys may "
-"not work."
-msgstr ""
-"1 番目のレイアウトとワークスペースキーが一致していません。ワークスペースキー"
-"が動作しない可能性があります。"
+msgid "Your first layout and the workspace keys don't match: the workspace keys may not work."
+msgstr "1 番目のレイアウトとワークスペースキーが一致していません。ワークスペースキーが動作しない可能性があります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:139
 #, python-brace-format
@@ -967,20 +899,12 @@ msgid "Saved, but switching this session failed: {error}"
 msgstr "保存しましたが、このセッションでの切り替えに失敗しました: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:28
-msgid ""
-"You are not in an Ohmychadwm session: these are Ohmychadwm's keys, not the "
-"ones of the desktop you are in now."
-msgstr ""
-"Ohmychadwm のセッションではありません。これは Ohmychadwm のキーであり、現在の"
-"デスクトップのキーではありません。"
+msgid "You are not in an Ohmychadwm session: these are Ohmychadwm's keys, not the ones of the desktop you are in now."
+msgstr "Ohmychadwm のセッションではありません。これは Ohmychadwm のキーであり、現在のデスクトップのキーではありません。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:30
-msgid ""
-"From ~/.config/ohmychadwm/sxhkd/sxhkdrc and the keys of ~/.config/ohmychadwm/"
-"chadwm/config.def.h, as they are now."
-msgstr ""
-"現在の ~/.config/ohmychadwm/sxhkd/sxhkdrc と ~/.config/ohmychadwm/chadwm/"
-"config.def.h のキー設定です。"
+msgid "From ~/.config/ohmychadwm/sxhkd/sxhkdrc and the keys of ~/.config/ohmychadwm/chadwm/config.def.h, as they are now."
+msgstr "現在の ~/.config/ohmychadwm/sxhkd/sxhkdrc と ~/.config/ohmychadwm/chadwm/config.def.h のキー設定です。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:34
 msgid "Search keys or actions"
@@ -1028,14 +952,8 @@ msgid "Applications"
 msgstr "アプリケーション"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:173
-msgid ""
-"Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your "
-"desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor "
-"and font."
-msgstr ""
-"Thunar とすべての GTK 2、3、4 アプリで使われます。すべてのデスクトップで共有"
-"され、Xfce4、Ohmychadwm などでも同じテーマ、アイコン、カーソル、フォントが使"
-"われます。"
+msgid "Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor and font."
+msgstr "Thunar とすべての GTK 2、3、4 アプリで使われます。すべてのデスクトップで共有され、Xfce4、Ohmychadwm などでも同じテーマ、アイコン、カーソル、フォントが使われます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:188
 msgid "Theme"
@@ -1046,24 +964,16 @@ msgid "Force this theme on every app (system-wide)"
 msgstr "すべてのアプリにこのテーマを強制（システム全体）"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:193
-msgid ""
-"Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; "
-"shows after re-login."
-msgstr ""
-"Kiro に付属する設定として GTK_THEME を /etc/environment に設定します。パス"
-"ワードが必要です。再ログイン後に反映されます。"
+msgid "Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; shows after re-login."
+msgstr "Kiro に付属する設定として GTK_THEME を /etc/environment に設定します。パスワードが必要です。再ログイン後に反映されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:204
 msgid "Also use this cursor on the login screen and as the system default"
 msgstr "ログイン画面とシステムの既定にもこのカーソルを使う"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:207
-msgid ""
-"Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs "
-"your password."
-msgstr ""
-"/usr/share/icons/default と SDDM の CursorTheme / CursorSize を設定します。パ"
-"スワードが必要です。"
+msgid "Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs your password."
+msgstr "/usr/share/icons/default と SDDM の CursorTheme / CursorSize を設定します。パスワードが必要です。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:217
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
@@ -1109,12 +1019,8 @@ msgid "Ohmychadwm bar"
 msgstr "Ohmychadwm のバー"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:264
-msgid ""
-"Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks "
-"your password once)."
-msgstr ""
-"上部のバーの色とフォントです。変更すると Ohmychadwm が再コンパイルされます"
-"（パスワードを 1 回求められます）。"
+msgid "Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks your password once)."
+msgstr "上部のバーの色とフォントです。変更すると Ohmychadwm が再コンパイルされます（パスワードを 1 回求められます）。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:274
 msgid "Also use the font above for the bar"
@@ -1126,41 +1032,27 @@ msgstr "Kiro の既定に戻す"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:309
 msgid "This theme has no GTK 4 version — GTK 4 apps will look like Adwaita."
-msgstr ""
-"このテーマには GTK 4 版がありません。GTK 4 アプリは Adwaita の外観になりま"
-"す。"
+msgstr "このテーマには GTK 4 版がありません。GTK 4 アプリは Adwaita の外観になります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:313
 #, python-brace-format
-msgid ""
-"“{name}” has no dark version, so most apps stay light. Pick a dark theme "
-"above."
-msgstr ""
-"「{name}」にはダーク版がないため、ほとんどのアプリはライトのままです。上で"
-"ダークテーマを選択してください。"
+msgid "“{name}” has no dark version, so most apps stay light. Pick a dark theme above."
+msgstr "「{name}」にはダーク版がないため、ほとんどのアプリはライトのままです。上でダークテーマを選択してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:314
 #, python-brace-format
-msgid ""
-"“{name}” has no light version, so most apps stay dark. Pick a light theme "
-"above."
-msgstr ""
-"「{name}」にはライト版がないため、ほとんどのアプリはダークのままです。上でラ"
-"イトテーマを選択してください。"
+msgid "“{name}” has no light version, so most apps stay dark. Pick a light theme above."
+msgstr "「{name}」にはライト版がないため、ほとんどのアプリはダークのままです。上でライトテーマを選択してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:317
 #, python-brace-format
 msgid "“{name}” is a light theme, so Style Dark changes little."
-msgstr ""
-"「{name}」はライトテーマのため、スタイルをダークにしてもほとんど変わりませ"
-"ん。"
+msgstr "「{name}」はライトテーマのため、スタイルをダークにしてもほとんど変わりません。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:318
 #, python-brace-format
 msgid "“{name}” is a dark theme, so Style Light changes little."
-msgstr ""
-"「{name}」はダークテーマのため、スタイルをライトにしてもほとんど変わりませ"
-"ん。"
+msgstr "「{name}」はダークテーマのため、スタイルをライトにしてもほとんど変わりません。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:323
 #, python-brace-format
@@ -1168,20 +1060,13 @@ msgid "Use {theme}"
 msgstr "{theme} を使用"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:341
-msgid ""
-"Without it, apps follow your personal settings — some GTK 4 / libadwaita "
-"apps may keep their own look."
-msgstr ""
-"これを使わない場合、アプリは個人設定に従います。一部の GTK 4 / libadwaita ア"
-"プリでは独自の外観が使われることがあります。"
+msgid "Without it, apps follow your personal settings — some GTK 4 / libadwaita apps may keep their own look."
+msgstr "これを使わない場合、アプリは個人設定に従います。一部の GTK 4 / libadwaita アプリでは独自の外観が使われることがあります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:366
 #, python-brace-format
-msgid ""
-"“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
-msgstr ""
-"「{family}」は Nerd Font ではないため、バーのタグアイコンが空の四角形で表示さ"
-"れることがあります。"
+msgid "“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
+msgstr "「{family}」は Nerd Font ではないため、バーのタグアイコンが空の四角形で表示されることがあります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:426
 msgid "Kiro defaults loaded for everything — press Apply to use them."
@@ -1195,19 +1080,16 @@ msgstr "一部の設定を書き込めませんでした："
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:458
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:354
 msgid "Log out and back in for the system-wide theme."
-msgstr ""
-"システム全体のテーマを反映するには、ログアウトして再ログインしてください。"
+msgstr "システム全体のテーマを反映するには、ログアウトして再ログインしてください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:460
 msgid "Applied. Restart Ohmychadwm to see the new bar."
-msgstr ""
-"適用しました。新しいバーを反映するには Ohmychadwm を再起動してください。"
+msgstr "適用しました。新しいバーを反映するには Ohmychadwm を再起動してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:463
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:361
 msgid "Applied. Press Super+Shift+R to see the new bar."
-msgstr ""
-"適用しました。新しいバーを反映するには Super+Shift+R を押してください。"
+msgstr "適用しました。新しいバーを反映するには Super+Shift+R を押してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:465
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:362
@@ -1217,9 +1099,7 @@ msgstr "適用しました。新しいバーは次回の Ohmychadwm ログイン
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:467
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:357
 msgid "Applied. Log out and back in to see the new theme everywhere."
-msgstr ""
-"適用しました。新しいテーマを全体に反映するには、ログアウトして再ログインして"
-"ください。"
+msgstr "適用しました。新しいテーマを全体に反映するには、ログアウトして再ログインしてください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:469
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:358
@@ -1324,17 +1204,8 @@ msgid "When {app} opens: {placement}"
 msgstr "{app} を開いたとき: {placement}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:150
-msgid ""
-"Choose on which screen and workspace an app opens, and whether it floats. "
-"Open windows are listed first. Saving a rule recompiles Ohmychadwm (asks "
-"your password); it takes effect the next time the app opens a window. Tick "
-"“Also start it at login” to have it open there by itself when you log in."
-msgstr ""
-"アプリを開く画面とワークスペース、フローティングにするかどうかを選びます。開"
-"いているウィンドウが先頭に表示されます。ルールを保存すると Ohmychadwm を再コ"
-"ンパイルします（パスワードを求められます）。ルールは次にアプリがウィンドウを"
-"開いたときから有効になります。「ログイン時にも起動」にチェックを入れると、ロ"
-"グインしたときにそこで自動的に開きます。"
+msgid "Choose on which screen and workspace an app opens, and whether it floats. Open windows are listed first. Saving a rule recompiles Ohmychadwm (asks your password); it takes effect the next time the app opens a window. Tick “Also start it at login” to have it open there by itself when you log in."
+msgstr "アプリを開く画面とワークスペース、フローティングにするかどうかを選びます。開いているウィンドウが先頭に表示されます。ルールを保存すると Ohmychadwm を再コンパイルします（パスワードを求められます）。ルールは次にアプリがウィンドウを開いたときから有効になります。「ログイン時にも起動」にチェックを入れると、ログインしたときにそこで自動的に開きます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:158
 msgid "Reading the open windows…"
@@ -1374,12 +1245,8 @@ msgid "Go to it when it opens"
 msgstr "開いたときにそこへ移動"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:175
-msgid ""
-"Switches to its screen and workspace when the app opens a window, so it is "
-"in front of you; also after you log in when it starts at login."
-msgstr ""
-"アプリがウィンドウを開いたときに、その画面とワークスペースに切り替えて目の前"
-"に表示します。ログイン時に起動する場合は、ログイン後にも切り替えます。"
+msgid "Switches to its screen and workspace when the app opens a window, so it is in front of you; also after you log in when it starts at login."
+msgstr "アプリがウィンドウを開いたときに、その画面とワークスペースに切り替えて目の前に表示します。ログイン時に起動する場合は、ログイン後にも切り替えます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:183
 msgid "Refresh"
@@ -1394,23 +1261,12 @@ msgid "Save rule"
 msgstr "ルールを保存"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:197
-msgid ""
-"Screens are numbered the way Ohmychadwm counts them: the primary screen is "
-"screen 1, wherever it stands, so look at left and right. Rearranging your "
-"screens on the Displays page can change the numbers."
-msgstr ""
-"画面は Ohmychadwm の数え方で番号が付きます。プライマリ画面はどこにあっても画"
-"面 1 なので、左右をよく確認してください。「ディスプレイ」ページで画面を並べ替"
-"えると番号が変わることがあります。"
+msgid "Screens are numbered the way Ohmychadwm counts them: the primary screen is screen 1, wherever it stands, so look at left and right. Rearranging your screens on the Displays page can change the numbers."
+msgstr "画面は Ohmychadwm の数え方で番号が付きます。プライマリ画面はどこにあっても画面 1 なので、左右をよく確認してください。「ディスプレイ」ページで画面を並べ替えると番号が変わることがあります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:201
-msgid ""
-"Your workspace keys don't match your keyboard layout, so “Go to it when it "
-"opens” can't switch workspaces for you. Fix it on the Keyboard page."
-msgstr ""
-"ワークスペースキーがキーボードレイアウトと一致していないため、「開いたときに"
-"そこへ移動」はワークスペースを切り替えられません。「キーボード」ページで修正"
-"してください。"
+msgid "Your workspace keys don't match your keyboard layout, so “Go to it when it opens” can't switch workspaces for you. Fix it on the Keyboard page."
+msgstr "ワークスペースキーがキーボードレイアウトと一致していないため、「開いたときにそこへ移動」はワークスペースを切り替えられません。「キーボード」ページで修正してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:213
 #, python-brace-format
@@ -1452,29 +1308,20 @@ msgstr "開いたときにそこへ移動します。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:262
 #, python-brace-format
-msgid ""
-"Starts “{command}” when you log in; it shows on the Startup apps page too."
-msgstr ""
-"ログイン時に「{command}」を起動します。「自動起動アプリ」ページにも表示されま"
-"す。"
+msgid "Starts “{command}” when you log in; it shows on the Startup apps page too."
+msgstr "ログイン時に「{command}」を起動します。「自動起動アプリ」ページにも表示されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:263
 msgid "No start command found for this app: add it on the Startup apps page."
-msgstr ""
-"このアプリの起動コマンドが見つかりません。「自動起動アプリ」ページで追加して"
-"ください。"
+msgstr "このアプリの起動コマンドが見つかりません。「自動起動アプリ」ページで追加してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:273
 msgid "No rules yet: apps open on the current screen and workspace."
 msgstr "まだルールはありません。アプリは現在の画面とワークスペースで開きます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:275
-msgid ""
-"Rules now. They move an app's window when it opens; only the ones marked "
-"“starts at login” open by themselves."
-msgstr ""
-"現在のルールです。アプリのウィンドウが開いたときに移動します。自動的に開くの"
-"は「ログイン時に起動」と表示されたものだけです。"
+msgid "Rules now. They move an app's window when it opens; only the ones marked “starts at login” open by themselves."
+msgstr "現在のルールです。アプリのウィンドウが開いたときに移動します。自動的に開くのは「ログイン時に起動」と表示されたものだけです。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:283
 #, python-brace-format
@@ -1487,9 +1334,7 @@ msgstr "編集"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:290
 msgid "Put this rule in the form below: change it, then press Save rule"
-msgstr ""
-"このルールを下のフォームに入れます。変更してから「ルールを保存」を押してくだ"
-"さい"
+msgstr "このルールを下のフォームに入れます。変更してから「ルールを保存」を押してください"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:294
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:72
@@ -1516,12 +1361,8 @@ msgstr "アプリが見つかりません。アプリを開いてから「更新
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:319
 #, python-brace-format
-msgid ""
-"Choose a screen, a workspace or floating for {name}: as it is, the rule "
-"would change nothing."
-msgstr ""
-"{name} の画面、ワークスペース、またはフローティングを選んでください。このまま"
-"ではルールは何も変更しません。"
+msgid "Choose a screen, a workspace or floating for {name}: as it is, the rule would change nothing."
+msgstr "{name} の画面、ワークスペース、またはフローティングを選んでください。このままではルールは何も変更しません。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:327
 #, python-brace-format
@@ -1535,9 +1376,7 @@ msgstr "このルールはすでにあります。"
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:348
 #, python-brace-format
 msgid "The rule for {name} is in the form: change it, then press Save rule."
-msgstr ""
-"{name} のルールをフォームに入れました。変更してから「ルールを保存」を押してく"
-"ださい。"
+msgstr "{name} のルールをフォームに入れました。変更してから「ルールを保存」を押してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:356
 #, python-brace-format
@@ -1564,9 +1403,7 @@ msgstr "このアプリは次回のログイン時に起動します。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:399
 msgid "Recompiling Ohmychadwm… then a window asks for your password."
-msgstr ""
-"Ohmychadwm を再コンパイルしています…その後、パスワードを求めるウィンドウが表"
-"示されます。"
+msgstr "Ohmychadwm を再コンパイルしています…その後、パスワードを求めるウィンドウが表示されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:414
 msgid "Restart Ohmychadwm to use it."
@@ -1581,18 +1418,13 @@ msgid "It shows at your next Ohmychadwm login."
 msgstr "次回の Ohmychadwm ログイン時に反映されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:34
-msgid ""
-"What Ohmychadwm starts when you log in (the run lines of ~/.config/"
-"ohmychadwm/scripts/run.sh). Changes show at your next login."
-msgstr ""
-"ログイン時に Ohmychadwm が起動するアプリ（~/.config/ohmychadwm/scripts/"
-"run.sh の run 行）です。変更は次回のログイン時に反映されます。"
+msgid "What Ohmychadwm starts when you log in (the run lines of ~/.config/ohmychadwm/scripts/run.sh). Changes show at your next login."
+msgstr "ログイン時に Ohmychadwm が起動するアプリ（~/.config/ohmychadwm/scripts/run.sh の run 行）です。変更は次回のログイン時に反映されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:39
 #, python-brace-format
 msgid "More than one compositor is switched on — only one should run: {names}"
-msgstr ""
-"複数のコンポジターが有効です。実行するのは 1 つだけにしてください：{names}"
+msgstr "複数のコンポジターが有効です。実行するのは 1 つだけにしてください：{names}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:50
 msgid "Command to start at login, e.g. redshift-gtk"
@@ -1614,12 +1446,8 @@ msgstr "{command}：次回のログイン時に無効になります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:86
 #, python-brace-format
-msgid ""
-"Careful: Ohmychadwm needs {program} (bar status, password prompts or "
-"notifications)."
-msgstr ""
-"注意：Ohmychadwm には {program} が必要です（バーの状態表示、パスワード入力画"
-"面、または通知）。"
+msgid "Careful: Ohmychadwm needs {program} (bar status, password prompts or notifications)."
+msgstr "注意：Ohmychadwm には {program} が必要です（バーの状態表示、パスワード入力画面、または通知）。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:97
 #, python-brace-format
@@ -1632,14 +1460,8 @@ msgid "Could not write run.sh: {error}"
 msgstr "run.sh に書き込めませんでした：{error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:95
-msgid ""
-"Click a picture to use its whole look: wallpaper, bar colours, window "
-"border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, "
-"and your password is asked once."
-msgstr ""
-"画像をクリックすると、その見た目一式を使います: 壁紙、バーの色、ウィンドウの"
-"枠、GTK テーマ、アイコン、カーソル。Ohmychadwm を再コンパイルして再起動し、パ"
-"スワードは一度だけ尋ねます。"
+msgid "Click a picture to use its whole look: wallpaper, bar colours, window border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, and your password is asked once."
+msgstr "画像をクリックすると、その見た目一式を使います: 壁紙、バーの色、ウィンドウの枠、GTK テーマ、アイコン、カーソル。Ohmychadwm を再コンパイルして再起動し、パスワードは一度だけ尋ねます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:97
 msgid "Also the login screen (SDDM): the same wallpaper and cursor"
@@ -1654,60 +1476,48 @@ msgid "This login screen theme can't show another wallpaper."
 msgstr "このログイン画面テーマは別の壁紙を表示できません。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:107
-msgid ""
-"Some parts of the looks are not installed. The looks still work: for a "
-"missing part they keep what you have now."
-msgstr ""
+msgid "Some parts of the looks are not installed. The looks still work: for a missing part they keep what you have now."
+msgstr "見た目の一部の要素がインストールされていません。見た目はそのまま使えます。足りない要素は今の設定のままになります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:109
 msgid "Install what's missing…"
-msgstr ""
+msgstr "足りないものをインストール…"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "Cursors"
 msgstr "カーソル"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "GTK and icon themes"
-msgstr "アイコンテーマ"
+msgstr "GTK テーマとアイコンテーマ"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "Wallpapers"
 msgstr "壁紙"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:155
 msgid "Install what's missing"
-msgstr ""
+msgstr "足りないものをインストール"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:160
-#, fuzzy
-msgid ""
-"Tick what to install. A terminal opens: you see every step and type your "
-"password there."
-msgstr "ターミナルを開きます。各手順が見え、パスワードはそこで入力します。"
+msgid "Tick what to install. A terminal opens: you see every step and type your password there."
+msgstr "インストールするものにチェックを入れてください。ターミナルが開き、各手順が見え、パスワードはそこで入力します。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:170
 msgid "Cancel"
-msgstr ""
+msgstr "キャンセル"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:171
 msgid "Install"
-msgstr ""
+msgstr "インストール"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:198
-#, fuzzy
-msgid ""
-"A terminal window opened. The looks become usable as their parts come in."
-msgstr ""
-"ターミナルウィンドウが開きました。壁紙のインストールが終わると見た目を使えま"
-"す。"
+msgid "A terminal window opened. The looks use each part as soon as it is installed."
+msgstr "ターミナルウィンドウが開きました。各要素はインストールされるとすぐに見た目に使われます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:218
 msgid "Installed. The looks use the new parts from now on."
-msgstr ""
+msgstr "インストールしました。これからは見た目に新しい要素が使われます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:239
 msgid "Dark, bar at the bottom."
@@ -1751,9 +1561,9 @@ msgid "Use the look “{name}”"
 msgstr "見た目「{name}」を使う"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:266
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Not installed, so yours stay: {what}"
-msgstr "未インストール: {what}"
+msgstr "未インストールのため現在のものを使います: {what}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:276
 #, python-brace-format
@@ -1774,11 +1584,8 @@ msgid "Applied. Ohmychadwm restarted with the new bar."
 msgstr "適用しました。Ohmychadwm を新しいバーで再起動しました。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:373
-msgid ""
-"Applied. Log out and back in once to see the new bar and window borders."
-msgstr ""
-"適用しました。新しいバーとウィンドウの枠を見るには、一度ログアウトしてログイ"
-"ンし直してください。"
+msgid "Applied. Log out and back in once to see the new bar and window borders."
+msgstr "適用しました。新しいバーとウィンドウの枠を見るには、一度ログアウトしてログインし直してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:28
 msgid "Updates"
@@ -1802,12 +1609,8 @@ msgid "Look again"
 msgstr "もう一度確認"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:49
-msgid ""
-"A new kernel is installed. Restart to use it; until then some devices may "
-"not work."
-msgstr ""
-"新しいカーネルがインストールされました。使うには再起動してください。それまで"
-"は一部のデバイスが動かないことがあります。"
+msgid "A new kernel is installed. Restart to use it; until then some devices may not work."
+msgstr "新しいカーネルがインストールされました。使うには再起動してください。それまでは一部のデバイスが動かないことがあります。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:57
 msgid "Kiro News"
@@ -1815,9 +1618,7 @@ msgstr "Kiro News"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:76
 msgid "Could not reach the package mirrors. Check the internet connection."
-msgstr ""
-"パッケージのミラーに接続できませんでした。インターネット接続を確認してくださ"
-"い。"
+msgstr "パッケージのミラーに接続できませんでした。インターネット接続を確認してください。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:79
 msgid "Everything is up to date."
@@ -1872,9 +1673,7 @@ msgstr "次へ（Variety）"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:86
 msgid "fill: cover the screen · scale: stretch · center · max: fit · tile"
-msgstr ""
-"fill：画面を覆う · scale：引き伸ばす · center：中央 · max：画面に合わせる · "
-"tile：タイル状"
+msgstr "fill：画面を覆う · scale：引き伸ばす · center：中央 · max：画面に合わせる · tile：タイル状"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:87
 msgid "Apply wallpaper"
@@ -1886,9 +1685,7 @@ msgstr "壁紙のフォルダーを選択"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:141
 msgid "No images here yet. Variety fills this folder while it runs."
-msgstr ""
-"ここにはまだ画像がありません。Variety の実行中にこのフォルダーへ画像が追加さ"
-"れます。"
+msgstr "ここにはまだ画像がありません。Variety の実行中にこのフォルダーへ画像が追加されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:142
 msgid "No images here yet."
@@ -1916,11 +1713,8 @@ msgid "Variety is not installed."
 msgstr "Variety がインストールされていません。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:215
-msgid ""
-"Variety started. Pick this source again in a minute to see its downloads."
-msgstr ""
-"Variety を起動しました。1 分ほどしてからこのソースを選び直すと、ダウンロード"
-"した壁紙が表示されます。"
+msgid "Variety started. Pick this source again in a minute to see its downloads."
+msgstr "Variety を起動しました。1 分ほどしてからこのソースを選び直すと、ダウンロードした壁紙が表示されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:174
 msgid "Search settings"
@@ -2199,12 +1993,8 @@ msgid "feh failed: {error}"
 msgstr "feh の実行に失敗しました：{error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_widgets.py:42
-msgid ""
-"You are not in an Ohmychadwm session: this part is for your Ohmychadwm "
-"desktop. You see it at your next Ohmychadwm login, not here."
-msgstr ""
-"Ohmychadwm のセッションではありません。この項目は Ohmychadwm デスクトップ用で"
-"す。ここではなく、次回の Ohmychadwm ログイン時に表示されます。"
+msgid "You are not in an Ohmychadwm session: this part is for your Ohmychadwm desktop. You see it at your next Ohmychadwm login, not here."
+msgstr "Ohmychadwm のセッションではありません。この項目は Ohmychadwm デスクトップ用です。ここではなく、次回の Ohmychadwm ログイン時に表示されます。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_widgets.py:134
 msgid "Keep this change?"
@@ -2230,25 +2020,15 @@ msgid "Desktop Settings"
 msgstr "デスクトップ設定"
 
 #: po/ohmychadwm-tweak-tool.desktop.in:4
-msgid ""
-"Look, bar, wallpaper, displays, mouse, startup apps, default apps and keys "
-"for Ohmychadwm"
-msgstr ""
-"Ohmychadwm の外観、バー、壁紙、ディスプレイ、マウス、自動起動アプリ、既定のア"
-"プリ、ショートカット"
+msgid "Look, bar, wallpaper, displays, mouse, startup apps, default apps and keys for Ohmychadwm"
+msgstr "Ohmychadwm の外観、バー、壁紙、ディスプレイ、マウス、自動起動アプリ、既定のアプリ、ショートカット"
 
 #: po/ohmychadwm-tweak-tool.desktop.in:10
 msgid "theme;icons;cursor;font;appearance;gtk;lxappearance;chadwm;ohmychadwm;bar;gaps;wallpaper;display;mouse;touchpad;startup;keys"
-msgstr ""
-"テーマ;アイコン;カーソル;フォント;外観;gtk;lxappearance;chadwm;ohmychadwm;"
-"バー;隙間;壁紙;ディスプレイ;マウス;タッチパッド;自動起動;ショートカット"
+msgstr "テーマ;アイコン;カーソル;フォント;外観;gtk;lxappearance;chadwm;ohmychadwm;バー;隙間;壁紙;ディスプレイ;マウス;タッチパッド;自動起動;ショートカット"
 
-#~ msgid ""
-#~ "The wallpapers are not installed: the pictures are previews and the looks "
-#~ "can't be used yet."
-#~ msgstr ""
-#~ "壁紙がインストールされていません。画像はプレビューで、見た目はまだ使えませ"
-#~ "ん。"
+#~ msgid "The wallpapers are not installed: the pictures are previews and the looks can't be used yet."
+#~ msgstr "壁紙がインストールされていません。画像はプレビューで、見た目はまだ使えません。"
 
 #~ msgid "Install the wallpapers"
 #~ msgstr "壁紙をインストール"
@@ -2260,11 +2040,8 @@ msgstr ""
 #~ msgid "Position {number} from the left"
 #~ msgstr "左から {number} 番目"
 
-#~ msgid ""
-#~ "Two displays have the same position: give each display its own place."
-#~ msgstr ""
-#~ "2 つのディスプレイが同じ位置になっています。各ディスプレイに別々の位置を指"
-#~ "定してください。"
+#~ msgid "Two displays have the same position: give each display its own place."
+#~ msgstr "2 つのディスプレイが同じ位置になっています。各ディスプレイに別々の位置を指定してください。"
 
 #~ msgid "the wallpaper (kiro-atelier-wallpapers)"
 #~ msgstr "壁紙 (kiro-atelier-wallpapers)"
@@ -2272,8 +2049,5 @@ msgstr ""
 #~ msgid "Rosé Pine Moon"
 #~ msgstr "Rosé Pine Moon"
 
-#~ msgid ""
-#~ "The app follows your system language. Pick another one to use that one "
-#~ "instead."
-#~ msgstr ""
-#~ "アプリはシステムの言語に従います。別の言語を使う場合は選択してください。"
+#~ msgid "The app follows your system language. Pick another one to use that one instead."
+#~ msgstr "アプリはシステムの言語に従います。別の言語を使う場合は選択してください。"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ohmychadwm-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 07:52+0100\n"
+"POT-Creation-Date: 2026-12-03 08:03+0100\n"
 "PO-Revision-Date: 2026-10-31 12:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Romanian\n"
@@ -15,8 +15,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
-"20)) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2;\n"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_apply.py:53
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:121
@@ -124,9 +123,7 @@ msgstr "Restabilirea a eșuat: {error}"
 #: usr/share/ohmychadwm-tweak-tool/ott_display.py:524
 #, python-brace-format
 msgid "Layout kept and saved to {path}, so every login uses it."
-msgstr ""
-"Aranjamentul a fost păstrat și salvat în {path}, așa că va fi folosit la "
-"fiecare autentificare."
+msgstr "Aranjamentul a fost păstrat și salvat în {path}, așa că va fi folosit la fiecare autentificare."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:35
 msgid "best value — almost all goes to the project"
@@ -212,15 +209,8 @@ msgid "Support Kiro"
 msgstr "Susține Kiro"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:72
-msgid ""
-"Kiro and its tools are built by one person, for the community — and kept "
-"free. If the Ohmychadwm Tweak Tool saves you time, a little support keeps "
-"the work going. Thank you for being here."
-msgstr ""
-"Kiro și instrumentele sale sunt create de o singură persoană, pentru "
-"comunitate, și rămân gratuite. Dacă Ohmychadwm Tweak Tool îți economisește "
-"timp, puțin sprijin ajută proiectul să meargă mai departe. Îți mulțumesc că "
-"ești aici."
+msgid "Kiro and its tools are built by one person, for the community — and kept free. If the Ohmychadwm Tweak Tool saves you time, a little support keeps the work going. Thank you for being here."
+msgstr "Kiro și instrumentele sale sunt create de o singură persoană, pentru comunitate, și rămân gratuite. Dacă Ohmychadwm Tweak Tool îți economisește timp, puțin sprijin ajută proiectul să meargă mai departe. Îți mulțumesc că ești aici."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:90
 msgid "Close"
@@ -554,23 +544,16 @@ msgid "Terminal & file manager"
 msgstr "Terminal și manager de fișiere"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:45
-msgid ""
-"What the keys open. Written into ~/.config/ohmychadwm/sxhkd/sxhkdrc and used "
-"right away."
-msgstr ""
-"Ce aplicații deschid scurtăturile. Se scriu în ~/.config/ohmychadwm/sxhkd/"
-"sxhkdrc și sunt folosite imediat."
+msgid "What the keys open. Written into ~/.config/ohmychadwm/sxhkd/sxhkdrc and used right away."
+msgstr "Ce aplicații deschid scurtăturile. Se scriu în ~/.config/ohmychadwm/sxhkd/sxhkdrc și sunt folosite imediat."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:49
 msgid "Terminal"
 msgstr "Terminal"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:63
-msgid ""
-"~/.config/ohmychadwm is not set up for this user, so the keys can't be set."
-msgstr ""
-"~/.config/ohmychadwm nu este configurat pentru acest utilizator, așa că "
-"scurtăturile nu pot fi setate."
+msgid "~/.config/ohmychadwm is not set up for this user, so the keys can't be set."
+msgstr "~/.config/ohmychadwm nu este configurat pentru acest utilizator, așa că scurtăturile nu pot fi setate."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:65
 msgid "File types"
@@ -655,23 +638,13 @@ msgstr "Secunde de inactivitate înainte ca bara să se ascundă; 0 = niciodată
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:258
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:146
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:31
-msgid ""
-"~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once "
-"first."
-msgstr ""
-"~/.config/ohmychadwm nu este configurat pentru acest utilizator. Autentifică-"
-"te mai întâi o dată în Ohmychadwm."
+msgid "~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once first."
+msgstr "~/.config/ohmychadwm nu este configurat pentru acest utilizator. Autentifică-te mai întâi o dată în Ohmychadwm."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:62
 #, python-brace-format
-msgid ""
-"Starts from what the bar theme “{theme}” sets; anything you change here "
-"stays when you pick another theme. Applying recompiles Ohmychadwm (asks your "
-"password once)."
-msgstr ""
-"Valorile inițiale sunt cele din tema barei „{theme}”. Orice schimbi aici se "
-"păstrează când alegi altă temă. Aplicarea recompilează Ohmychadwm (îți cere "
-"parola o singură dată)."
+msgid "Starts from what the bar theme “{theme}” sets; anything you change here stays when you pick another theme. Applying recompiles Ohmychadwm (asks your password once)."
+msgstr "Valorile inițiale sunt cele din tema barei „{theme}”. Orice schimbi aici se păstrează când alegi altă temă. Aplicarea recompilează Ohmychadwm (îți cere parola o singură dată)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:83
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:81
@@ -686,9 +659,7 @@ msgstr "Folosește valorile temei"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:87
 msgid "Drop every change on this page, so the bar theme decides again"
-msgstr ""
-"Renunță la toate modificările de pe această pagină, astfel încât tema barei "
-"să decidă din nou"
+msgstr "Renunță la toate modificările de pe această pagină, astfel încât tema barei să decidă din nou"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:110
 msgid "The theme's values are loaded — press Apply to use them."
@@ -707,15 +678,13 @@ msgstr "Aplicat. Apasă Super+Shift+R pentru a vedea modificările."
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:140
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:169
 msgid "Applied. It shows at your next Ohmychadwm login."
-msgstr ""
-"Aplicat. Modificările se vor vedea la următoarea autentificare în Ohmychadwm."
+msgstr "Aplicat. Modificările se vor vedea la următoarea autentificare în Ohmychadwm."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:165
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:444
 #, python-brace-format
 msgid "Installing the new Ohmychadwm was cancelled or failed: {error}"
-msgstr ""
-"Instalarea noii versiuni Ohmychadwm a fost anulată sau a eșuat: {error}"
+msgstr "Instalarea noii versiuni Ohmychadwm a fost anulată sau a eșuat: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:166
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:445
@@ -723,25 +692,13 @@ msgid "Installing the new Ohmychadwm was cancelled or failed."
 msgstr "Instalarea noii versiuni Ohmychadwm a fost anulată sau a eșuat."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:58
-msgid ""
-"You are not in an Ohmychadwm session: a change shows right away, but the "
-"saved layout is only used at your Ohmychadwm logins. This desktop keeps its "
-"own display settings."
-msgstr ""
-"Nu ești într-o sesiune Ohmychadwm. Modificarea se aplică imediat, dar "
-"aranjamentul salvat este folosit doar când te autentifici în Ohmychadwm. "
-"Acest desktop își păstrează propriile setări pentru ecrane."
+msgid "You are not in an Ohmychadwm session: a change shows right away, but the saved layout is only used at your Ohmychadwm logins. This desktop keeps its own display settings."
+msgstr "Nu ești într-o sesiune Ohmychadwm. Modificarea se aplică imediat, dar aranjamentul salvat este folosit doar când te autentifici în Ohmychadwm. Acest desktop își păstrează propriile setări pentru ecrane."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:63
 #, python-brace-format
-msgid ""
-"Changes are used right away. Keep them within {seconds} seconds and they are "
-"saved to {path} (arandr format, so arandr can edit it too) for every login, "
-"otherwise the old layout comes back."
-msgstr ""
-"Modificările se aplică imediat. Păstrează-le în următoarele {seconds} "
-"secunde pentru a le salva în {path} (format arandr, deci îl poți edita și cu "
-"arandr) pentru fiecare autentificare. Altfel, revine aranjamentul anterior."
+msgid "Changes are used right away. Keep them within {seconds} seconds and they are saved to {path} (arandr format, so arandr can edit it too) for every login, otherwise the old layout comes back."
+msgstr "Modificările se aplică imediat. Păstrează-le în următoarele {seconds} secunde pentru a le salva în {path} (format arandr, deci îl poți edita și cu arandr) pentru fiecare autentificare. Altfel, revine aranjamentul anterior."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:70
 #, python-brace-format
@@ -753,12 +710,8 @@ msgid "xrandr reports no connected display."
 msgstr "xrandr nu detectează niciun ecran conectat."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:88
-msgid ""
-"Drag the displays into the order they have on your desk, or click one and "
-"use the arrow keys. The numbers are the ones Identify shows."
-msgstr ""
-"Trage ecranele în ordinea în care stau pe birou sau dă clic pe unul și "
-"folosește săgețile. Numerele sunt cele pe care le arată „Identifică”."
+msgid "Drag the displays into the order they have on your desk, or click one and use the arrow keys. The numbers are the ones Identify shows."
+msgstr "Trage ecranele în ordinea în care stau pe birou sau dă clic pe unul și folosește săgețile. Numerele sunt cele pe care le arată „Identifică”."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:107
 msgid "On"
@@ -769,11 +722,8 @@ msgid "Identify"
 msgstr "Identifică"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:132
-msgid ""
-"Show each display's position, model and name on that display for a few "
-"seconds"
-msgstr ""
-"Arată pentru câteva secunde pe fiecare ecran poziția, modelul și numele lui"
+msgid "Show each display's position, model and name on that display for a few seconds"
+msgstr "Arată pentru câteva secunde pe fiecare ecran poziția, modelul și numele lui"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:236
 msgid "Every display has to touch another one: drag them together first."
@@ -841,19 +791,12 @@ msgstr "Touchpad"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:62
 #, python-brace-format
-msgid ""
-"Changes are used right away. Save keeps them for every login ({path}, asks "
-"your password once)."
-msgstr ""
-"Modificările se aplică imediat. Apasă Salvează pentru a le păstra la fiecare "
-"autentificare ({path}, îți cere parola o singură dată)."
+msgid "Changes are used right away. Save keeps them for every login ({path}, asks your password once)."
+msgstr "Modificările se aplică imediat. Apasă Salvează pentru a le păstra la fiecare autentificare ({path}, îți cere parola o singură dată)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:66
-msgid ""
-"No mouse or touchpad was found through xinput (is xorg-xinput installed?)."
-msgstr ""
-"Nu s-a găsit niciun mouse sau touchpad prin xinput (este instalat xorg-"
-"xinput?)."
+msgid "No mouse or touchpad was found through xinput (is xorg-xinput installed?)."
+msgstr "Nu s-a găsit niciun mouse sau touchpad prin xinput (este instalat xorg-xinput?)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:96
 msgid "Defaults"
@@ -873,9 +816,7 @@ msgstr "Unele setări nu au putut fi folosite:"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:139
 msgid "Defaults loaded and used now — press Save to keep them."
-msgstr ""
-"Valorile implicite au fost încărcate și aplicate. Apasă Salvează pentru a le "
-"păstra."
+msgstr "Valorile implicite au fost încărcate și aplicate. Apasă Salvează pentru a le păstra."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:156
 msgid "Saved. Every login uses these settings now."
@@ -902,12 +843,8 @@ msgstr "Aranjamente de tastatură"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:50
 #, python-brace-format
-msgid ""
-"Pick the layout you type with. Add a second one to switch between them with "
-"{keys}."
-msgstr ""
-"Alege aranjamentul cu care scrii. Adaugă un al doilea pentru a comuta între "
-"ele cu {keys}."
+msgid "Pick the layout you type with. Add a second one to switch between them with {keys}."
+msgstr "Alege aranjamentul cu care scrii. Adaugă un al doilea pentru a comuta între ele cu {keys}."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:55
 msgid "First layout"
@@ -919,23 +856,15 @@ msgstr "Al doilea aranjament"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:60
 msgid "Saved for the whole computer: XFCE and the login screen use it too."
-msgstr ""
-"Salvat pentru tot calculatorul: XFCE și ecranul de autentificare îl folosesc "
-"și ele."
+msgstr "Salvat pentru tot calculatorul: XFCE și ecranul de autentificare îl folosesc și ele."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:62
 msgid "Workspace keys"
 msgstr "Tastele spațiilor de lucru"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:63
-msgid ""
-"The keys Ohmychadwm listens for to switch workspaces. AZERTY keyboards have "
-"no plain number keys, so they need their own set. Changing it rebuilds "
-"Ohmychadwm."
-msgstr ""
-"Tastele cu care Ohmychadwm schimbă spațiul de lucru. Tastaturile AZERTY nu "
-"au taste numerice directe, așa că au nevoie de un set propriu. Schimbarea "
-"recompilează Ohmychadwm."
+msgid "The keys Ohmychadwm listens for to switch workspaces. AZERTY keyboards have no plain number keys, so they need their own set. Changing it rebuilds Ohmychadwm."
+msgstr "Tastele cu care Ohmychadwm schimbă spațiul de lucru. Tastaturile AZERTY nu au taste numerice directe, așa că au nevoie de un set propriu. Schimbarea recompilează Ohmychadwm."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:66
 msgid "QWERTY (US / world)"
@@ -946,12 +875,8 @@ msgid "AZERTY (Belgian / French)"
 msgstr "AZERTY (belgian / francez)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:130
-msgid ""
-"Your first layout and the workspace keys don't match: the workspace keys may "
-"not work."
-msgstr ""
-"Primul tău aranjament și tastele spațiilor de lucru nu se potrivesc: aceste "
-"taste s-ar putea să nu funcționeze."
+msgid "Your first layout and the workspace keys don't match: the workspace keys may not work."
+msgstr "Primul tău aranjament și tastele spațiilor de lucru nu se potrivesc: aceste taste s-ar putea să nu funcționeze."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:139
 #, python-brace-format
@@ -974,20 +899,12 @@ msgid "Saved, but switching this session failed: {error}"
 msgstr "Salvat, dar comutarea în această sesiune a eșuat: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:28
-msgid ""
-"You are not in an Ohmychadwm session: these are Ohmychadwm's keys, not the "
-"ones of the desktop you are in now."
-msgstr ""
-"Nu ești într-o sesiune Ohmychadwm. Acestea sunt scurtăturile Ohmychadwm, nu "
-"cele ale desktopului pe care îl folosești acum."
+msgid "You are not in an Ohmychadwm session: these are Ohmychadwm's keys, not the ones of the desktop you are in now."
+msgstr "Nu ești într-o sesiune Ohmychadwm. Acestea sunt scurtăturile Ohmychadwm, nu cele ale desktopului pe care îl folosești acum."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:30
-msgid ""
-"From ~/.config/ohmychadwm/sxhkd/sxhkdrc and the keys of ~/.config/ohmychadwm/"
-"chadwm/config.def.h, as they are now."
-msgstr ""
-"Din ~/.config/ohmychadwm/sxhkd/sxhkdrc și scurtăturile din ~/.config/"
-"ohmychadwm/chadwm/config.def.h, așa cum sunt acum."
+msgid "From ~/.config/ohmychadwm/sxhkd/sxhkdrc and the keys of ~/.config/ohmychadwm/chadwm/config.def.h, as they are now."
+msgstr "Din ~/.config/ohmychadwm/sxhkd/sxhkdrc și scurtăturile din ~/.config/ohmychadwm/chadwm/config.def.h, așa cum sunt acum."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:34
 msgid "Search keys or actions"
@@ -1035,14 +952,8 @@ msgid "Applications"
 msgstr "Aplicații"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:173
-msgid ""
-"Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your "
-"desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor "
-"and font."
-msgstr ""
-"Folosit de Thunar și de toate aplicațiile GTK 2, 3 și 4. Este comun tuturor "
-"desktopurilor tale: Xfce4, Ohmychadwm și celelalte folosesc aceeași temă, "
-"aceleași pictograme, același cursor și același font."
+msgid "Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor and font."
+msgstr "Folosit de Thunar și de toate aplicațiile GTK 2, 3 și 4. Este comun tuturor desktopurilor tale: Xfce4, Ohmychadwm și celelalte folosesc aceeași temă, aceleași pictograme, același cursor și același font."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:188
 msgid "Theme"
@@ -1053,24 +964,16 @@ msgid "Force this theme on every app (system-wide)"
 msgstr "Impune această temă tuturor aplicațiilor (în tot sistemul)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:193
-msgid ""
-"Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; "
-"shows after re-login."
-msgstr ""
-"Setează GTK_THEME în /etc/environment, așa cum este configurat în Kiro. "
-"Necesită parola ta; modificarea se vede după o nouă autentificare."
+msgid "Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; shows after re-login."
+msgstr "Setează GTK_THEME în /etc/environment, așa cum este configurat în Kiro. Necesită parola ta; modificarea se vede după o nouă autentificare."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:204
 msgid "Also use this cursor on the login screen and as the system default"
 msgstr "Folosește cursorul și la autentificare și ca implicit în sistem"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:207
-msgid ""
-"Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs "
-"your password."
-msgstr ""
-"Setează /usr/share/icons/default și CursorTheme / CursorSize din SDDM. "
-"Necesită parola."
+msgid "Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs your password."
+msgstr "Setează /usr/share/icons/default și CursorTheme / CursorSize din SDDM. Necesită parola."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:217
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
@@ -1105,8 +1008,7 @@ msgstr "Întunecat"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:245
 msgid "Preferred style for apps that follow it (GTK 4 / libadwaita)"
-msgstr ""
-"Stilul preferat pentru aplicațiile care îl respectă (GTK 4 / libadwaita)"
+msgstr "Stilul preferat pentru aplicațiile care îl respectă (GTK 4 / libadwaita)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:246
 msgid "Style"
@@ -1117,12 +1019,8 @@ msgid "Ohmychadwm bar"
 msgstr "Bara Ohmychadwm"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:264
-msgid ""
-"Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks "
-"your password once)."
-msgstr ""
-"Culorile și fontul barei de sus. Modificarea recompilează Ohmychadwm (îți "
-"cere parola o singură dată)."
+msgid "Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks your password once)."
+msgstr "Culorile și fontul barei de sus. Modificarea recompilează Ohmychadwm (îți cere parola o singură dată)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:274
 msgid "Also use the font above for the bar"
@@ -1134,27 +1032,17 @@ msgstr "Revino la valorile implicite Kiro"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:309
 msgid "This theme has no GTK 4 version — GTK 4 apps will look like Adwaita."
-msgstr ""
-"Această temă nu are o versiune pentru GTK 4. Aplicațiile GTK 4 vor folosi "
-"aspectul Adwaita."
+msgstr "Această temă nu are o versiune pentru GTK 4. Aplicațiile GTK 4 vor folosi aspectul Adwaita."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:313
 #, python-brace-format
-msgid ""
-"“{name}” has no dark version, so most apps stay light. Pick a dark theme "
-"above."
-msgstr ""
-"„{name}” nu are o versiune întunecată, așa că majoritatea aplicațiilor rămân "
-"luminoase. Alege mai sus o temă întunecată."
+msgid "“{name}” has no dark version, so most apps stay light. Pick a dark theme above."
+msgstr "„{name}” nu are o versiune întunecată, așa că majoritatea aplicațiilor rămân luminoase. Alege mai sus o temă întunecată."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:314
 #, python-brace-format
-msgid ""
-"“{name}” has no light version, so most apps stay dark. Pick a light theme "
-"above."
-msgstr ""
-"„{name}” nu are o versiune luminoasă, așa că majoritatea aplicațiilor rămân "
-"întunecate. Alege mai sus o temă luminoasă."
+msgid "“{name}” has no light version, so most apps stay dark. Pick a light theme above."
+msgstr "„{name}” nu are o versiune luminoasă, așa că majoritatea aplicațiilor rămân întunecate. Alege mai sus o temă luminoasă."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:317
 #, python-brace-format
@@ -1172,26 +1060,17 @@ msgid "Use {theme}"
 msgstr "Folosește {theme}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:341
-msgid ""
-"Without it, apps follow your personal settings — some GTK 4 / libadwaita "
-"apps may keep their own look."
-msgstr ""
-"Fără această opțiune, aplicațiile folosesc setările tale personale. Unele "
-"aplicații GTK 4 / libadwaita își pot păstra propriul aspect."
+msgid "Without it, apps follow your personal settings — some GTK 4 / libadwaita apps may keep their own look."
+msgstr "Fără această opțiune, aplicațiile folosesc setările tale personale. Unele aplicații GTK 4 / libadwaita își pot păstra propriul aspect."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:366
 #, python-brace-format
-msgid ""
-"“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
-msgstr ""
-"„{family}” nu este un Nerd Font. Pictogramele tagurilor din bară pot apărea "
-"ca niște pătrate goale."
+msgid "“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
+msgstr "„{family}” nu este un Nerd Font. Pictogramele tagurilor din bară pot apărea ca niște pătrate goale."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:426
 msgid "Kiro defaults loaded for everything — press Apply to use them."
-msgstr ""
-"Valorile implicite Kiro au fost încărcate pentru toate opțiunile. Apasă "
-"Aplică pentru a le folosi."
+msgstr "Valorile implicite Kiro au fost încărcate pentru toate opțiunile. Apasă Aplică pentru a le folosi."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:456
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:353
@@ -1201,9 +1080,7 @@ msgstr "Unele setări nu au putut fi scrise:"
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:458
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:354
 msgid "Log out and back in for the system-wide theme."
-msgstr ""
-"Deconectează-te și autentifică-te din nou pentru a folosi tema în tot "
-"sistemul."
+msgstr "Deconectează-te și autentifică-te din nou pentru a folosi tema în tot sistemul."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:460
 msgid "Applied. Restart Ohmychadwm to see the new bar."
@@ -1217,15 +1094,12 @@ msgstr "Aplicat. Apasă Super+Shift+R pentru a vedea noua bară."
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:465
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:362
 msgid "Applied. The new bar shows at your next Ohmychadwm login."
-msgstr ""
-"Aplicat. Noua bară va apărea la următoarea autentificare în Ohmychadwm."
+msgstr "Aplicat. Noua bară va apărea la următoarea autentificare în Ohmychadwm."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:467
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:357
 msgid "Applied. Log out and back in to see the new theme everywhere."
-msgstr ""
-"Aplicat. Deconectează-te și autentifică-te din nou pentru a vedea noua temă "
-"peste tot."
+msgstr "Aplicat. Deconectează-te și autentifică-te din nou pentru a vedea noua temă peste tot."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:469
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:358
@@ -1330,17 +1204,8 @@ msgid "When {app} opens: {placement}"
 msgstr "Când se deschide {app}: {placement}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:150
-msgid ""
-"Choose on which screen and workspace an app opens, and whether it floats. "
-"Open windows are listed first. Saving a rule recompiles Ohmychadwm (asks "
-"your password); it takes effect the next time the app opens a window. Tick "
-"“Also start it at login” to have it open there by itself when you log in."
-msgstr ""
-"Alege pe ce ecran și spațiu de lucru se deschide o aplicație și dacă "
-"fereastra e flotantă. Ferestrele deschise sunt primele. Salvarea unei reguli "
-"recompilează Ohmychadwm (îți cere parola); regula se aplică de la următoarea "
-"fereastră deschisă de aplicație. Bifează „Pornește și la autentificare” ca "
-"să se deschidă singură acolo când te autentifici."
+msgid "Choose on which screen and workspace an app opens, and whether it floats. Open windows are listed first. Saving a rule recompiles Ohmychadwm (asks your password); it takes effect the next time the app opens a window. Tick “Also start it at login” to have it open there by itself when you log in."
+msgstr "Alege pe ce ecran și spațiu de lucru se deschide o aplicație și dacă fereastra e flotantă. Ferestrele deschise sunt primele. Salvarea unei reguli recompilează Ohmychadwm (îți cere parola); regula se aplică de la următoarea fereastră deschisă de aplicație. Bifează „Pornește și la autentificare” ca să se deschidă singură acolo când te autentifici."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:158
 msgid "Reading the open windows…"
@@ -1380,13 +1245,8 @@ msgid "Go to it when it opens"
 msgstr "Mergi acolo când se deschide"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:175
-msgid ""
-"Switches to its screen and workspace when the app opens a window, so it is "
-"in front of you; also after you log in when it starts at login."
-msgstr ""
-"Comută pe ecranul și spațiul de lucru al aplicației când aceasta deschide o "
-"fereastră, ca s-o ai în față; și după autentificare, dacă aplicația pornește "
-"la autentificare."
+msgid "Switches to its screen and workspace when the app opens a window, so it is in front of you; also after you log in when it starts at login."
+msgstr "Comută pe ecranul și spațiul de lucru al aplicației când aceasta deschide o fereastră, ca s-o ai în față; și după autentificare, dacă aplicația pornește la autentificare."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:183
 msgid "Refresh"
@@ -1401,23 +1261,12 @@ msgid "Save rule"
 msgstr "Salvează regula"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:197
-msgid ""
-"Screens are numbered the way Ohmychadwm counts them: the primary screen is "
-"screen 1, wherever it stands, so look at left and right. Rearranging your "
-"screens on the Displays page can change the numbers."
-msgstr ""
-"Ecranele sunt numerotate așa cum le numără Ohmychadwm: ecranul principal "
-"este ecranul 1, oriunde ar fi, așa că uită-te la stânga și la dreapta. "
-"Rearanjarea ecranelor pe pagina Ecrane poate schimba numerele."
+msgid "Screens are numbered the way Ohmychadwm counts them: the primary screen is screen 1, wherever it stands, so look at left and right. Rearranging your screens on the Displays page can change the numbers."
+msgstr "Ecranele sunt numerotate așa cum le numără Ohmychadwm: ecranul principal este ecranul 1, oriunde ar fi, așa că uită-te la stânga și la dreapta. Rearanjarea ecranelor pe pagina Ecrane poate schimba numerele."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:201
-msgid ""
-"Your workspace keys don't match your keyboard layout, so “Go to it when it "
-"opens” can't switch workspaces for you. Fix it on the Keyboard page."
-msgstr ""
-"Tastele spațiilor de lucru nu se potrivesc cu aranjamentul tastaturii, așa "
-"că „Mergi acolo când se deschide” nu poate schimba spațiul de lucru în locul "
-"tău. Corectează asta pe pagina Tastatură."
+msgid "Your workspace keys don't match your keyboard layout, so “Go to it when it opens” can't switch workspaces for you. Fix it on the Keyboard page."
+msgstr "Tastele spațiilor de lucru nu se potrivesc cu aranjamentul tastaturii, așa că „Mergi acolo când se deschide” nu poate schimba spațiul de lucru în locul tău. Corectează asta pe pagina Tastatură."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:213
 #, python-brace-format
@@ -1432,8 +1281,7 @@ msgstr "{title}  ({window_class})"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:216
 msgid "No apps found: open the app, then press Refresh"
-msgstr ""
-"Nu s-au găsit aplicații: deschide aplicația, apoi apasă Reîmprospătează"
+msgstr "Nu s-au găsit aplicații: deschide aplicația, apoi apasă Reîmprospătează"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:219
 #, python-brace-format
@@ -1460,31 +1308,20 @@ msgstr "Mergi acolo când se deschide."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:262
 #, python-brace-format
-msgid ""
-"Starts “{command}” when you log in; it shows on the Startup apps page too."
-msgstr ""
-"Pornește „{command}” la autentificare; apare și pe pagina Aplicații la "
-"pornire."
+msgid "Starts “{command}” when you log in; it shows on the Startup apps page too."
+msgstr "Pornește „{command}” la autentificare; apare și pe pagina Aplicații la pornire."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:263
 msgid "No start command found for this app: add it on the Startup apps page."
-msgstr ""
-"Nu s-a găsit nicio comandă de pornire pentru această aplicație: adaug-o pe "
-"pagina Aplicații la pornire."
+msgstr "Nu s-a găsit nicio comandă de pornire pentru această aplicație: adaug-o pe pagina Aplicații la pornire."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:273
 msgid "No rules yet: apps open on the current screen and workspace."
-msgstr ""
-"Încă nu există reguli: aplicațiile se deschid pe ecranul și spațiul de lucru "
-"curente."
+msgstr "Încă nu există reguli: aplicațiile se deschid pe ecranul și spațiul de lucru curente."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:275
-msgid ""
-"Rules now. They move an app's window when it opens; only the ones marked "
-"“starts at login” open by themselves."
-msgstr ""
-"Regulile actuale. Mută fereastra unei aplicații când se deschide; doar cele "
-"marcate „pornește la autentificare” se deschid singure."
+msgid "Rules now. They move an app's window when it opens; only the ones marked “starts at login” open by themselves."
+msgstr "Regulile actuale. Mută fereastra unei aplicații când se deschide; doar cele marcate „pornește la autentificare” se deschid singure."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:283
 #, python-brace-format
@@ -1497,9 +1334,7 @@ msgstr "Editează"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:290
 msgid "Put this rule in the form below: change it, then press Save rule"
-msgstr ""
-"Pune această regulă în formularul de mai jos: modific-o, apoi apasă Salvează "
-"regula"
+msgstr "Pune această regulă în formularul de mai jos: modific-o, apoi apasă Salvează regula"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:294
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:72
@@ -1522,17 +1357,12 @@ msgstr "După autentificare: {screens}."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:312
 msgid "No apps found: open the app, then press Refresh."
-msgstr ""
-"Nu s-au găsit aplicații: deschide aplicația, apoi apasă Reîmprospătează."
+msgstr "Nu s-au găsit aplicații: deschide aplicația, apoi apasă Reîmprospătează."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:319
 #, python-brace-format
-msgid ""
-"Choose a screen, a workspace or floating for {name}: as it is, the rule "
-"would change nothing."
-msgstr ""
-"Alege un ecran, un spațiu de lucru sau modul flotant pentru {name}: așa cum "
-"este, regula nu ar schimba nimic."
+msgid "Choose a screen, a workspace or floating for {name}: as it is, the rule would change nothing."
+msgstr "Alege un ecran, un spațiu de lucru sau modul flotant pentru {name}: așa cum este, regula nu ar schimba nimic."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:327
 #, python-brace-format
@@ -1546,8 +1376,7 @@ msgstr "Această regulă există deja."
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:348
 #, python-brace-format
 msgid "The rule for {name} is in the form: change it, then press Save rule."
-msgstr ""
-"Regula pentru {name} este în formular: modific-o, apoi apasă Salvează regula."
+msgstr "Regula pentru {name} este în formular: modific-o, apoi apasă Salvează regula."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:356
 #, python-brace-format
@@ -1589,19 +1418,13 @@ msgid "It shows at your next Ohmychadwm login."
 msgstr "Modificările se vor vedea la următoarea autentificare în Ohmychadwm."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:34
-msgid ""
-"What Ohmychadwm starts when you log in (the run lines of ~/.config/"
-"ohmychadwm/scripts/run.sh). Changes show at your next login."
-msgstr ""
-"Ce pornește Ohmychadwm la autentificare (liniile run din ~/.config/"
-"ohmychadwm/scripts/run.sh). Modificările se văd la următoarea autentificare."
+msgid "What Ohmychadwm starts when you log in (the run lines of ~/.config/ohmychadwm/scripts/run.sh). Changes show at your next login."
+msgstr "Ce pornește Ohmychadwm la autentificare (liniile run din ~/.config/ohmychadwm/scripts/run.sh). Modificările se văd la următoarea autentificare."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:39
 #, python-brace-format
 msgid "More than one compositor is switched on — only one should run: {names}"
-msgstr ""
-"Este activat mai mult de un compozitor. Ar trebui să ruleze doar unul: "
-"{names}"
+msgstr "Este activat mai mult de un compozitor. Ar trebui să ruleze doar unul: {names}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:50
 msgid "Command to start at login, e.g. redshift-gtk"
@@ -1623,12 +1446,8 @@ msgstr "{command}: va fi dezactivat de la următoarea autentificare."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:86
 #, python-brace-format
-msgid ""
-"Careful: Ohmychadwm needs {program} (bar status, password prompts or "
-"notifications)."
-msgstr ""
-"Atenție: Ohmychadwm are nevoie de {program} (pentru starea barei, "
-"solicitările parolei sau notificări)."
+msgid "Careful: Ohmychadwm needs {program} (bar status, password prompts or notifications)."
+msgstr "Atenție: Ohmychadwm are nevoie de {program} (pentru starea barei, solicitările parolei sau notificări)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:97
 #, python-brace-format
@@ -1641,20 +1460,12 @@ msgid "Could not write run.sh: {error}"
 msgstr "Nu s-a putut scrie run.sh: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:95
-msgid ""
-"Click a picture to use its whole look: wallpaper, bar colours, window "
-"border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, "
-"and your password is asked once."
-msgstr ""
-"Fă clic pe o imagine pentru a folosi tot aspectul ei: imagine de fundal, "
-"culorile barei, chenarul ferestrelor, tema GTK, pictogramele și cursorul. "
-"Ohmychadwm este recompilat și repornit, iar parola ți se cere o dată."
+msgid "Click a picture to use its whole look: wallpaper, bar colours, window border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, and your password is asked once."
+msgstr "Fă clic pe o imagine pentru a folosi tot aspectul ei: imagine de fundal, culorile barei, chenarul ferestrelor, tema GTK, pictogramele și cursorul. Ohmychadwm este recompilat și repornit, iar parola ți se cere o dată."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:97
 msgid "Also the login screen (SDDM): the same wallpaper and cursor"
-msgstr ""
-"Și ecranul de autentificare (SDDM): aceeași imagine de fundal și același "
-"cursor"
+msgstr "Și ecranul de autentificare (SDDM): aceeași imagine de fundal și același cursor"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:100
 msgid "Also the login screen (SDDM) cursor"
@@ -1662,65 +1473,51 @@ msgstr "Și cursorul ecranului de autentificare (SDDM)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:101
 msgid "This login screen theme can't show another wallpaper."
-msgstr ""
-"Această temă a ecranului de autentificare nu poate afișa altă imagine de "
-"fundal."
+msgstr "Această temă a ecranului de autentificare nu poate afișa altă imagine de fundal."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:107
-msgid ""
-"Some parts of the looks are not installed. The looks still work: for a "
-"missing part they keep what you have now."
-msgstr ""
+msgid "Some parts of the looks are not installed. The looks still work: for a missing part they keep what you have now."
+msgstr "Unele părți ale aspectelor nu sunt instalate. Aspectele funcționează totuși: pentru o parte care lipsește, păstrează ce ai acum."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:109
 msgid "Install what's missing…"
-msgstr ""
+msgstr "Instalează ce lipsește…"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "Cursors"
-msgstr "Cursor"
+msgstr "Cursoare"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "GTK and icon themes"
-msgstr "o temă de pictograme"
+msgstr "Teme GTK și de pictograme"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "Wallpapers"
-msgstr "Fundal"
+msgstr "Imagini de fundal"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:155
 msgid "Install what's missing"
-msgstr ""
+msgstr "Instalează ce lipsește"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:160
-#, fuzzy
-msgid ""
-"Tick what to install. A terminal opens: you see every step and type your "
-"password there."
-msgstr "Deschide un terminal: vezi fiecare pas și îți scrii parola acolo."
+msgid "Tick what to install. A terminal opens: you see every step and type your password there."
+msgstr "Bifează ce vrei să instalezi. Se deschide un terminal: vezi fiecare pas și îți scrii parola acolo."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:170
 msgid "Cancel"
-msgstr ""
+msgstr "Anulează"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:171
 msgid "Install"
-msgstr ""
+msgstr "Instalează"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:198
-#, fuzzy
-msgid ""
-"A terminal window opened. The looks become usable as their parts come in."
-msgstr ""
-"S-a deschis o fereastră de terminal. Aspectele pot fi folosite imediat ce "
-"imaginile de fundal sunt instalate."
+msgid "A terminal window opened. The looks use each part as soon as it is installed."
+msgstr "S-a deschis o fereastră de terminal. Aspectele folosesc fiecare parte imediat ce este instalată."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:218
 msgid "Installed. The looks use the new parts from now on."
-msgstr ""
+msgstr "Instalat. De acum aspectele folosesc părțile noi."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:239
 msgid "Dark, bar at the bottom."
@@ -1764,9 +1561,9 @@ msgid "Use the look “{name}”"
 msgstr "Folosește aspectul „{name}”"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:266
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Not installed, so yours stay: {what}"
-msgstr "Neinstalat: {what}"
+msgstr "Neinstalat, așa că rămâne ce ai acum: {what}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:276
 #, python-brace-format
@@ -1787,11 +1584,8 @@ msgid "Applied. Ohmychadwm restarted with the new bar."
 msgstr "Aplicat. Ohmychadwm a repornit cu bara nouă."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:373
-msgid ""
-"Applied. Log out and back in once to see the new bar and window borders."
-msgstr ""
-"Aplicat. Deconectează-te și conectează-te o dată pentru a vedea bara nouă și "
-"chenarele ferestrelor."
+msgid "Applied. Log out and back in once to see the new bar and window borders."
+msgstr "Aplicat. Deconectează-te și conectează-te o dată pentru a vedea bara nouă și chenarele ferestrelor."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:28
 msgid "Updates"
@@ -1815,12 +1609,8 @@ msgid "Look again"
 msgstr "Verifică din nou"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:49
-msgid ""
-"A new kernel is installed. Restart to use it; until then some devices may "
-"not work."
-msgstr ""
-"Este instalat un kernel nou. Repornește ca să-l folosești; până atunci unele "
-"dispozitive s-ar putea să nu meargă."
+msgid "A new kernel is installed. Restart to use it; until then some devices may not work."
+msgstr "Este instalat un kernel nou. Repornește ca să-l folosești; până atunci unele dispozitive s-ar putea să nu meargă."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:57
 msgid "Kiro News"
@@ -1828,9 +1618,7 @@ msgstr "Kiro News"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:76
 msgid "Could not reach the package mirrors. Check the internet connection."
-msgstr ""
-"Oglinzile de pachete nu au putut fi contactate. Verifică conexiunea la "
-"internet."
+msgstr "Oglinzile de pachete nu au putut fi contactate. Verifică conexiunea la internet."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:79
 msgid "Everything is up to date."
@@ -1887,9 +1675,7 @@ msgstr "Următorul (Variety)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:86
 msgid "fill: cover the screen · scale: stretch · center · max: fit · tile"
-msgstr ""
-"umplere: acoperă ecranul · scalare: întinde · centrare · maxim: potrivește · "
-"mozaic"
+msgstr "umplere: acoperă ecranul · scalare: întinde · centrare · maxim: potrivește · mozaic"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:87
 msgid "Apply wallpaper"
@@ -1901,8 +1687,7 @@ msgstr "Alege un dosar cu fundaluri"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:141
 msgid "No images here yet. Variety fills this folder while it runs."
-msgstr ""
-"Încă nu există imagini aici. Variety umple acest dosar cât timp rulează."
+msgstr "Încă nu există imagini aici. Variety umple acest dosar cât timp rulează."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:142
 msgid "No images here yet."
@@ -1930,11 +1715,8 @@ msgid "Variety is not installed."
 msgstr "Variety nu este instalat."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:215
-msgid ""
-"Variety started. Pick this source again in a minute to see its downloads."
-msgstr ""
-"Variety a pornit. Alege din nou această sursă peste un minut pentru a vedea "
-"fundalurile descărcate."
+msgid "Variety started. Pick this source again in a minute to see its downloads."
+msgstr "Variety a pornit. Alege din nou această sursă peste un minut pentru a vedea fundalurile descărcate."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:174
 msgid "Search settings"
@@ -2090,8 +1872,7 @@ msgstr "Snow Leopard"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:81
 msgid "A snow leopard in gold and teal art deco, with blue borders."
-msgstr ""
-"Un leopard al zăpezilor în art deco auriu și turcoaz, cu chenare albastre."
+msgstr "Un leopard al zăpezilor în art deco auriu și turcoaz, cu chenare albastre."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:85
 msgid "A paper-quilled solar system, pastel on dark."
@@ -2107,8 +1888,7 @@ msgstr "Celestial Ocean"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:90
 msgid "Psychedelic sea swirls, deep sea blue and teal borders."
-msgstr ""
-"Vârtejuri marine psihedelice, albastru de mare adâncă și chenare turcoaz."
+msgstr "Vârtejuri marine psihedelice, albastru de mare adâncă și chenare turcoaz."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:94
 msgid "Bright Moon"
@@ -2116,8 +1896,7 @@ msgstr "Bright Moon"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:95
 msgid "A pale moon over a dream valley, light, with a warm orange bar."
-msgstr ""
-"O lună palidă peste o vale de vis, luminos, cu o bară portocalie caldă."
+msgstr "O lună palidă peste o vale de vis, luminos, cu o bară portocalie caldă."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:99
 msgid "Monokai House"
@@ -2216,12 +1995,8 @@ msgid "feh failed: {error}"
 msgstr "feh a eșuat: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_widgets.py:42
-msgid ""
-"You are not in an Ohmychadwm session: this part is for your Ohmychadwm "
-"desktop. You see it at your next Ohmychadwm login, not here."
-msgstr ""
-"Nu ești într-o sesiune Ohmychadwm. Această parte este pentru desktopul tău "
-"Ohmychadwm. O vei vedea la următoarea autentificare în Ohmychadwm, nu aici."
+msgid "You are not in an Ohmychadwm session: this part is for your Ohmychadwm desktop. You see it at your next Ohmychadwm login, not here."
+msgstr "Nu ești într-o sesiune Ohmychadwm. Această parte este pentru desktopul tău Ohmychadwm. O vei vedea la următoarea autentificare în Ohmychadwm, nu aici."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_widgets.py:134
 msgid "Keep this change?"
@@ -2249,23 +2024,15 @@ msgid "Desktop Settings"
 msgstr "Setări desktop"
 
 #: po/ohmychadwm-tweak-tool.desktop.in:4
-msgid ""
-"Look, bar, wallpaper, displays, mouse, startup apps, default apps and keys "
-"for Ohmychadwm"
-msgstr ""
-"Aspect, bară, fundal, ecrane, mouse, aplicații la pornire, aplicații "
-"implicite și scurtături pentru Ohmychadwm"
+msgid "Look, bar, wallpaper, displays, mouse, startup apps, default apps and keys for Ohmychadwm"
+msgstr "Aspect, bară, fundal, ecrane, mouse, aplicații la pornire, aplicații implicite și scurtături pentru Ohmychadwm"
 
 #: po/ohmychadwm-tweak-tool.desktop.in:10
 msgid "theme;icons;cursor;font;appearance;gtk;lxappearance;chadwm;ohmychadwm;bar;gaps;wallpaper;display;mouse;touchpad;startup;keys"
 msgstr "temă;pictograme;cursor;font;aspect;gtk;lxappearance;chadwm;ohmychadwm;bară;spații;fundal;ecran;mouse;touchpad;pornire;scurtături"
 
-#~ msgid ""
-#~ "The wallpapers are not installed: the pictures are previews and the looks "
-#~ "can't be used yet."
-#~ msgstr ""
-#~ "Imaginile de fundal nu sunt instalate: pozele sunt previzualizări și "
-#~ "aspectele nu pot fi folosite încă."
+#~ msgid "The wallpapers are not installed: the pictures are previews and the looks can't be used yet."
+#~ msgstr "Imaginile de fundal nu sunt instalate: pozele sunt previzualizări și aspectele nu pot fi folosite încă."
 
 #~ msgid "Install the wallpapers"
 #~ msgstr "Instalează imaginile de fundal"
@@ -2277,8 +2044,7 @@ msgstr "temă;pictograme;cursor;font;aspect;gtk;lxappearance;chadwm;ohmychadwm;b
 #~ msgid "Position {number} from the left"
 #~ msgstr "Poziția {number} de la stânga"
 
-#~ msgid ""
-#~ "Two displays have the same position: give each display its own place."
+#~ msgid "Two displays have the same position: give each display its own place."
 #~ msgstr "Două ecrane au aceeași poziție: dă fiecărui ecran locul său."
 
 #~ msgid "the wallpaper (kiro-atelier-wallpapers)"
@@ -2287,9 +2053,5 @@ msgstr "temă;pictograme;cursor;font;aspect;gtk;lxappearance;chadwm;ohmychadwm;b
 #~ msgid "Rosé Pine Moon"
 #~ msgstr "Rosé Pine Moon"
 
-#~ msgid ""
-#~ "The app follows your system language. Pick another one to use that one "
-#~ "instead."
-#~ msgstr ""
-#~ "Aplicația folosește limba sistemului. Alege altă limbă dacă vrei să o "
-#~ "folosești în locul ei."
+#~ msgid "The app follows your system language. Pick another one to use that one instead."
+#~ msgstr "Aplicația folosește limba sistemului. Alege altă limbă dacă vrei să o folosești în locul ei."

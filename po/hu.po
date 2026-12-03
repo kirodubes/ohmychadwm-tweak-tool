@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ohmychadwm-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 07:52+0100\n"
+"POT-Creation-Date: 2026-12-03 08:03+0100\n"
 "PO-Revision-Date: 2026-10-31 12:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Hungarian\n"
@@ -123,9 +123,7 @@ msgstr "A visszaállítás nem sikerült: {error}"
 #: usr/share/ohmychadwm-tweak-tool/ott_display.py:524
 #, python-brace-format
 msgid "Layout kept and saved to {path}, so every login uses it."
-msgstr ""
-"Az elrendezés megtartva és mentve ide: {path}. Ezt használja minden "
-"bejelentkezéskor."
+msgstr "Az elrendezés megtartva és mentve ide: {path}. Ezt használja minden bejelentkezéskor."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:35
 msgid "best value — almost all goes to the project"
@@ -211,14 +209,8 @@ msgid "Support Kiro"
 msgstr "A Kiro támogatása"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:72
-msgid ""
-"Kiro and its tools are built by one person, for the community — and kept "
-"free. If the Ohmychadwm Tweak Tool saves you time, a little support keeps "
-"the work going. Thank you for being here."
-msgstr ""
-"A Kiro és eszközei egy ember munkái a közösségért, és ingyenesek maradnak. "
-"Ha az Ohmychadwm Tweak Tool időt spórol neked, egy kis támogatással "
-"segítheted a munka folytatását. Köszönöm, hogy itt vagy."
+msgid "Kiro and its tools are built by one person, for the community — and kept free. If the Ohmychadwm Tweak Tool saves you time, a little support keeps the work going. Thank you for being here."
+msgstr "A Kiro és eszközei egy ember munkái a közösségért, és ingyenesek maradnak. Ha az Ohmychadwm Tweak Tool időt spórol neked, egy kis támogatással segítheted a munka folytatását. Köszönöm, hogy itt vagy."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:90
 msgid "Close"
@@ -552,23 +544,16 @@ msgid "Terminal & file manager"
 msgstr "Terminál és fájlkezelő"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:45
-msgid ""
-"What the keys open. Written into ~/.config/ohmychadwm/sxhkd/sxhkdrc and used "
-"right away."
-msgstr ""
-"Miket nyitnak meg a gyorsbillentyűk. Mentés ide: ~/.config/ohmychadwm/sxhkd/"
-"sxhkdrc, a módosítások azonnal érvénybe lépnek."
+msgid "What the keys open. Written into ~/.config/ohmychadwm/sxhkd/sxhkdrc and used right away."
+msgstr "Miket nyitnak meg a gyorsbillentyűk. Mentés ide: ~/.config/ohmychadwm/sxhkd/sxhkdrc, a módosítások azonnal érvénybe lépnek."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:49
 msgid "Terminal"
 msgstr "Terminál"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:63
-msgid ""
-"~/.config/ohmychadwm is not set up for this user, so the keys can't be set."
-msgstr ""
-"A ~/.config/ohmychadwm nincs beállítva ehhez a felhasználóhoz, ezért a "
-"gyorsbillentyűk nem állíthatók be."
+msgid "~/.config/ohmychadwm is not set up for this user, so the keys can't be set."
+msgstr "A ~/.config/ohmychadwm nincs beállítva ehhez a felhasználóhoz, ezért a gyorsbillentyűk nem állíthatók be."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:65
 msgid "File types"
@@ -576,9 +561,7 @@ msgstr "Fájltípusok"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:66
 msgid "Which app opens links, folders and files (xdg-mime)."
-msgstr ""
-"Melyik alkalmazás nyissa meg a hivatkozásokat, mappákat és fájlokat (xdg-"
-"mime)."
+msgstr "Melyik alkalmazás nyissa meg a hivatkozásokat, mappákat és fájlokat (xdg-mime)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:82
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:89
@@ -655,23 +638,13 @@ msgstr "Ennyi másodperc tétlenség után rejtse el a sávot; 0 = soha"
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:258
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:146
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:31
-msgid ""
-"~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once "
-"first."
-msgstr ""
-"A ~/.config/ohmychadwm nincs beállítva ehhez a felhasználóhoz, előbb "
-"jelentkezz be egyszer az Ohmychadwm rendszerbe."
+msgid "~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once first."
+msgstr "A ~/.config/ohmychadwm nincs beállítva ehhez a felhasználóhoz, előbb jelentkezz be egyszer az Ohmychadwm rendszerbe."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:62
 #, python-brace-format
-msgid ""
-"Starts from what the bar theme “{theme}” sets; anything you change here "
-"stays when you pick another theme. Applying recompiles Ohmychadwm (asks your "
-"password once)."
-msgstr ""
-"A sáv témája („{theme}”) által megadott értékekből indul ki; az itt végzett "
-"módosítások másik téma választásakor is megmaradnak. Az Alkalmaz gomb "
-"újrafordítja az Ohmychadwm programot (egyszer jelszót kér)."
+msgid "Starts from what the bar theme “{theme}” sets; anything you change here stays when you pick another theme. Applying recompiles Ohmychadwm (asks your password once)."
+msgstr "A sáv témája („{theme}”) által megadott értékekből indul ki; az itt végzett módosítások másik téma választásakor is megmaradnak. Az Alkalmaz gomb újrafordítja az Ohmychadwm programot (egyszer jelszót kér)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:83
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:81
@@ -686,14 +659,11 @@ msgstr "A téma értékeinek használata"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:87
 msgid "Drop every change on this page, so the bar theme decides again"
-msgstr ""
-"Az oldal minden módosításának elvetése, hogy ismét a sáv témája határozza "
-"meg az értékeket"
+msgstr "Az oldal minden módosításának elvetése, hogy ismét a sáv témája határozza meg az értékeket"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:110
 msgid "The theme's values are loaded — press Apply to use them."
-msgstr ""
-"Betöltöttük a téma értékeit. Nyomd meg az Alkalmaz gombot a használatukhoz."
+msgstr "Betöltöttük a téma értékeit. Nyomd meg az Alkalmaz gombot a használatukhoz."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:135
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:164
@@ -703,8 +673,7 @@ msgstr "Alkalmazva. Indítsd újra az Ohmychadwm programot a megtekintéshez."
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:138
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:167
 msgid "Applied. Press Super+Shift+R to see it."
-msgstr ""
-"Alkalmazva. Nyomd meg a Super+Shift+R billentyűkombinációt a megtekintéshez."
+msgstr "Alkalmazva. Nyomd meg a Super+Shift+R billentyűkombinációt a megtekintéshez."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:140
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:169
@@ -723,26 +692,13 @@ msgid "Installing the new Ohmychadwm was cancelled or failed."
 msgstr "Az új Ohmychadwm telepítése megszakadt vagy nem sikerült."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:58
-msgid ""
-"You are not in an Ohmychadwm session: a change shows right away, but the "
-"saved layout is only used at your Ohmychadwm logins. This desktop keeps its "
-"own display settings."
-msgstr ""
-"Nem Ohmychadwm-munkamenetben vagy: a módosítás azonnal megjelenik, de a "
-"mentett elrendezést csak Ohmychadwm-bejelentkezéskor használja a rendszer. "
-"Ennek az asztali környezetnek saját kijelzőbeállításai vannak."
+msgid "You are not in an Ohmychadwm session: a change shows right away, but the saved layout is only used at your Ohmychadwm logins. This desktop keeps its own display settings."
+msgstr "Nem Ohmychadwm-munkamenetben vagy: a módosítás azonnal megjelenik, de a mentett elrendezést csak Ohmychadwm-bejelentkezéskor használja a rendszer. Ennek az asztali környezetnek saját kijelzőbeállításai vannak."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:63
 #, python-brace-format
-msgid ""
-"Changes are used right away. Keep them within {seconds} seconds and they are "
-"saved to {path} (arandr format, so arandr can edit it too) for every login, "
-"otherwise the old layout comes back."
-msgstr ""
-"A módosítások azonnal érvénybe lépnek. Tartsd meg őket {seconds} másodpercen "
-"belül, és a rendszer elmenti ide: {path} (arandr-formátumban, így az arandr "
-"programmal is szerkesztheted), és minden bejelentkezéskor ezt használja. Ha "
-"nem tartod meg őket, visszaáll a régi elrendezés."
+msgid "Changes are used right away. Keep them within {seconds} seconds and they are saved to {path} (arandr format, so arandr can edit it too) for every login, otherwise the old layout comes back."
+msgstr "A módosítások azonnal érvénybe lépnek. Tartsd meg őket {seconds} másodpercen belül, és a rendszer elmenti ide: {path} (arandr-formátumban, így az arandr programmal is szerkesztheted), és minden bejelentkezéskor ezt használja. Ha nem tartod meg őket, visszaáll a régi elrendezés."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:70
 #, python-brace-format
@@ -754,13 +710,8 @@ msgid "xrandr reports no connected display."
 msgstr "Az xrandr szerint nincs csatlakoztatott kijelző."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:88
-msgid ""
-"Drag the displays into the order they have on your desk, or click one and "
-"use the arrow keys. The numbers are the ones Identify shows."
-msgstr ""
-"Húzd a kijelzőket abba a sorrendbe, ahogy az asztalodon állnak, vagy "
-"kattints egyre, és használd a nyílbillentyűket. A számok ugyanazok, mint "
-"amiket az Azonosítás mutat."
+msgid "Drag the displays into the order they have on your desk, or click one and use the arrow keys. The numbers are the ones Identify shows."
+msgstr "Húzd a kijelzőket abba a sorrendbe, ahogy az asztalodon állnak, vagy kattints egyre, és használd a nyílbillentyűket. A számok ugyanazok, mint amiket az Azonosítás mutat."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:107
 msgid "On"
@@ -771,11 +722,8 @@ msgid "Identify"
 msgstr "Azonosítás"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:132
-msgid ""
-"Show each display's position, model and name on that display for a few "
-"seconds"
-msgstr ""
-"Néhány másodpercre megjeleníti minden kijelzőn a pozícióját, típusát és nevét"
+msgid "Show each display's position, model and name on that display for a few seconds"
+msgstr "Néhány másodpercre megjeleníti minden kijelzőn a pozícióját, típusát és nevét"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:236
 msgid "Every display has to touch another one: drag them together first."
@@ -843,19 +791,12 @@ msgstr "Érintőtábla"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:62
 #, python-brace-format
-msgid ""
-"Changes are used right away. Save keeps them for every login ({path}, asks "
-"your password once)."
-msgstr ""
-"A módosítások azonnal érvénybe lépnek. A Mentés minden bejelentkezésre "
-"megőrzi őket ({path}, egyszer jelszót kér)."
+msgid "Changes are used right away. Save keeps them for every login ({path}, asks your password once)."
+msgstr "A módosítások azonnal érvénybe lépnek. A Mentés minden bejelentkezésre megőrzi őket ({path}, egyszer jelszót kér)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:66
-msgid ""
-"No mouse or touchpad was found through xinput (is xorg-xinput installed?)."
-msgstr ""
-"Az xinput nem talált egeret vagy érintőtáblát (telepítve van az xorg-"
-"xinput?)."
+msgid "No mouse or touchpad was found through xinput (is xorg-xinput installed?)."
+msgstr "Az xinput nem talált egeret vagy érintőtáblát (telepítve van az xorg-xinput?)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:96
 msgid "Defaults"
@@ -863,8 +804,7 @@ msgstr "Alapértékek"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:97
 msgid "libinput's own defaults — press Save to keep them"
-msgstr ""
-"A libinput saját alapértékei. Nyomd meg a Mentés gombot a megőrzésükhöz."
+msgstr "A libinput saját alapértékei. Nyomd meg a Mentés gombot a megőrzésükhöz."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:99
 msgid "Save"
@@ -876,9 +816,7 @@ msgstr "Néhány beállítást nem sikerült használni:"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:139
 msgid "Defaults loaded and used now — press Save to keep them."
-msgstr ""
-"Az alapértékek betöltve és használatban vannak. Nyomd meg a Mentés gombot a "
-"megőrzésükhöz."
+msgstr "Az alapértékek betöltve és használatban vannak. Nyomd meg a Mentés gombot a megőrzésükhöz."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:156
 msgid "Saved. Every login uses these settings now."
@@ -905,12 +843,8 @@ msgstr "Billentyűzetkiosztások"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:50
 #, python-brace-format
-msgid ""
-"Pick the layout you type with. Add a second one to switch between them with "
-"{keys}."
-msgstr ""
-"Válaszd ki a kiosztást, amellyel gépelsz. Adj hozzá egy másodikat, és válts "
-"köztük ezzel: {keys}."
+msgid "Pick the layout you type with. Add a second one to switch between them with {keys}."
+msgstr "Válaszd ki a kiosztást, amellyel gépelsz. Adj hozzá egy másodikat, és válts köztük ezzel: {keys}."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:55
 msgid "First layout"
@@ -922,23 +856,15 @@ msgstr "Második kiosztás"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:60
 msgid "Saved for the whole computer: XFCE and the login screen use it too."
-msgstr ""
-"Mentve az egész számítógépre: az XFCE és a bejelentkezési képernyő is ezt "
-"használja."
+msgstr "Mentve az egész számítógépre: az XFCE és a bejelentkezési képernyő is ezt használja."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:62
 msgid "Workspace keys"
 msgstr "Munkaterület-billentyűk"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:63
-msgid ""
-"The keys Ohmychadwm listens for to switch workspaces. AZERTY keyboards have "
-"no plain number keys, so they need their own set. Changing it rebuilds "
-"Ohmychadwm."
-msgstr ""
-"A billentyűk, amelyekkel az Ohmychadwm munkaterületet vált. Az AZERTY "
-"billentyűzeteken nincsenek közvetlen számbillentyűk, ezért saját készlet "
-"kell nekik. A módosítás újrafordítja az Ohmychadwm-et."
+msgid "The keys Ohmychadwm listens for to switch workspaces. AZERTY keyboards have no plain number keys, so they need their own set. Changing it rebuilds Ohmychadwm."
+msgstr "A billentyűk, amelyekkel az Ohmychadwm munkaterületet vált. Az AZERTY billentyűzeteken nincsenek közvetlen számbillentyűk, ezért saját készlet kell nekik. A módosítás újrafordítja az Ohmychadwm-et."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:66
 msgid "QWERTY (US / world)"
@@ -949,12 +875,8 @@ msgid "AZERTY (Belgian / French)"
 msgstr "AZERTY (belga / francia)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:130
-msgid ""
-"Your first layout and the workspace keys don't match: the workspace keys may "
-"not work."
-msgstr ""
-"Az első kiosztásod és a munkaterület-billentyűk nem egyeznek: ezek a "
-"billentyűk lehet, hogy nem működnek."
+msgid "Your first layout and the workspace keys don't match: the workspace keys may not work."
+msgstr "Az első kiosztásod és a munkaterület-billentyűk nem egyeznek: ezek a billentyűk lehet, hogy nem működnek."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:139
 #, python-brace-format
@@ -977,20 +899,12 @@ msgid "Saved, but switching this session failed: {error}"
 msgstr "Mentve, de a váltás ebben a munkamenetben nem sikerült: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:28
-msgid ""
-"You are not in an Ohmychadwm session: these are Ohmychadwm's keys, not the "
-"ones of the desktop you are in now."
-msgstr ""
-"Nem Ohmychadwm-munkamenetben vagy: ezek az Ohmychadwm gyorsbillentyűi, nem a "
-"most használt asztalé."
+msgid "You are not in an Ohmychadwm session: these are Ohmychadwm's keys, not the ones of the desktop you are in now."
+msgstr "Nem Ohmychadwm-munkamenetben vagy: ezek az Ohmychadwm gyorsbillentyűi, nem a most használt asztalé."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:30
-msgid ""
-"From ~/.config/ohmychadwm/sxhkd/sxhkdrc and the keys of ~/.config/ohmychadwm/"
-"chadwm/config.def.h, as they are now."
-msgstr ""
-"A ~/.config/ohmychadwm/sxhkd/sxhkdrc fájlból és a ~/.config/ohmychadwm/"
-"chadwm/config.def.h fájl gyorsbillentyűiből, a jelenlegi állapot szerint."
+msgid "From ~/.config/ohmychadwm/sxhkd/sxhkdrc and the keys of ~/.config/ohmychadwm/chadwm/config.def.h, as they are now."
+msgstr "A ~/.config/ohmychadwm/sxhkd/sxhkdrc fájlból és a ~/.config/ohmychadwm/chadwm/config.def.h fájl gyorsbillentyűiből, a jelenlegi állapot szerint."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:34
 msgid "Search keys or actions"
@@ -1038,14 +952,8 @@ msgid "Applications"
 msgstr "Alkalmazások"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:173
-msgid ""
-"Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your "
-"desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor "
-"and font."
-msgstr ""
-"A Thunar és minden GTK 2, 3 és 4 alkalmazás használja. Minden asztali "
-"környezetben közös: az Xfce4, az Ohmychadwm és a többi is ugyanazt a témát, "
-"ikonkészletet, kurzort és betűkészletet használja."
+msgid "Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor and font."
+msgstr "A Thunar és minden GTK 2, 3 és 4 alkalmazás használja. Minden asztali környezetben közös: az Xfce4, az Ohmychadwm és a többi is ugyanazt a témát, ikonkészletet, kurzort és betűkészletet használja."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:188
 msgid "Theme"
@@ -1056,25 +964,16 @@ msgid "Force this theme on every app (system-wide)"
 msgstr "A téma kényszerítése minden alkalmazásra (rendszerszinten)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:193
-msgid ""
-"Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; "
-"shows after re-login."
-msgstr ""
-"A Kiro alapértelmezésének megfelelően beállítja a GTK_THEME értékét az /etc/"
-"environment fájlban. Jelszót kér; kijelentkezés és újbóli bejelentkezés után "
-"lép érvénybe."
+msgid "Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; shows after re-login."
+msgstr "A Kiro alapértelmezésének megfelelően beállítja a GTK_THEME értékét az /etc/environment fájlban. Jelszót kér; kijelentkezés és újbóli bejelentkezés után lép érvénybe."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:204
 msgid "Also use this cursor on the login screen and as the system default"
 msgstr "Ez a kurzor a bejelentkezésnél és rendszeralapértelmezésként is"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:207
-msgid ""
-"Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs "
-"your password."
-msgstr ""
-"Beállítja a /usr/share/icons/default mappát és az SDDM CursorTheme / "
-"CursorSize értékét. Jelszót kér."
+msgid "Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs your password."
+msgstr "Beállítja a /usr/share/icons/default mappát és az SDDM CursorTheme / CursorSize értékét. Jelszót kér."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:217
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
@@ -1109,9 +1008,7 @@ msgstr "Sötét"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:245
 msgid "Preferred style for apps that follow it (GTK 4 / libadwaita)"
-msgstr ""
-"Előnyben részesített stílus az ezt követő alkalmazásoknak (GTK 4 / "
-"libadwaita)"
+msgstr "Előnyben részesített stílus az ezt követő alkalmazásoknak (GTK 4 / libadwaita)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:246
 msgid "Style"
@@ -1122,12 +1019,8 @@ msgid "Ohmychadwm bar"
 msgstr "Ohmychadwm sávja"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:264
-msgid ""
-"Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks "
-"your password once)."
-msgstr ""
-"A felső sáv színei és betűkészlete. Módosításkor újrafordul az Ohmychadwm "
-"(egyszer jelszót kér)."
+msgid "Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks your password once)."
+msgstr "A felső sáv színei és betűkészlete. Módosításkor újrafordul az Ohmychadwm (egyszer jelszót kér)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:274
 msgid "Also use the font above for the bar"
@@ -1139,27 +1032,17 @@ msgstr "Kiro-alapérték visszaállítása"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:309
 msgid "This theme has no GTK 4 version — GTK 4 apps will look like Adwaita."
-msgstr ""
-"Ehhez a témához nincs GTK 4-verzió, ezért a GTK 4 alkalmazások Adwaita "
-"megjelenésűek lesznek."
+msgstr "Ehhez a témához nincs GTK 4-verzió, ezért a GTK 4 alkalmazások Adwaita megjelenésűek lesznek."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:313
 #, python-brace-format
-msgid ""
-"“{name}” has no dark version, so most apps stay light. Pick a dark theme "
-"above."
-msgstr ""
-"A(z) „{name}” témának nincs sötét változata, ezért a legtöbb alkalmazás "
-"világos marad. Válassz fent egy sötét témát."
+msgid "“{name}” has no dark version, so most apps stay light. Pick a dark theme above."
+msgstr "A(z) „{name}” témának nincs sötét változata, ezért a legtöbb alkalmazás világos marad. Válassz fent egy sötét témát."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:314
 #, python-brace-format
-msgid ""
-"“{name}” has no light version, so most apps stay dark. Pick a light theme "
-"above."
-msgstr ""
-"A(z) „{name}” témának nincs világos változata, ezért a legtöbb alkalmazás "
-"sötét marad. Válassz fent egy világos témát."
+msgid "“{name}” has no light version, so most apps stay dark. Pick a light theme above."
+msgstr "A(z) „{name}” témának nincs világos változata, ezért a legtöbb alkalmazás sötét marad. Válassz fent egy világos témát."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:317
 #, python-brace-format
@@ -1177,26 +1060,17 @@ msgid "Use {theme}"
 msgstr "{theme} használata"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:341
-msgid ""
-"Without it, apps follow your personal settings — some GTK 4 / libadwaita "
-"apps may keep their own look."
-msgstr ""
-"Nélküle az alkalmazások a személyes beállításaidat követik. Néhány GTK 4 / "
-"libadwaita alkalmazás megtarthatja a saját megjelenését."
+msgid "Without it, apps follow your personal settings — some GTK 4 / libadwaita apps may keep their own look."
+msgstr "Nélküle az alkalmazások a személyes beállításaidat követik. Néhány GTK 4 / libadwaita alkalmazás megtarthatja a saját megjelenését."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:366
 #, python-brace-format
-msgid ""
-"“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
-msgstr ""
-"A(z) „{family}” nem Nerd Font, ezért a sáv munkaterületikonjai üres "
-"négyzetként jelenhetnek meg."
+msgid "“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
+msgstr "A(z) „{family}” nem Nerd Font, ezért a sáv munkaterületikonjai üres négyzetként jelenhetnek meg."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:426
 msgid "Kiro defaults loaded for everything — press Apply to use them."
-msgstr ""
-"A Kiro alapértékei mindenhez betöltve. Nyomd meg az Alkalmaz gombot a "
-"használatukhoz."
+msgstr "A Kiro alapértékei mindenhez betöltve. Nyomd meg az Alkalmaz gombot a használatukhoz."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:456
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:353
@@ -1210,21 +1084,17 @@ msgstr "Jelentkezz ki, majd vissza a rendszerszintű téma használatához."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:460
 msgid "Applied. Restart Ohmychadwm to see the new bar."
-msgstr ""
-"Alkalmazva. Indítsd újra az Ohmychadwm programot az új sáv megjelenítéséhez."
+msgstr "Alkalmazva. Indítsd újra az Ohmychadwm programot az új sáv megjelenítéséhez."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:463
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:361
 msgid "Applied. Press Super+Shift+R to see the new bar."
-msgstr ""
-"Alkalmazva. Nyomd meg a Super+Shift+R billentyűkombinációt az új sáv "
-"megjelenítéséhez."
+msgstr "Alkalmazva. Nyomd meg a Super+Shift+R billentyűkombinációt az új sáv megjelenítéséhez."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:465
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:362
 msgid "Applied. The new bar shows at your next Ohmychadwm login."
-msgstr ""
-"Alkalmazva. Az új sáv a következő Ohmychadwm-bejelentkezéskor jelenik meg."
+msgstr "Alkalmazva. Az új sáv a következő Ohmychadwm-bejelentkezéskor jelenik meg."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:467
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:357
@@ -1234,8 +1104,7 @@ msgstr "Alkalmazva. Jelentkezz ki és be, hogy mindenhol lásd az új témát."
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:469
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:358
 msgid "Applied. Apps you open from now on use the new look."
-msgstr ""
-"Alkalmazva. A mostantól megnyitott alkalmazások az új megjelenést használják."
+msgstr "Alkalmazva. A mostantól megnyitott alkalmazások az új megjelenést használják."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:38
 msgid "Floating"
@@ -1335,18 +1204,8 @@ msgid "When {app} opens: {placement}"
 msgstr "{app} megnyitásakor: {placement}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:150
-msgid ""
-"Choose on which screen and workspace an app opens, and whether it floats. "
-"Open windows are listed first. Saving a rule recompiles Ohmychadwm (asks "
-"your password); it takes effect the next time the app opens a window. Tick "
-"“Also start it at login” to have it open there by itself when you log in."
-msgstr ""
-"Válaszd ki, melyik képernyőn és munkaterületen nyíljon meg egy alkalmazás, "
-"és lebegjen-e. A nyitott ablakok vannak elöl. Egy szabály mentése "
-"újrafordítja az Ohmychadwm-et (jelszót kér); a szabály attól kezdve "
-"érvényes, amikor az alkalmazás legközelebb ablakot nyit. Jelöld be az "
-"„Indítás bejelentkezéskor is” lehetőséget, hogy bejelentkezéskor magától ott "
-"nyíljon meg."
+msgid "Choose on which screen and workspace an app opens, and whether it floats. Open windows are listed first. Saving a rule recompiles Ohmychadwm (asks your password); it takes effect the next time the app opens a window. Tick “Also start it at login” to have it open there by itself when you log in."
+msgstr "Válaszd ki, melyik képernyőn és munkaterületen nyíljon meg egy alkalmazás, és lebegjen-e. A nyitott ablakok vannak elöl. Egy szabály mentése újrafordítja az Ohmychadwm-et (jelszót kér); a szabály attól kezdve érvényes, amikor az alkalmazás legközelebb ablakot nyit. Jelöld be az „Indítás bejelentkezéskor is” lehetőséget, hogy bejelentkezéskor magától ott nyíljon meg."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:158
 msgid "Reading the open windows…"
@@ -1386,13 +1245,8 @@ msgid "Go to it when it opens"
 msgstr "Odaváltás megnyitáskor"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:175
-msgid ""
-"Switches to its screen and workspace when the app opens a window, so it is "
-"in front of you; also after you log in when it starts at login."
-msgstr ""
-"Az alkalmazás képernyőjére és munkaterületére vált, amikor az ablakot nyit, "
-"így az ablak előtted lesz; bejelentkezés után is, ha az alkalmazás "
-"bejelentkezéskor indul."
+msgid "Switches to its screen and workspace when the app opens a window, so it is in front of you; also after you log in when it starts at login."
+msgstr "Az alkalmazás képernyőjére és munkaterületére vált, amikor az ablakot nyit, így az ablak előtted lesz; bejelentkezés után is, ha az alkalmazás bejelentkezéskor indul."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:183
 msgid "Refresh"
@@ -1407,23 +1261,12 @@ msgid "Save rule"
 msgstr "Szabály mentése"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:197
-msgid ""
-"Screens are numbered the way Ohmychadwm counts them: the primary screen is "
-"screen 1, wherever it stands, so look at left and right. Rearranging your "
-"screens on the Displays page can change the numbers."
-msgstr ""
-"A képernyők számozása az Ohmychadwm számolását követi: az elsődleges "
-"képernyő az 1. képernyő, bárhol is áll, ezért figyelj a bal és jobb oldalra. "
-"Ha a Kijelzők oldalon átrendezed a képernyőket, a számok megváltozhatnak."
+msgid "Screens are numbered the way Ohmychadwm counts them: the primary screen is screen 1, wherever it stands, so look at left and right. Rearranging your screens on the Displays page can change the numbers."
+msgstr "A képernyők számozása az Ohmychadwm számolását követi: az elsődleges képernyő az 1. képernyő, bárhol is áll, ezért figyelj a bal és jobb oldalra. Ha a Kijelzők oldalon átrendezed a képernyőket, a számok megváltozhatnak."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:201
-msgid ""
-"Your workspace keys don't match your keyboard layout, so “Go to it when it "
-"opens” can't switch workspaces for you. Fix it on the Keyboard page."
-msgstr ""
-"A munkaterület-billentyűid nem illenek a billentyűzetkiosztásodhoz, ezért az "
-"„Odaváltás megnyitáskor” nem tud munkaterületet váltani helyetted. Javítsd a "
-"Billentyűzet oldalon."
+msgid "Your workspace keys don't match your keyboard layout, so “Go to it when it opens” can't switch workspaces for you. Fix it on the Keyboard page."
+msgstr "A munkaterület-billentyűid nem illenek a billentyűzetkiosztásodhoz, ezért az „Odaváltás megnyitáskor” nem tud munkaterületet váltani helyetted. Javítsd a Billentyűzet oldalon."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:213
 #, python-brace-format
@@ -1438,9 +1281,7 @@ msgstr "{title}  ({window_class})"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:216
 msgid "No apps found: open the app, then press Refresh"
-msgstr ""
-"Nem található alkalmazás: nyisd meg az alkalmazást, majd nyomd meg a "
-"Frissítés gombot"
+msgstr "Nem található alkalmazás: nyisd meg az alkalmazást, majd nyomd meg a Frissítés gombot"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:219
 #, python-brace-format
@@ -1467,31 +1308,20 @@ msgstr "Megnyitáskor odaváltasz."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:262
 #, python-brace-format
-msgid ""
-"Starts “{command}” when you log in; it shows on the Startup apps page too."
-msgstr ""
-"Bejelentkezéskor elindítja: „{command}”; az Automatikus indítás oldalon is "
-"megjelenik."
+msgid "Starts “{command}” when you log in; it shows on the Startup apps page too."
+msgstr "Bejelentkezéskor elindítja: „{command}”; az Automatikus indítás oldalon is megjelenik."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:263
 msgid "No start command found for this app: add it on the Startup apps page."
-msgstr ""
-"Nem található indítóparancs ehhez az alkalmazáshoz: add hozzá az Automatikus "
-"indítás oldalon."
+msgstr "Nem található indítóparancs ehhez az alkalmazáshoz: add hozzá az Automatikus indítás oldalon."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:273
 msgid "No rules yet: apps open on the current screen and workspace."
-msgstr ""
-"Még nincsenek szabályok: az alkalmazások az aktuális képernyőn és "
-"munkaterületen nyílnak meg."
+msgstr "Még nincsenek szabályok: az alkalmazások az aktuális képernyőn és munkaterületen nyílnak meg."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:275
-msgid ""
-"Rules now. They move an app's window when it opens; only the ones marked "
-"“starts at login” open by themselves."
-msgstr ""
-"Jelenlegi szabályok. Megnyitáskor áthelyezik az alkalmazás ablakát; csak az "
-"„indul bejelentkezéskor” jelölésűek nyílnak meg maguktól."
+msgid "Rules now. They move an app's window when it opens; only the ones marked “starts at login” open by themselves."
+msgstr "Jelenlegi szabályok. Megnyitáskor áthelyezik az alkalmazás ablakát; csak az „indul bejelentkezéskor” jelölésűek nyílnak meg maguktól."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:283
 #, python-brace-format
@@ -1504,9 +1334,7 @@ msgstr "Szerkesztés"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:290
 msgid "Put this rule in the form below: change it, then press Save rule"
-msgstr ""
-"A szabály betöltése a lenti űrlapba: módosítsd, majd nyomd meg a Szabály "
-"mentése gombot"
+msgstr "A szabály betöltése a lenti űrlapba: módosítsd, majd nyomd meg a Szabály mentése gombot"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:294
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:72
@@ -1529,18 +1357,12 @@ msgstr "Bejelentkezés után: {screens}."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:312
 msgid "No apps found: open the app, then press Refresh."
-msgstr ""
-"Nem található alkalmazás: nyisd meg az alkalmazást, majd nyomd meg a "
-"Frissítés gombot."
+msgstr "Nem található alkalmazás: nyisd meg az alkalmazást, majd nyomd meg a Frissítés gombot."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:319
 #, python-brace-format
-msgid ""
-"Choose a screen, a workspace or floating for {name}: as it is, the rule "
-"would change nothing."
-msgstr ""
-"Válassz képernyőt, munkaterületet vagy lebegést ehhez: {name}. Így a szabály "
-"semmit sem változtatna."
+msgid "Choose a screen, a workspace or floating for {name}: as it is, the rule would change nothing."
+msgstr "Válassz képernyőt, munkaterületet vagy lebegést ehhez: {name}. Így a szabály semmit sem változtatna."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:327
 #, python-brace-format
@@ -1554,9 +1376,7 @@ msgstr "Ez a szabály már létezik."
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:348
 #, python-brace-format
 msgid "The rule for {name} is in the form: change it, then press Save rule."
-msgstr ""
-"A szabály az űrlapban van ({name}): módosítsd, majd nyomd meg a Szabály "
-"mentése gombot."
+msgstr "A szabály az űrlapban van ({name}): módosítsd, majd nyomd meg a Szabály mentése gombot."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:356
 #, python-brace-format
@@ -1571,8 +1391,7 @@ msgstr "A szabály már nem létezett: {name}."
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:375
 #, python-brace-format
 msgid "Could not change the startup apps: {error}"
-msgstr ""
-"Nem sikerült módosítani az automatikusan induló alkalmazásokat: {error}"
+msgstr "Nem sikerült módosítani az automatikusan induló alkalmazásokat: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:376
 msgid "It no longer starts at login."
@@ -1592,21 +1411,15 @@ msgstr "Indítsd újra az Ohmychadwm-et a módosítás érvényesítéséhez."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:417
 msgid "Press Super+Shift+R to use it."
-msgstr ""
-"Nyomd meg a Super+Shift+R billentyűkombinációt a módosítás érvényesítéséhez."
+msgstr "Nyomd meg a Super+Shift+R billentyűkombinációt a módosítás érvényesítéséhez."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:419
 msgid "It shows at your next Ohmychadwm login."
 msgstr "A következő Ohmychadwm-bejelentkezéskor jelenik meg."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:34
-msgid ""
-"What Ohmychadwm starts when you log in (the run lines of ~/.config/"
-"ohmychadwm/scripts/run.sh). Changes show at your next login."
-msgstr ""
-"Mit indít el az Ohmychadwm bejelentkezéskor (~/.config/ohmychadwm/scripts/"
-"run.sh futtatási sorai). A módosítások a következő bejelentkezéskor lépnek "
-"érvénybe."
+msgid "What Ohmychadwm starts when you log in (the run lines of ~/.config/ohmychadwm/scripts/run.sh). Changes show at your next login."
+msgstr "Mit indít el az Ohmychadwm bejelentkezéskor (~/.config/ohmychadwm/scripts/run.sh futtatási sorai). A módosítások a következő bejelentkezéskor lépnek érvénybe."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:39
 #, python-brace-format
@@ -1633,12 +1446,8 @@ msgstr "{command}: a következő bejelentkezéstől kikapcsolva."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:86
 #, python-brace-format
-msgid ""
-"Careful: Ohmychadwm needs {program} (bar status, password prompts or "
-"notifications)."
-msgstr ""
-"Figyelem: az Ohmychadwm működéséhez szükség van erre: {program} (sávállapot, "
-"jelszókérés vagy értesítések)."
+msgid "Careful: Ohmychadwm needs {program} (bar status, password prompts or notifications)."
+msgstr "Figyelem: az Ohmychadwm működéséhez szükség van erre: {program} (sávállapot, jelszókérés vagy értesítések)."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:97
 #, python-brace-format
@@ -1651,14 +1460,8 @@ msgid "Could not write run.sh: {error}"
 msgstr "A run.sh fájlt nem sikerült kiírni: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:95
-msgid ""
-"Click a picture to use its whole look: wallpaper, bar colours, window "
-"border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, "
-"and your password is asked once."
-msgstr ""
-"Kattints egy képre, hogy a teljes megjelenését használd: háttérkép, "
-"sávszínek, ablakkeret, GTK-téma, ikonok és kurzor. Az Ohmychadwm újrafordul "
-"és újraindul, és a jelszavad egyszer kérjük."
+msgid "Click a picture to use its whole look: wallpaper, bar colours, window border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, and your password is asked once."
+msgstr "Kattints egy képre, hogy a teljes megjelenését használd: háttérkép, sávszínek, ablakkeret, GTK-téma, ikonok és kurzor. Az Ohmychadwm újrafordul és újraindul, és a jelszavad egyszer kérjük."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:97
 msgid "Also the login screen (SDDM): the same wallpaper and cursor"
@@ -1673,60 +1476,48 @@ msgid "This login screen theme can't show another wallpaper."
 msgstr "Ez a bejelentkezési téma nem tud más háttérképet mutatni."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:107
-msgid ""
-"Some parts of the looks are not installed. The looks still work: for a "
-"missing part they keep what you have now."
-msgstr ""
+msgid "Some parts of the looks are not installed. The looks still work: for a missing part they keep what you have now."
+msgstr "A megjelenések néhány része nincs telepítve. A megjelenések így is működnek: egy hiányzó résznél megtartják, ami most nálad van."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:109
 msgid "Install what's missing…"
-msgstr ""
+msgstr "Hiányzók telepítése…"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "Cursors"
-msgstr "Kurzor"
+msgstr "Kurzorok"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "GTK and icon themes"
-msgstr "egy ikontéma"
+msgstr "GTK- és ikontémák"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
-#, fuzzy
 msgid "Wallpapers"
-msgstr "Háttérkép"
+msgstr "Háttérképek"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:155
 msgid "Install what's missing"
-msgstr ""
+msgstr "Hiányzók telepítése"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:160
-#, fuzzy
-msgid ""
-"Tick what to install. A terminal opens: you see every step and type your "
-"password there."
-msgstr "Terminált nyit: minden lépést látsz, és ott írod be a jelszavad."
+msgid "Tick what to install. A terminal opens: you see every step and type your password there."
+msgstr "Jelöld be, mit szeretnél telepíteni. Megnyílik egy terminál: minden lépést látsz, és ott írod be a jelszavad."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:170
 msgid "Cancel"
-msgstr ""
+msgstr "Mégse"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:171
 msgid "Install"
-msgstr ""
+msgstr "Telepítés"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:198
-#, fuzzy
-msgid ""
-"A terminal window opened. The looks become usable as their parts come in."
-msgstr ""
-"Megnyílt egy terminálablak. A megjelenések a háttérképek telepítése után "
-"használhatók."
+msgid "A terminal window opened. The looks use each part as soon as it is installed."
+msgstr "Megnyílt egy terminálablak. A megjelenések minden részt használnak, amint telepítve van."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:218
 msgid "Installed. The looks use the new parts from now on."
-msgstr ""
+msgstr "Telepítve. A megjelenések mostantól az új részeket használják."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:239
 msgid "Dark, bar at the bottom."
@@ -1770,9 +1561,9 @@ msgid "Use the look “{name}”"
 msgstr "A(z) „{name}” megjelenés használata"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:266
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Not installed, so yours stay: {what}"
-msgstr "Nincs telepítve: {what}"
+msgstr "Nincs telepítve, a jelenlegi marad: {what}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:276
 #, python-brace-format
@@ -1793,11 +1584,8 @@ msgid "Applied. Ohmychadwm restarted with the new bar."
 msgstr "Alkalmazva. Az Ohmychadwm az új sávval újraindult."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:373
-msgid ""
-"Applied. Log out and back in once to see the new bar and window borders."
-msgstr ""
-"Alkalmazva. Jelentkezz ki és be egyszer, hogy lásd az új sávot és "
-"ablakkereteket."
+msgid "Applied. Log out and back in once to see the new bar and window borders."
+msgstr "Alkalmazva. Jelentkezz ki és be egyszer, hogy lásd az új sávot és ablakkereteket."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:28
 msgid "Updates"
@@ -1821,12 +1609,8 @@ msgid "Look again"
 msgstr "Újra megnézem"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:49
-msgid ""
-"A new kernel is installed. Restart to use it; until then some devices may "
-"not work."
-msgstr ""
-"Új kernel van telepítve. Indítsd újra a használatához; addig egyes eszközök "
-"nem biztos, hogy működnek."
+msgid "A new kernel is installed. Restart to use it; until then some devices may not work."
+msgstr "Új kernel van telepítve. Indítsd újra a használatához; addig egyes eszközök nem biztos, hogy működnek."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:57
 msgid "Kiro News"
@@ -1890,9 +1674,7 @@ msgstr "Következő (Variety)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:86
 msgid "fill: cover the screen · scale: stretch · center · max: fit · tile"
-msgstr ""
-"kitöltés: a képernyő lefedése · méretezés: nyújtás · középre · maximum: "
-"illesztés · mozaik"
+msgstr "kitöltés: a képernyő lefedése · méretezés: nyújtás · középre · maximum: illesztés · mozaik"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:87
 msgid "Apply wallpaper"
@@ -1932,11 +1714,8 @@ msgid "Variety is not installed."
 msgstr "A Variety nincs telepítve."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:215
-msgid ""
-"Variety started. Pick this source again in a minute to see its downloads."
-msgstr ""
-"A Variety elindult. Egy perc múlva válaszd újra ezt a forrást a letöltések "
-"megtekintéséhez."
+msgid "Variety started. Pick this source again in a minute to see its downloads."
+msgstr "A Variety elindult. Egy perc múlva válaszd újra ezt a forrást a letöltések megtekintéséhez."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:174
 msgid "Search settings"
@@ -2215,12 +1994,8 @@ msgid "feh failed: {error}"
 msgstr "A feh hibát jelzett: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_widgets.py:42
-msgid ""
-"You are not in an Ohmychadwm session: this part is for your Ohmychadwm "
-"desktop. You see it at your next Ohmychadwm login, not here."
-msgstr ""
-"Nem Ohmychadwm-munkamenetben vagy: ez a rész az Ohmychadwm-asztalodhoz "
-"tartozik. A következő Ohmychadwm-bejelentkezéskor látod, nem itt."
+msgid "You are not in an Ohmychadwm session: this part is for your Ohmychadwm desktop. You see it at your next Ohmychadwm login, not here."
+msgstr "Nem Ohmychadwm-munkamenetben vagy: ez a rész az Ohmychadwm-asztalodhoz tartozik. A következő Ohmychadwm-bejelentkezéskor látod, nem itt."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_widgets.py:134
 msgid "Keep this change?"
@@ -2247,25 +2022,15 @@ msgid "Desktop Settings"
 msgstr "Asztali beállítások"
 
 #: po/ohmychadwm-tweak-tool.desktop.in:4
-msgid ""
-"Look, bar, wallpaper, displays, mouse, startup apps, default apps and keys "
-"for Ohmychadwm"
-msgstr ""
-"Megjelenés, sáv, háttérkép, kijelzők, egér, automatikus indítás, "
-"alapalkalmazások és gyorsbillentyűk az Ohmychadwm rendszerhez"
+msgid "Look, bar, wallpaper, displays, mouse, startup apps, default apps and keys for Ohmychadwm"
+msgstr "Megjelenés, sáv, háttérkép, kijelzők, egér, automatikus indítás, alapalkalmazások és gyorsbillentyűk az Ohmychadwm rendszerhez"
 
 #: po/ohmychadwm-tweak-tool.desktop.in:10
 msgid "theme;icons;cursor;font;appearance;gtk;lxappearance;chadwm;ohmychadwm;bar;gaps;wallpaper;display;mouse;touchpad;startup;keys"
-msgstr ""
-"téma;ikonok;kurzor;betűkészlet;megjelenés;gtk;lxappearance;chadwm;ohmychadwm;sáv;térközök;háttérkép;kijelző;egér;érintőtábla;automatikus "
-"indítás;gyorsbillentyűk"
+msgstr "téma;ikonok;kurzor;betűkészlet;megjelenés;gtk;lxappearance;chadwm;ohmychadwm;sáv;térközök;háttérkép;kijelző;egér;érintőtábla;automatikus indítás;gyorsbillentyűk"
 
-#~ msgid ""
-#~ "The wallpapers are not installed: the pictures are previews and the looks "
-#~ "can't be used yet."
-#~ msgstr ""
-#~ "A háttérképek nincsenek telepítve: a képek csak előnézetek, a "
-#~ "megjelenések még nem használhatók."
+#~ msgid "The wallpapers are not installed: the pictures are previews and the looks can't be used yet."
+#~ msgstr "A háttérképek nincsenek telepítve: a képek csak előnézetek, a megjelenések még nem használhatók."
 
 #~ msgid "Install the wallpapers"
 #~ msgstr "Háttérképek telepítése"
@@ -2277,10 +2042,8 @@ msgstr ""
 #~ msgid "Position {number} from the left"
 #~ msgstr "{number}. pozíció balról"
 
-#~ msgid ""
-#~ "Two displays have the same position: give each display its own place."
-#~ msgstr ""
-#~ "Két kijelzőnek ugyanaz a pozíciója: adj minden kijelzőnek saját helyet."
+#~ msgid "Two displays have the same position: give each display its own place."
+#~ msgstr "Két kijelzőnek ugyanaz a pozíciója: adj minden kijelzőnek saját helyet."
 
 #~ msgid "the wallpaper (kiro-atelier-wallpapers)"
 #~ msgstr "a háttérkép (kiro-atelier-wallpapers)"
@@ -2288,9 +2051,5 @@ msgstr ""
 #~ msgid "Rosé Pine Moon"
 #~ msgstr "Rosé Pine Moon"
 
-#~ msgid ""
-#~ "The app follows your system language. Pick another one to use that one "
-#~ "instead."
-#~ msgstr ""
-#~ "Az alkalmazás a rendszer nyelvét követi. Válassz egy másikat, ha azt "
-#~ "szeretnéd használni."
+#~ msgid "The app follows your system language. Pick another one to use that one instead."
+#~ msgstr "Az alkalmazás a rendszer nyelvét követi. Válassz egy másikat, ha azt szeretnéd használni."

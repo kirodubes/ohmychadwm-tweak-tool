@@ -195,7 +195,7 @@ class ThemesPage:
         if not ok:
             set_status(self._status, msg, error=True)
             return
-        set_status(self._status, _("A terminal window opened. The looks become usable as their parts come in."))
+        set_status(self._status, _("A terminal window opened. The looks use each part as soon as it is installed."))
         self._waiting = set(packages)
         if not self._watch_id:
             self._watch_id = GLib.timeout_add_seconds(_INSTALL_CHECK_S, self._check_installed)

@@ -23,7 +23,12 @@
   installed elsewhere when you come back to it.
 - Tested on the `arch-pure` VM: popup with all three groups, one terminal install of 8 packages, 18 of 18 looks
   usable; then with wallpapers and cursors removed, Venom applied its bar, Arc-Dark and neo-candy icons and kept the
-  wallpaper and cursor. New strings are English until translated.
+  wallpaper and cursor; then the built package 26.12-01 from the repo the same way.
+- **Translations:** the 12 new Themes texts in all 13 languages (461/461 each), drafted and then checked in a separate
+  review pass with back-translations. That pass fixed "so yours stay: {what}" in most languages (a singular "the
+  current one" clashed with a list of parts), Turkish to the polite form like the rest of its file (also the older
+  "Opens a terminal…"), and French no-break spaces before ":" (also the older "Non installé : {what}" and "Ouvre un
+  terminal : …"). The status line after Install now says "The looks use each part as soon as it is installed."
 
 ### Files Modified
 - `usr/share/ohmychadwm-tweak-tool/ott_themes.py`, `ott_page_themes.py`
