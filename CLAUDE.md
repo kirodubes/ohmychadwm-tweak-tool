@@ -185,8 +185,14 @@ then the Kiro default from `/etc/skel`. The cursor size is the exception: GTK 3 
   The tiles show `thumbs/<key>.jpg` (300x169, shipped in the app) before the installed picture, so pure Arch without
   kiro-atelier-wallpapers still shows them (2026-11-25). A new or changed look needs its thumb regenerated:
   `magick <picture> -resize "300x169!" -strip -quality 82 thumbs/<key>.jpg`. Only while
-  `wallpapers_missing()` the page shows **Install the wallpapers** (`sudo pacman -S --needed kiro-atelier-wallpapers`
-  in a terminal via `ott_update.terminal`, a 2 s watch rebuilds the tiles). Never offer kiro-system-files there: the Kiro look falls back to
+  `ott_themes.missing_packages()` finds something, the page shows **Install what's missing…**: one popup with a ticked
+  checkbox per group (wallpapers, GTK and icon themes, cursors) and its package names, then one
+  `sudo pacman -S --needed …` in a terminal via `ott_update.terminal`; a 2 s watch rebuilds the tiles. Package names come
+  from `ott_themes.PACKAGES` (extra or nemesis_repo only; a new theme name in BUILTIN needs its entry there). Bibata is
+  in neither repo and nemesis_repo is being cut down (Erik, 2026-12-03), so `cursors()` appends a capitaine fallback to
+  every look (light for Ice/white ones): on the ISO Bibata still wins. **Never hold a look back for a missing part**
+  (Erik, 2026-12-03): only a missing bar theme greys it out; a missing painting, GTK theme, icon set or cursor keeps the
+  user's current one (`_apply_worker`), and the tooltip names what stays. Never offer kiro-system-files there: the Kiro look falls back to
   the app's own copy `usr/share/backgrounds/ohmychadwm-tweak-tool/kiro-wallpaper.jpg` (`KIRO_WALLPAPER_COPY`);
   `build/sync-assets.sh` (run by `up.sh`) fetches it from kiro-system-files and regenerates `thumbs/kiro.jpg` when
   it changed; never edit the copy by hand.

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ohmychadwm-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 16:17+0100\n"
+"POT-Creation-Date: 2026-12-03 07:52+0100\n"
 "PO-Revision-Date: 2026-10-31 12:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Turkish\n"
@@ -79,7 +79,7 @@ msgstr "PDF görüntüleyici"
 msgid "Mail"
 msgstr "E-posta"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_arrange.py:166
+#: usr/share/ohmychadwm-tweak-tool/ott_arrange.py:167
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:109
 msgid "Primary"
 msgstr "Birincil"
@@ -94,7 +94,7 @@ msgid "xrandr failed: {error}"
 msgstr "xrandr hata verdi: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_display.py:493
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:228
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:231
 msgid "At least one display has to stay on."
 msgstr "En az bir ekran açık kalmalı."
 
@@ -182,7 +182,7 @@ msgstr "Kaydedilmiş ekran düzenini elle düzenleyin"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:49
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:237
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:275
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:331
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:34
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:32
 msgid "Wallpaper"
@@ -330,7 +330,7 @@ msgid "This section could not load: {error}"
 msgstr "Bu bölüm yüklenemedi: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:233
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:90
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:91
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:28
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:29
@@ -585,7 +585,7 @@ msgstr ""
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:135
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:84
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:294
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:206
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:253
 msgid "Apply"
 msgstr "Uygula"
 
@@ -756,7 +756,9 @@ msgstr "xrandr bağlı ekran olmadığını bildiriyor."
 msgid ""
 "Drag the displays into the order they have on your desk, or click one and "
 "use the arrow keys. The numbers are the ones Identify shows."
-msgstr "Ekranları masanızdaki sıraya sürükleyin ya da birine tıklayıp ok tuşlarını kullanın. Numaralar, Tanımla’nın gösterdikleriyle aynıdır."
+msgstr ""
+"Ekranları masanızdaki sıraya sürükleyin ya da birine tıklayıp ok tuşlarını "
+"kullanın. Numaralar, Tanımla’nın gösterdikleriyle aynıdır."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:107
 msgid "On"
@@ -774,15 +776,15 @@ msgstr ""
 "Her ekranda birkaç saniyeliğine o ekranın konumunu, modelini ve adını "
 "gösterir"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:233
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:236
 msgid "Every display has to touch another one: drag them together first."
 msgstr "Her ekran başka bir ekrana değmeli: önce onları birleştirin."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:239
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:242
 msgid "Switching…"
 msgstr "Değiştiriliyor…"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:255
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:258
 msgid "Keep this display layout?"
 msgstr "Bu ekran düzeni korunsun mu?"
 
@@ -1190,12 +1192,12 @@ msgstr ""
 "Her şey için Kiro varsayılanları yüklendi. Kullanmak için Uygula'ya basın."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:456
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:297
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:353
 msgid "Some settings could not be written:"
 msgstr "Bazı ayarlar yazılamadı:"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:458
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:298
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:354
 msgid "Log out and back in for the system-wide theme."
 msgstr "Sistem genelindeki temayı kullanmak için oturumu kapatıp yeniden açın."
 
@@ -1204,23 +1206,23 @@ msgid "Applied. Restart Ohmychadwm to see the new bar."
 msgstr "Uygulandı. Yeni barı görmek için Ohmychadwm'i yeniden başlatın."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:463
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:305
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:361
 msgid "Applied. Press Super+Shift+R to see the new bar."
 msgstr "Uygulandı. Yeni barı görmek için Super+Shift+R tuşlarına basın."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:465
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:306
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:362
 msgid "Applied. The new bar shows at your next Ohmychadwm login."
 msgstr "Uygulandı. Yeni bar bir sonraki Ohmychadwm oturum açılışında görünür."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:467
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:301
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:357
 msgid "Applied. Log out and back in to see the new theme everywhere."
 msgstr ""
 "Uygulandı. Yeni temayı her yerde görmek için oturumu kapatıp yeniden açın."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:469
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:302
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:358
 msgid "Applied. Apps you open from now on use the new look."
 msgstr "Uygulandı. Bundan sonra açtığınız uygulamalar yeni görünümü kullanır."
 
@@ -1629,7 +1631,7 @@ msgstr "{command}: sonraki oturum açılışı için kaydedildi."
 msgid "Could not write run.sh: {error}"
 msgstr "run.sh yazılamadı: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:94
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:95
 msgid ""
 "Click a picture to use its whole look: wallpaper, bar colours, window "
 "border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, "
@@ -1639,107 +1641,139 @@ msgstr ""
 "renkleri, pencere kenarlığı, GTK teması, simgeler ve imleç. Ohmychadwm "
 "yeniden derlenip yeniden başlatılır ve parolanız bir kez sorulur."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:96
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:97
 msgid "Also the login screen (SDDM): the same wallpaper and cursor"
 msgstr "Giriş ekranı (SDDM) da: aynı duvar kâğıdı ve imleç"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:99
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:100
 msgid "Also the login screen (SDDM) cursor"
 msgstr "Giriş ekranının (SDDM) imleci de"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:100
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:101
 msgid "This login screen theme can't show another wallpaper."
 msgstr "Bu giriş ekranı teması başka bir duvar kâğıdı gösteremez."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:106
-msgid ""
-"The wallpapers are not installed: the pictures are previews and the looks "
-"can't be used yet."
-msgstr ""
-"Duvar kâğıtları kurulu değil: resimler önizlemedir ve görünümler henüz "
-"kullanılamaz."
-
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:107
-msgid "Install the wallpapers"
-msgstr "Duvar kâğıtlarını kur"
+msgid ""
+"Some parts of the looks are not installed. The looks still work: for a "
+"missing part they keep what you have now."
+msgstr ""
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:108
-#: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:38
-msgid "Opens a terminal: you see every step and type your password there."
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:109
+msgid "Install what's missing…"
+msgstr ""
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
+#, fuzzy
+msgid "Cursors"
+msgstr "İmleç"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
+#, fuzzy
+msgid "GTK and icon themes"
+msgstr "bir simge teması"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:154
+#, fuzzy
+msgid "Wallpapers"
+msgstr "Duvar kâğıdı"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:155
+msgid "Install what's missing"
+msgstr ""
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:160
+#, fuzzy
+msgid ""
+"Tick what to install. A terminal opens: you see every step and type your "
+"password there."
 msgstr "Bir terminal açar: her adımı görürsün ve parolanı orada yazarsın."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:156
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:170
+msgid "Cancel"
+msgstr ""
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:171
+msgid "Install"
+msgstr ""
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:198
+#, fuzzy
 msgid ""
-"A terminal window opened. The looks can be used as soon as the wallpapers "
-"are in."
+"A terminal window opened. The looks become usable as their parts come in."
 msgstr ""
 "Bir terminal penceresi açıldı. Duvar kâğıtları kurulur kurulmaz görünümler "
 "kullanılabilir."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:172
-msgid "The wallpapers are installed."
-msgstr "Duvar kâğıtları kuruldu."
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:218
+msgid "Installed. The looks use the new parts from now on."
+msgstr ""
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:192
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:239
 msgid "Dark, bar at the bottom."
 msgstr "Koyu, çubuk altta."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:192
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:239
 msgid "Dark, bar at the top."
 msgstr "Koyu, çubuk üstte."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:193
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:240
 msgid "Light, bar at the top."
 msgstr "Açık, çubuk üstte."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:194
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:241
 msgid "Light, bar at the bottom."
 msgstr "Açık, çubuk altta."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:195
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:242
 msgid "Dark, bar at the top, hides itself."
 msgstr "Koyu, çubuk üstte, kendini gizler."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:196
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:243
 msgid "Dark, bar at the bottom, hides itself."
 msgstr "Koyu, çubuk altta, kendini gizler."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:197
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:244
 msgid "Light, bar at the top, hides itself."
 msgstr "Açık, çubuk üstte, kendini gizler."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:198
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:245
 msgid "Light, bar at the bottom, hides itself."
 msgstr "Açık, çubuk altta, kendini gizler."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:211
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:258
 msgid "In use"
 msgstr "Kullanımda"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:217
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:264
 #, python-brace-format
 msgid "Use the look “{name}”"
 msgstr "“{name}” görünümünü kullan"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:226
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:266
+#, fuzzy, python-brace-format
+msgid "Not installed, so yours stay: {what}"
+msgstr "Kurulu değil: {what}"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:276
 #, python-brace-format
 msgid "Not installed: {what}"
 msgstr "Kurulu değil: {what}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:260
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:314
 #, python-brace-format
 msgid "Applying “{name}”…"
 msgstr "“{name}” uygulanıyor…"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:308
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:364
 msgid "Restarting Ohmychadwm…"
 msgstr "Ohmychadwm yeniden başlatılıyor…"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:315
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:371
 msgid "Applied. Ohmychadwm restarted with the new bar."
 msgstr "Uygulandı. Ohmychadwm yeni çubukla yeniden başlatıldı."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:317
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:373
 msgid ""
 "Applied. Log out and back in once to see the new bar and window borders."
 msgstr ""
@@ -1758,6 +1792,10 @@ msgstr "Güncellemeler aranıyor…"
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:36
 msgid "Update now"
 msgstr "Şimdi güncelle"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:38
+msgid "Opens a terminal: you see every step and type your password there."
+msgstr "Bir terminal açar: her adımı görürsün ve parolanı orada yazarsın."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:40
 msgid "Look again"
@@ -1955,172 +1993,172 @@ msgstr "xfconf-query yüklü değil, atlandı"
 msgid "{tool} not configured, skipped"
 msgstr "{tool} yapılandırılmamış, atlandı"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:34
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:44
 msgid "Kiro"
 msgstr "Kiro"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:34
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:44
 msgid "The look Kiro ships with."
 msgstr "Kiro'nun geldiği görünüm."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:37
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:47
 msgid "A frozen lake in art deco, cool blue, thin borders."
 msgstr "Art deco tarzında donmuş bir göl, serin mavi, ince kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:37
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:47
 msgid "Nord Frost"
 msgstr "Nord Frost"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:40
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:50
 msgid "Dracula Night"
 msgstr "Dracula Night"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:41
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:51
 msgid "A glowing figure under two moons, purple and candy icons."
 msgstr "İki ayın altında parlayan bir figür, mor ve candy simgeleri."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:45
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:55
 msgid "A starry city in layered paper, deep blue."
 msgstr "Katmanlı kâğıttan yıldızlı bir şehir, koyu mavi."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:45
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:55
 msgid "Tokyo Night"
 msgstr "Tokyo Night"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:49
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:59
 msgid "A sunset in layered paper, light and calm."
 msgstr "Katmanlı kâğıttan bir gün batımı, açık ve sakin."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:49
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:59
 msgid "Paper Day"
 msgstr "Paper Day"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:52
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:62
 msgid "An origami forest, soft green and wide borders."
 msgstr "Origami bir orman, yumuşak yeşil ve geniş kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:52
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:62
 msgid "Everforest"
 msgstr "Everforest"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:56
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:66
 msgid "A car in a monsoon desert, deep brown with red borders."
 msgstr "Muson çölünde bir araba, koyu kahverengi ve kırmızı kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:56
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:66
 msgid "Desert Dusk"
 msgstr "Desert Dusk"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:60
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:70
 msgid "A pink bird in a dreamscape, light rose tones."
 msgstr "Rüya manzarasında pembe bir kuş, açık gül tonları."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:60
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:70
 msgid "Rosé Pine"
 msgstr "Rosé Pine"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:64
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:74
 msgid "Rose Quill"
 msgstr "Rose Quill"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:65
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:75
 msgid "Rose and lavender paper swirls with the rose borders."
 msgstr "Pembe kenarlıklarla gül ve lavanta kâğıt kıvrımları."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:70
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:80
 msgid "Snow Leopard"
 msgstr "Snow Leopard"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:71
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:81
 msgid "A snow leopard in gold and teal art deco, with blue borders."
 msgstr ""
 "Altın ve camgöbeği art deco tarzında bir kar leoparı, mavi kenarlıklarla."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:75
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:85
 msgid "A paper-quilled solar system, pastel on dark."
 msgstr "Kâğıt kıvırma bir güneş sistemi, koyu üzerinde pastel."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:75
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:85
 msgid "Catppuccin Space"
 msgstr "Catppuccin Space"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:79
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:89
 msgid "Celestial Ocean"
 msgstr "Celestial Ocean"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:80
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:90
 msgid "Psychedelic sea swirls, deep sea blue and teal borders."
 msgstr ""
 "Psikedelik deniz girdapları, derin deniz mavisi ve camgöbeği kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:84
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:94
 msgid "Bright Moon"
 msgstr "Bright Moon"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:85
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:95
 msgid "A pale moon over a dream valley, light, with a warm orange bar."
 msgstr ""
 "Bir rüya vadisi üzerinde soluk bir ay, açık, sıcak turuncu bir çubukla."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:89
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:99
 msgid "Monokai House"
 msgstr "Monokai House"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:90
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:100
 msgid "A house in a dream pyramid under the moon, lime green borders."
 msgstr "Ayın altında bir rüya piramidindeki ev, limon yeşili kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:94
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:104
 msgid "A paper-cut tree at dawn, purple bar, red borders."
 msgstr "Şafakta kesme kâğıttan bir ağaç, mor çubuk, kırmızı kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:94
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:104
 msgid "Summit Dawn"
 msgstr "Summit Dawn"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:98
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:108
 msgid "Dragon Fire"
 msgstr "Dragon Fire"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:99
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:109
 msgid "A ball of fire on the sea, orange on plum, very wide borders."
 msgstr "Denizde bir ateş topu, erik üzerinde turuncu, çok geniş kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:103
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:113
 msgid "Neptune Deep"
 msgstr "Neptune Deep"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:104
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:114
 msgid "Wanderers in a blue shadow box, navy with yellow borders."
 msgstr "Mavi bir gölge kutusunda yürüyenler, lacivert ve sarı kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:107
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:117
 msgid "Red and black origami shards, blood-red borders."
 msgstr "Kırmızı ve siyah origami parçaları, kan kırmızısı kenarlıklar."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:107
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:117
 msgid "Venom"
 msgstr "Venom"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:183
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:211
 #, python-brace-format
 msgid "the wallpaper ({package})"
 msgstr "duvar kâğıdı ({package})"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:185
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:213
 #, python-brace-format
 msgid "the bar theme {name}"
 msgstr "{name} çubuk teması"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:186
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:214
 msgid "a GTK theme"
 msgstr "bir GTK teması"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:186
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:214
 msgid "a cursor"
 msgstr "bir imleç"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:186
+#: usr/share/ohmychadwm-tweak-tool/ott_themes.py:214
 msgid "an icon theme"
 msgstr "bir simge teması"
 
@@ -2204,6 +2242,19 @@ msgstr ""
 "tema;simgeler;imleç;yazı "
 "tipi;görünüm;GTK;lxappearance;chadwm;Ohmychadwm;bar;boşluklar;duvar "
 "kâğıdı;ekran;fare;dokunmatik yüzey;başlangıç;kısayollar"
+
+#~ msgid ""
+#~ "The wallpapers are not installed: the pictures are previews and the looks "
+#~ "can't be used yet."
+#~ msgstr ""
+#~ "Duvar kâğıtları kurulu değil: resimler önizlemedir ve görünümler henüz "
+#~ "kullanılamaz."
+
+#~ msgid "Install the wallpapers"
+#~ msgstr "Duvar kâğıtlarını kur"
+
+#~ msgid "The wallpapers are installed."
+#~ msgstr "Duvar kâğıtları kuruldu."
 
 #, python-brace-format
 #~ msgid "Position {number} from the left"

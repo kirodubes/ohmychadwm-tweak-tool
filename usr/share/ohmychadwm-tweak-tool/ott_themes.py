@@ -4,8 +4,8 @@ Toolkit-free. Every name below comes from a package on the Kiro ISO (kiro-iso ar
 kiro-atelier-wallpapers and kiro-system-files (pictures), ohmychadwm (bar themes; each sets SchemeSelbr, the focused
 window border colour), arc-gtk-theme, kiro-arc-dawn, celestial-dawn, adw-gtk-theme, surfn-kiro-icons-git,
 neo-candy-icons-git (its or-/al- sets are hidden layers, not choices), bibata-cursor-theme, capitaine-cursors and
-vimix-cursors. A look whose picture or bar theme is missing can't be used; icons, cursor and GTK theme fall back
-along their list.
+vimix-cursors. Icons, cursor and GTK theme fall back along their list. Only a missing bar theme makes a look
+unusable; any other missing part (plain Arch) keeps what the user has now.
 """
 
 import glob
@@ -22,6 +22,16 @@ KIRO_WALLPAPER = "/usr/share/backgrounds/kiro/kiro-wallpaper.jpg"
 # the app's own copy, for systems without kiro-system-files (pure Arch); under backgrounds so SDDM can read it
 KIRO_WALLPAPER_COPY = "/usr/share/backgrounds/ohmychadwm-tweak-tool/kiro-wallpaper.jpg"
 WALLPAPER_PACKAGE = "kiro-atelier-wallpapers"
+# theme name -> the package a plain Arch user installs it with (extra or nemesis_repo); Bibata has none, see cursors()
+PACKAGES = {
+    "Arc": "arc-gtk-theme", "Arc-Dark": "arc-gtk-theme", "Arc-Lighter": "arc-gtk-theme",
+    "Arc-Dawn-Dark": "kiro-arc-dawn",
+    "Celestial-Dawn-Dark": "celestial-dawn", "Celestial-Dawn-Light": "celestial-dawn",
+    "adw-gtk3": "adw-gtk-theme", "adw-gtk3-dark": "adw-gtk-theme",
+    "Surfn-Kiro": "surfn-kiro-icons-git", "neo-candy-icons": "neo-candy-icons-git",
+    "capitaine-cursors": "capitaine-cursors", "capitaine-cursors-light": "capitaine-cursors",
+    "Vimix-cursors": "vimix-cursors", "Vimix-white-cursors": "vimix-cursors",
+}
 _COLOR_RE = re.compile(r'^\s*static\s+const\s+char\s+SchemeSelbr\[\]\s*=\s*"(#[0-9A-Fa-f]{6})"')
 
 # picture: KIRO_WALLPAPER, or the subject of a Kiro Atelier painting (any style or version of it matches). The KA file
@@ -126,8 +136,8 @@ class Resolved:
 
     @property
     def usable(self):
-        """Return True when nothing is missing."""
-        return not self.missing
+        """Return True when the bar theme is there; any other missing part keeps what the user has now."""
+        return self.bar is not None
 
 
 def hides(look):
@@ -147,11 +157,6 @@ def picture(look):
     return hits[0] if hits else None
 
 
-def wallpapers_missing():
-    """Return True when a Kiro Atelier painting of a look is not installed (WALLPAPER_PACKAGE would add it)."""
-    return any(picture(look) is None for look in BUILTIN if not look["picture"].startswith("/"))
-
-
 def border_color(bar):
     """Return SchemeSelbr (focused window border) of bar theme bar ('#rrggbb'), or None."""
     try:
@@ -169,16 +174,39 @@ def _first(names, installed):
     return next((n for n in names if n in installed), None)
 
 
+def cursors(look):
+    """Return the cursors of look in order of preference, ending with a capitaine fallback from Arch's extra repo."""
+    # Bibata is in neither extra nor nemesis_repo: on plain Arch a look falls back to capitaine (light for white ones)
+    light = any(word in name for name in look["cursor"] for word in ("Ice", "white", "light"))
+    fallback = "capitaine-cursors-light" if light else "capitaine-cursors"
+    return look["cursor"] + ([fallback] if fallback not in look["cursor"] else [])
+
+
+def missing_packages(looks):
+    """Return {group: sorted packages} that would make every look in looks usable; groups without any are left out."""
+    groups = {"wallpapers": set(), "themes": set(), "cursors": set()}
+    for r in looks:
+        if r.picture is None and not r.look["picture"].startswith("/"):
+            groups["wallpapers"].add(WALLPAPER_PACKAGE)
+        for value, names, group in ((r.gtk, r.look["gtk"], "themes"), (r.icons, r.look["icons"], "themes"),
+                                    (r.cursor, cursors(r.look), "cursors")):
+            if value is None:
+                package = next((PACKAGES[n] for n in names if n in PACKAGES), None)
+                if package:
+                    groups[group].add(package)
+    return {group: sorted(packages) for group, packages in groups.items() if packages}
+
+
 def resolve_all():
     """Return a Resolved for every look in BUILTIN (scans the installed themes once)."""
-    gtk, icons, cursors = set(ott_scan.gtk_themes()), set(ott_scan.icon_themes()), set(ott_scan.cursor_themes())
+    gtk, icons, cursor_names = set(ott_scan.gtk_themes()), set(ott_scan.icon_themes()), set(ott_scan.cursor_themes())
     bars = set(ott_chadwm.themes())
     out = []
     for look in BUILTIN:
         pic = picture(look)
         bar = look["bar"] or ott_chadwm.default_theme()
         r = Resolved(look, pic, bar if bar in bars else None, _first(look["gtk"], gtk), _first(look["icons"], icons),
-                     _first(look["cursor"], cursors), border_color(bar))
+                     _first(cursors(look), cursor_names), border_color(bar))
         if pic is None:
             r.missing.append(_("the wallpaper ({package})").format(package=WALLPAPER_PACKAGE))
         if r.bar is None:

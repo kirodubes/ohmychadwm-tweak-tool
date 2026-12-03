@@ -1,5 +1,35 @@
 # CHANGELOG
 
+## 2026.12.03
+
+### What Changed
+- **Themes on plain Arch: every look works.** On an Arch install without Kiro (tested on a VM made with archinstall)
+  all 18 looks were greyed out, even after installing the wallpapers, because their GTK theme, icons and cursor
+  weren't installed either. Now a look applies with what is there: a missing painting, GTK theme, icon set or cursor
+  keeps what you have now, and the tile's tooltip says which parts stay. Only a missing bar theme still greys a look out.
+- **One "Install what's missing…" button instead of "Install the wallpapers".** It opens a popup with a ticked
+  checkbox per group (wallpapers, GTK and icon themes, cursors) and the package names, and installs what you leave
+  ticked in one terminal with one password. Untick anything you don't want; the looks keep working either way.
+- **Cursor fallback.** The Bibata cursors are in neither Arch's extra repo nor nemesis_repo, so every look now ends its
+  cursor list with capitaine-cursors (the light one for looks with white cursors). On Kiro the looks still use Bibata.
+
+### Technical Details
+- `ott_themes.PACKAGES` maps each theme name to the package a plain Arch user installs (extra or nemesis_repo);
+  `missing_packages(looks)` groups what is missing; `cursors(look)` adds the capitaine fallback.
+- `Resolved.usable` is now "the bar theme is there"; `missing` still lists every absent part for the tooltip.
+  The apply worker falls back to the current GTK theme, icons and cursor, and skips feh and the SDDM wallpaper
+  when the painting is missing. "In use" ignores parts that weren't installed.
+- The install watch stops once none of the packages it waits for are missing; the page also notices packages
+  installed elsewhere when you come back to it.
+- Tested on the `arch-pure` VM: popup with all three groups, one terminal install of 8 packages, 18 of 18 looks
+  usable; then with wallpapers and cursors removed, Venom applied its bar, Arc-Dark and neo-candy icons and kept the
+  wallpaper and cursor. New strings are English until translated.
+
+### Files Modified
+- `usr/share/ohmychadwm-tweak-tool/ott_themes.py`, `ott_page_themes.py`
+- `tests/live_ohmychadwm.py` (check wording), `CLAUDE.md`
+- `po/*.po`, `po/ohmychadwm-tweak-tool.pot`, `usr/share/locale/*/LC_MESSAGES/ohmychadwm-tweak-tool.mo` (make-mo.sh)
+
 ## 2026.11.30
 
 ### What Changed

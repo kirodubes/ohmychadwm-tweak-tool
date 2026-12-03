@@ -85,6 +85,7 @@ class ThemesPage:
         self._tiles = {}
         self._spinners = {}
         self._watch_id = 0
+        self._waiting = set()
         self._resolve()
 
         self.widget.append(section(_("Themes")))
@@ -100,15 +101,15 @@ class ThemesPage:
             self._chk_login.set_tooltip_text(_("This login screen theme can't show another wallpaper."))
         self.widget.append(self._chk_login)
 
-        # only while paintings are missing (pure Arch): the tiles show shipped thumbnails, Apply needs the real files
+        # only while parts of the looks are missing (pure Arch): wallpapers, GTK/icon themes or cursors
         self._install_row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
         self._install_row.append(muted(_(
-            "The wallpapers are not installed: the pictures are previews and the looks can't be used yet.")))
-        btn_install = Gtk.Button(label=_("Install the wallpapers"))
-        btn_install.set_tooltip_text(_("Opens a terminal: you see every step and type your password there."))
+            "Some parts of the looks are not installed. The looks still work: for a missing part they keep what you "
+            "have now.")))
+        btn_install = Gtk.Button(label=_("Install what's missing…"))
         btn_install.connect("clicked", self._on_install)
         self._install_row.append(btn_install)
-        self._install_row.set_visible(ott_themes.wallpapers_missing())
+        self._install_row.set_visible(bool(ott_themes.missing_packages(self._looks)))
         self.widget.append(self._install_row)
 
         provider = Gtk.CssProvider()
@@ -146,30 +147,76 @@ class ThemesPage:
         for r in self._looks:
             self._flow.append(self._tile(r))
 
-    def _on_install(self, _widget):
-        command = f"sudo pacman -S --needed {ott_themes.WALLPAPER_PACKAGE}"
+    def _on_install(self, widget):
+        groups = ott_themes.missing_packages(self._looks)
+        if not groups:
+            return self._parts_arrived()
+        titles = {"wallpapers": _("Wallpapers"), "themes": _("GTK and icon themes"), "cursors": _("Cursors")}
+        dlg = Gtk.Window(title=_("Install what's missing"), transient_for=widget.get_root(), modal=True)
+        dlg.set_resizable(False)
+        box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+        for side in ("start", "end", "top", "bottom"):
+            getattr(box, f"set_margin_{side}")(18)
+        box.append(muted(_("Tick what to install. A terminal opens: you see every step and type your password there.")))
+        checks = {}
+        for group, packages in groups.items():
+            chk = Gtk.CheckButton(label=titles[group], active=True)
+            checks[group] = chk
+            box.append(chk)
+            names = muted(" ".join(packages))
+            names.set_margin_start(28)
+            box.append(names)
+        buttons = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8, halign=Gtk.Align.END)
+        btn_cancel = Gtk.Button(label=_("Cancel"))
+        btn_ok = Gtk.Button(label=_("Install"))
+        btn_ok.add_css_class("suggested-action")
+        buttons.append(btn_cancel)
+        buttons.append(btn_ok)
+        box.append(buttons)
+        dlg.set_child(box)
+
+        def install(_widget):
+            packages = [p for group, chk in checks.items() if chk.get_active() for p in groups[group]]
+            dlg.destroy()
+            if packages:
+                self._install(packages)
+
+        for chk in checks.values():
+            chk.connect("toggled", lambda _w: btn_ok.set_sensitive(any(c.get_active() for c in checks.values())))
+        btn_cancel.connect("clicked", lambda _w: dlg.destroy())
+        btn_ok.connect("clicked", install)
+        dlg.present()
+        return None
+
+    def _install(self, packages):
+        command = "sudo pacman -S --needed " + " ".join(packages)
         log.log_info(f"terminal: {command}")
         ok, msg = ott_update.terminal(command)
         if not ok:
             set_status(self._status, msg, error=True)
             return
-        set_status(self._status, _("A terminal window opened. The looks can be used as soon as the wallpapers are in."))
+        set_status(self._status, _("A terminal window opened. The looks become usable as their parts come in."))
+        self._waiting = set(packages)
         if not self._watch_id:
             self._watch_id = GLib.timeout_add_seconds(_INSTALL_CHECK_S, self._check_installed)
 
     def _check_installed(self):
-        if self._busy or ott_themes.wallpapers_missing():
+        if self._busy:
+            return True
+        still = {p for packages in ott_themes.missing_packages(ott_themes.resolve_all()).values() for p in packages}
+        if still & self._waiting:
             return True
         self._watch_id = 0
-        self._wallpapers_arrived()
+        self._parts_arrived()
         return False
 
-    def _wallpapers_arrived(self):
-        self._install_row.set_visible(False)
+    def _parts_arrived(self):
         self._resolve()
         self._fill()
+        self._install_row.set_visible(bool(ott_themes.missing_packages(self._looks)))
         self.refresh()
-        set_status(self._status, _("The wallpapers are installed."))
+        set_status(self._status, _("Installed. The looks use the new parts from now on."))
+        return None
 
     def _tile(self, r):
         box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
@@ -214,7 +261,10 @@ class ThemesPage:
         row.append(in_use)
         box.append(row)
         if r.usable:
-            box.set_tooltip_text(_("Use the look “{name}”").format(name=r.look["name"]))
+            tip = _("Use the look “{name}”").format(name=r.look["name"])
+            if r.missing:
+                tip += "\n" + _("Not installed, so yours stay: {what}").format(what=", ".join(r.missing))
+            box.set_tooltip_text(tip)
             btn.connect("clicked", lambda _widget, look=r: self._on_apply(look))
             # the picture is an Apply button too; it follows that button (greyed while a look applies)
             pic.set_cursor_from_name("pointer")
@@ -237,18 +287,22 @@ class ThemesPage:
         """Mark the look in use (the Look and Bar pages may have changed it)."""
         if self._busy:
             return
-        # installed by hand (or the terminal's watch ran out) while the page was away
-        if self._install_row.get_visible() and not ott_themes.wallpapers_missing():
-            if self._watch_id:
-                GLib.source_remove(self._watch_id)
-                self._watch_id = 0
-            self._wallpapers_arrived()
-            return
+        # installed by hand (or in the terminal) while the page was away: tiles that became usable light up
+        if self._install_row.get_visible() and not self._watch_id:
+            if self._missing_changed():
+                self._parts_arrived()
+                return
         sel = ott_targets.current()
         bar = ott_chadwm.active_theme(ott_chadwm.read_config())
         for r in self._looks:
-            used = (r.bar, r.gtk, r.icons, r.cursor) == (bar, sel.theme, sel.icons, sel.cursor)
+            # a part that isn't installed was kept as it was, so it doesn't count against "in use"
+            used = r.bar == bar and all(mine is None or mine == now for mine, now in
+                                        ((r.gtk, sel.theme), (r.icons, sel.icons), (r.cursor, sel.cursor)))
             self._tiles[r.look["key"]][1].set_visible(used)
+
+    def _missing_changed(self):
+        fresh = {r.look["key"]: r.missing for r in ott_themes.resolve_all()}
+        return fresh != {r.look["key"]: r.missing for r in self._looks}
 
     def _on_apply(self, r):
         if self._busy:
@@ -263,11 +317,13 @@ class ThemesPage:
 
     def _apply_worker(self, r, login):
         now = ott_targets.current()
-        sel = ott_targets.Selection(r.gtk, r.icons, r.cursor, now.cursor_size, now.font, r.look["dark"])
-        wall_ok, wall_msg = ott_wallpaper.apply(r.picture, "fill")
+        # a part that isn't installed (plain Arch, unticked in the install popup) keeps what the user has now
+        sel = ott_targets.Selection(r.gtk or now.theme, r.icons or now.icons, r.cursor or now.cursor, now.cursor_size,
+                                    now.font, r.look["dark"])
+        wall_ok, wall_msg = ott_wallpaper.apply(r.picture, "fill") if r.picture else (True, "")
         # Kiro forces GTK_THEME in /etc/environment: when that line is active it must name the new theme too
         force = True if ott_env.read()[1] else None
-        background = r.picture if login and ott_system.background_conf() else None
+        background = r.picture if login and r.picture and ott_system.background_conf() else None
         results, bar_result, notes = ott_apply.apply_look(
             sel, (r.bar, ott_apply.KEEP, _bar_options(r)), force, login, background,
             status=lambda text: GLib.idle_add(set_status, self._status, text))

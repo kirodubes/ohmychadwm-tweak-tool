@@ -780,7 +780,8 @@ def build_steps():
     def chk_theme_tiles():
         missing = {r.look["key"]: r.missing for r in tp._looks if not r.usable}
         greyed = all(not tp._tiles[k][0].get_sensitive() for k in missing)
-        check("Themes: looks with missing parts are greyed out", greyed, f"missing {missing or 'none'}")
+        # only a missing bar theme greys a look out; other missing parts keep the user's own
+        check("Themes: looks without their bar theme are greyed out", greyed, f"missing {missing or 'none'}")
     add(Step("themes tiles", lambda: None, chk_theme_tiles, until=always))
 
     # ── Keys + Status ────────────────────────────────────────────────────────
