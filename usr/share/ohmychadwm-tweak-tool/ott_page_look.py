@@ -150,21 +150,10 @@ class LookPage:
     # ── Construction ─────────────────────────────────────────────────────────
 
     def _build_banner(self):
-        self._banner = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=12)
+        # one calm line when the settings files disagree (Erik, 2026-12-14: the brown "out of sync" bar with its list
+        # of files was scary); the files that differ are in the tooltip
+        self._banner = muted(_("Some apps still use another theme. Apply sets them all to the choices below."))
         self._banner.add_css_class("drift-banner")
-        text = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=2)
-        text.set_hexpand(True)
-        title = Gtk.Label(label=_("Your settings are out of sync"), xalign=0)
-        title.add_css_class("drift-title")
-        self._banner_detail = muted()
-        text.append(title)
-        text.append(self._banner_detail)
-        fix = Gtk.Button(label=_("Fix all"))
-        fix.set_valign(Gtk.Align.CENTER)
-        fix.set_tooltip_text(_("Write the choices below to every settings file"))
-        fix.connect("clicked", self._on_apply)
-        self._banner.append(text)
-        self._banner.append(fix)
         return self._banner
 
     def _build_gtk_section(self, sel):
@@ -375,7 +364,7 @@ class LookPage:
     def _refresh_drift(self, state=None):
         sel = self._selection()
         lines = ott_targets.drift(sel, state) + self._system_cursor_drift(sel)
-        self._banner_detail.set_label("\n".join(lines))
+        self._banner.set_tooltip_text("\n".join(lines))
         self._banner.set_visible(bool(lines))
 
     def _set_status(self, text, error=False):

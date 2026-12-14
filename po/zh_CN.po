@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ohmychadwm-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 08:03+0100\n"
+"POT-Creation-Date: 2026-12-14 19:27+0100\n"
 "PO-Revision-Date: 2026-10-31 12:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Chinese (simplified)\n"
@@ -272,7 +272,7 @@ msgid "missing — log into Ohmychadwm once first"
 msgstr "缺失，请先登录一次 Ohmychadwm"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:189
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:270
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:259
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
 msgid "Bar theme"
 msgstr "状态栏主题"
@@ -567,7 +567,7 @@ msgstr "设置打开链接、文件夹和文件的应用（xdg-mime）。"
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:89
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:135
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:84
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:294
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:283
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:253
 msgid "Apply"
 msgstr "应用"
@@ -635,7 +635,7 @@ msgid "Seconds without use before the bar hides; 0 = never"
 msgstr "状态栏无操作后隐藏的秒数；0 = 从不"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:55
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:258
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:247
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:146
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:31
 msgid "~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once first."
@@ -648,7 +648,7 @@ msgstr "初始值来自状态栏主题“{theme}”；你在此处所做的更�
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:83
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:81
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:289
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:278
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:186
 msgid "Restart Ohmychadwm now"
 msgstr "立即重启 Ohmychadwm"
@@ -884,7 +884,7 @@ msgid "Pick two different layouts, or {none} as the second."
 msgstr "请选择两个不同的布局，或将第二个设为“{none}”。"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:152
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:434
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:423
 msgid "Applying…"
 msgstr "正在应用…"
 
@@ -935,173 +935,165 @@ msgstr "登录界面（SDDM）：光标 = {value}"
 msgid "Login screen (SDDM): cursor size = {value}"
 msgstr "登录界面（SDDM）：光标大小 = {value}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:157
-msgid "Your settings are out of sync"
-msgstr "你的设置不一致"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:155
+msgid "Some apps still use another theme. Apply sets them all to the choices below."
+msgstr "部分应用仍在使用其他主题。点击“应用”会把它们全部设为下面的选择。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:162
-msgid "Fix all"
-msgstr "全部修复"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:164
-msgid "Write the choices below to every settings file"
-msgstr "将下面的选择写入每个设置文件"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:172
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:161
 msgid "Applications"
 msgstr "应用程序"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:173
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:162
 msgid "Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor and font."
 msgstr "Thunar 和所有 GTK 2、3、4 应用都会使用此设置。所有桌面共享此设置：Xfce4、Ohmychadwm 等使用相同的主题、图标、光标和字体。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:188
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:177
 msgid "Theme"
 msgstr "主题"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:191
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:180
 msgid "Force this theme on every app (system-wide)"
 msgstr "对所有应用强制使用此主题（全系统）"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:193
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:182
 msgid "Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; shows after re-login."
 msgstr "按 Kiro 的设置将 GTK_THEME 写入 /etc/environment。需要输入密码；重新登录后生效。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:204
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:193
 msgid "Also use this cursor on the login screen and as the system default"
 msgstr "在登录界面也使用此光标，并将其设为系统默认光标"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:207
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:196
 msgid "Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs your password."
 msgstr "设置 /usr/share/icons/default 以及 SDDM 的 CursorTheme / CursorSize。需要输入密码。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:217
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:206
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
 msgid "Icons"
 msgstr "图标"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:225
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:214
 msgid "Cursor size in pixels"
 msgstr "光标大小（像素）"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:226
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:215
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
 msgid "Cursor"
 msgstr "光标"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:230
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:219
 msgid "Choose a font"
 msgstr "选择字体"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:234
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:223
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:28
 msgid "Font"
 msgstr "字体"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:237
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:226
 msgid "Light"
 msgstr "浅色"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:238
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:227
 msgid "Dark"
 msgstr "深色"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:245
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:234
 msgid "Preferred style for apps that follow it (GTK 4 / libadwaita)"
 msgstr "支持此设置的应用的首选样式（GTK 4 / libadwaita）"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:246
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:235
 msgid "Style"
 msgstr "样式"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:254
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:243
 msgid "Ohmychadwm bar"
 msgstr "Ohmychadwm 状态栏"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:264
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:253
 msgid "Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks your password once)."
 msgstr "顶部状态栏的颜色和字体。更改这些设置会重新编译 Ohmychadwm（需要输入一次密码）。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:274
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:263
 msgid "Also use the font above for the bar"
 msgstr "状态栏也使用上面的字体"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:292
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:281
 msgid "Reset to Kiro default"
 msgstr "恢复 Kiro 默认设置"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:309
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:298
 msgid "This theme has no GTK 4 version — GTK 4 apps will look like Adwaita."
 msgstr "此主题没有 GTK 4 版本，GTK 4 应用将显示为 Adwaita 外观。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:313
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:302
 #, python-brace-format
 msgid "“{name}” has no dark version, so most apps stay light. Pick a dark theme above."
 msgstr "“{name}”没有深色版本，因此大多数应用仍会保持浅色。请在上方选择深色主题。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:314
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:303
 #, python-brace-format
 msgid "“{name}” has no light version, so most apps stay dark. Pick a light theme above."
 msgstr "“{name}”没有浅色版本，因此大多数应用仍会保持深色。请在上方选择浅色主题。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:317
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:306
 #, python-brace-format
 msgid "“{name}” is a light theme, so Style Dark changes little."
 msgstr "“{name}”是浅色主题，因此深色样式带来的变化不大。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:318
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:307
 #, python-brace-format
 msgid "“{name}” is a dark theme, so Style Light changes little."
 msgstr "“{name}”是深色主题，因此浅色样式带来的变化不大。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:323
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:312
 #, python-brace-format
 msgid "Use {theme}"
 msgstr "使用 {theme}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:341
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:330
 msgid "Without it, apps follow your personal settings — some GTK 4 / libadwaita apps may keep their own look."
 msgstr "不使用此设置时，应用将遵循你的个人设置，部分 GTK 4 / libadwaita 应用可能保留自己的外观。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:366
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:355
 #, python-brace-format
 msgid "“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
 msgstr "“{family}”不是 Nerd Font，状态栏的标签图标可能显示为空方框。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:426
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:415
 msgid "Kiro defaults loaded for everything — press Apply to use them."
 msgstr "已加载所有 Kiro 默认设置，按“应用”即可使用。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:456
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:445
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:353
 msgid "Some settings could not be written:"
 msgstr "部分设置无法写入："
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:458
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:447
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:354
 msgid "Log out and back in for the system-wide theme."
 msgstr "注销并重新登录后，全系统主题才会生效。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:460
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:449
 msgid "Applied. Restart Ohmychadwm to see the new bar."
 msgstr "已应用。重启 Ohmychadwm 即可查看新版状态栏。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:463
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:452
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:361
 msgid "Applied. Press Super+Shift+R to see the new bar."
 msgstr "已应用。按 Super+Shift+R 即可查看新版状态栏。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:465
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:454
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:362
 msgid "Applied. The new bar shows at your next Ohmychadwm login."
 msgstr "已应用。下次登录 Ohmychadwm 时即可看到新版状态栏。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:467
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:456
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:357
 msgid "Applied. Log out and back in to see the new theme everywhere."
 msgstr "已应用。注销并重新登录后，新主题将在所有地方生效。"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:469
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:458
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:358
 msgid "Applied. Apps you open from now on use the new look."
 msgstr "已应用。从现在起打开的应用将使用新外观。"
@@ -2026,6 +2018,15 @@ msgstr "Ohmychadwm 的外观、状态栏、壁纸、显示器、鼠标、自启�
 #: po/ohmychadwm-tweak-tool.desktop.in:10
 msgid "theme;icons;cursor;font;appearance;gtk;lxappearance;chadwm;ohmychadwm;bar;gaps;wallpaper;display;mouse;touchpad;startup;keys"
 msgstr "主题;图标;光标;字体;外观;gtk;lxappearance;chadwm;ohmychadwm;状态栏;间距;壁纸;显示器;鼠标;触摸板;自启动;快捷键"
+
+#~ msgid "Your settings are out of sync"
+#~ msgstr "你的设置不一致"
+
+#~ msgid "Fix all"
+#~ msgstr "全部修复"
+
+#~ msgid "Write the choices below to every settings file"
+#~ msgstr "将下面的选择写入每个设置文件"
 
 #~ msgid "The wallpapers are not installed: the pictures are previews and the looks can't be used yet."
 #~ msgstr "壁纸尚未安装：图片只是预览，这些外观暂时无法使用。"

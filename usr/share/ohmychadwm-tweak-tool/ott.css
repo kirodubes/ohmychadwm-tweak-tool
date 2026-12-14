@@ -43,15 +43,9 @@ label.info-label {
 }
 
 .drift-banner {
-    padding: 10px 18px;
-    background-color: alpha(#ffa500, 0.14);
-    border-bottom: 1px solid alpha(#ffa500, 0.45);
+    padding: 10px 18px 0 18px;
 }
 
-.drift-title {
-    font-size: 14px;
-    font-weight: 600;
-}
 
 .icon-strip {
     padding: 8px 10px;

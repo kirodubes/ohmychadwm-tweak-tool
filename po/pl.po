@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ohmychadwm-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 08:03+0100\n"
+"POT-Creation-Date: 2026-12-14 19:27+0100\n"
 "PO-Revision-Date: 2026-10-31 12:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Polish\n"
@@ -272,7 +272,7 @@ msgid "missing — log into Ohmychadwm once first"
 msgstr "brakuje, najpierw zaloguj się raz do Ohmychadwm"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_gui.py:189
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:270
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:259
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
 msgid "Bar theme"
 msgstr "Motyw paska"
@@ -567,7 +567,7 @@ msgstr "Która aplikacja otwiera łącza, katalogi i pliki (xdg-mime)."
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:89
 #: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:135
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:84
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:294
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:283
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:253
 msgid "Apply"
 msgstr "Zastosuj"
@@ -635,7 +635,7 @@ msgid "Seconds without use before the bar hides; 0 = never"
 msgstr "Liczba sekund bezczynności przed ukryciem paska; 0 = nigdy"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:55
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:258
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:247
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:146
 #: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:31
 msgid "~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once first."
@@ -648,7 +648,7 @@ msgstr "Początkowe wartości pochodzą z motywu paska „{theme}”. Zmienione 
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:83
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:81
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:289
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:278
 #: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:186
 msgid "Restart Ohmychadwm now"
 msgstr "Uruchom ponownie Ohmychadwm"
@@ -884,7 +884,7 @@ msgid "Pick two different layouts, or {none} as the second."
 msgstr "Wybierz dwa różne układy albo jako drugi: {none}."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:152
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:434
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:423
 msgid "Applying…"
 msgstr "Stosowanie…"
 
@@ -935,173 +935,165 @@ msgstr "Ekran logowania (SDDM): cursor = {value}"
 msgid "Login screen (SDDM): cursor size = {value}"
 msgstr "Ekran logowania (SDDM): cursor size = {value}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:157
-msgid "Your settings are out of sync"
-msgstr "Twoje ustawienia są niespójne"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:155
+msgid "Some apps still use another theme. Apply sets them all to the choices below."
+msgstr "Niektóre aplikacje nadal używają innego motywu. Zastosuj ustawi je wszystkie zgodnie z wyborem poniżej."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:162
-msgid "Fix all"
-msgstr "Napraw wszystko"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:164
-msgid "Write the choices below to every settings file"
-msgstr "Zapisz poniższe wybory w każdym pliku ustawień"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:172
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:161
 msgid "Applications"
 msgstr "Aplikacje"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:173
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:162
 msgid "Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor and font."
 msgstr "Używane przez Thunar i wszystkie aplikacje GTK 2, 3 i 4. Wspólne dla wszystkich pulpitów: Xfce4, Ohmychadwm i pozostałe korzystają z tego samego motywu, ikon, kursora i czcionki."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:188
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:177
 msgid "Theme"
 msgstr "Motyw"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:191
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:180
 msgid "Force this theme on every app (system-wide)"
 msgstr "Wymuś ten motyw we wszystkich aplikacjach (w całym systemie)"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:193
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:182
 msgid "Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; shows after re-login."
 msgstr "Ustawia GTK_THEME w /etc/environment, zgodnie z konfiguracją Kiro. Wymaga hasła. Zmiany będą widoczne po ponownym zalogowaniu."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:204
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:193
 msgid "Also use this cursor on the login screen and as the system default"
 msgstr "Używaj tego kursora także przy logowaniu i jako domyślnego w systemie"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:207
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:196
 msgid "Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs your password."
 msgstr "Ustawia /usr/share/icons/default oraz CursorTheme / CursorSize w SDDM. Wymaga hasła."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:217
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:206
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
 msgid "Icons"
 msgstr "Ikony"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:225
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:214
 msgid "Cursor size in pixels"
 msgstr "Rozmiar kursora w pikselach"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:226
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:215
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
 msgid "Cursor"
 msgstr "Kursor"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:230
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:219
 msgid "Choose a font"
 msgstr "Wybierz czcionkę"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:234
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:223
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:28
 msgid "Font"
 msgstr "Czcionka"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:237
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:226
 msgid "Light"
 msgstr "Jasny"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:238
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:227
 msgid "Dark"
 msgstr "Ciemny"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:245
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:234
 msgid "Preferred style for apps that follow it (GTK 4 / libadwaita)"
 msgstr "Preferowany styl dla aplikacji, które go uwzględniają (GTK 4 / libadwaita)"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:246
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:235
 msgid "Style"
 msgstr "Styl"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:254
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:243
 msgid "Ohmychadwm bar"
 msgstr "Pasek Ohmychadwm"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:264
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:253
 msgid "Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks your password once)."
 msgstr "Kolory i czcionka górnego paska. Zmiana tych ustawień ponownie kompiluje Ohmychadwm (raz poprosi o hasło)."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:274
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:263
 msgid "Also use the font above for the bar"
 msgstr "Użyj także powyższej czcionki na pasku"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:292
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:281
 msgid "Reset to Kiro default"
 msgstr "Przywróć domyślne Kiro"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:309
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:298
 msgid "This theme has no GTK 4 version — GTK 4 apps will look like Adwaita."
 msgstr "Ten motyw nie ma wersji GTK 4. Aplikacje GTK 4 będą wyglądać jak Adwaita."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:313
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:302
 #, python-brace-format
 msgid "“{name}” has no dark version, so most apps stay light. Pick a dark theme above."
 msgstr "Motyw „{name}” nie ma ciemnej wersji, więc większość aplikacji pozostanie jasna. Wybierz wyżej ciemny motyw."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:314
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:303
 #, python-brace-format
 msgid "“{name}” has no light version, so most apps stay dark. Pick a light theme above."
 msgstr "Motyw „{name}” nie ma jasnej wersji, więc większość aplikacji pozostanie ciemna. Wybierz wyżej jasny motyw."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:317
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:306
 #, python-brace-format
 msgid "“{name}” is a light theme, so Style Dark changes little."
 msgstr "„{name}” to jasny motyw, więc styl Ciemny niewiele zmieni."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:318
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:307
 #, python-brace-format
 msgid "“{name}” is a dark theme, so Style Light changes little."
 msgstr "„{name}” to ciemny motyw, więc styl Jasny niewiele zmieni."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:323
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:312
 #, python-brace-format
 msgid "Use {theme}"
 msgstr "Użyj motywu {theme}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:341
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:330
 msgid "Without it, apps follow your personal settings — some GTK 4 / libadwaita apps may keep their own look."
 msgstr "Bez tego aplikacje używają ustawień osobistych. Niektóre aplikacje GTK 4 / libadwaita mogą zachować własny wygląd."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:366
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:355
 #, python-brace-format
 msgid "“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
 msgstr "„{family}” nie jest czcionką Nerd Font. Ikony tagów na pasku mogą być wyświetlane jako puste kwadraty."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:426
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:415
 msgid "Kiro defaults loaded for everything — press Apply to use them."
 msgstr "Wczytano domyślne ustawienia Kiro dla wszystkich opcji. Naciśnij Zastosuj, aby ich użyć."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:456
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:445
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:353
 msgid "Some settings could not be written:"
 msgstr "Nie udało się zapisać niektórych ustawień:"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:458
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:447
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:354
 msgid "Log out and back in for the system-wide theme."
 msgstr "Wyloguj się i zaloguj ponownie, aby zastosować motyw w całym systemie."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:460
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:449
 msgid "Applied. Restart Ohmychadwm to see the new bar."
 msgstr "Zastosowano. Uruchom ponownie Ohmychadwm, aby zobaczyć nowy pasek."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:463
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:452
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:361
 msgid "Applied. Press Super+Shift+R to see the new bar."
 msgstr "Zastosowano. Naciśnij Super+Shift+R, aby zobaczyć nowy pasek."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:465
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:454
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:362
 msgid "Applied. The new bar shows at your next Ohmychadwm login."
 msgstr "Zastosowano. Nowy pasek będzie widoczny przy następnym logowaniu do Ohmychadwm."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:467
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:456
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:357
 msgid "Applied. Log out and back in to see the new theme everywhere."
 msgstr "Zastosowano. Wyloguj się i zaloguj ponownie, aby zobaczyć nowy motyw wszędzie."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:469
+#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:458
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:358
 msgid "Applied. Apps you open from now on use the new look."
 msgstr "Zastosowano. Aplikacje otwierane od teraz będą miały nowy wygląd."
@@ -2030,6 +2022,15 @@ msgstr "Wygląd, pasek, tapeta, ekrany, mysz, autostart, domyślne aplikacje i s
 #: po/ohmychadwm-tweak-tool.desktop.in:10
 msgid "theme;icons;cursor;font;appearance;gtk;lxappearance;chadwm;ohmychadwm;bar;gaps;wallpaper;display;mouse;touchpad;startup;keys"
 msgstr "motyw;ikony;kursor;czcionka;wygląd;GTK;lxappearance;chadwm;Ohmychadwm;pasek;odstępy;tapeta;ekrany;mysz;touchpad;autostart;skróty"
+
+#~ msgid "Your settings are out of sync"
+#~ msgstr "Twoje ustawienia są niespójne"
+
+#~ msgid "Fix all"
+#~ msgstr "Napraw wszystko"
+
+#~ msgid "Write the choices below to every settings file"
+#~ msgstr "Zapisz poniższe wybory w każdym pliku ustawień"
 
 #~ msgid "The wallpapers are not installed: the pictures are previews and the looks can't be used yet."
 #~ msgstr "Tapety nie są zainstalowane: obrazy to podglądy i wyglądów nie można jeszcze użyć."

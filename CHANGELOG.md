@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 2026.12.14
+
+### What Changed
+
+- **Look page: the brown "Your settings are out of sync" bar is gone** (Erik, 2026-12-14: "it is actually scary").
+  It listed every settings file that disagreed (GTK 2/3/4, gsettings, cursor defaults) on an orange background with
+  a Fix all button. Now one muted line, "Some apps still use another theme. Apply sets them all to the choices
+  below.", shown only when something differs; the differing files are its tooltip. CSS `.drift-banner` keeps only
+  padding, `.drift-title` dropped; translated (13 languages). Same change in every app with this Look page.
+
+### Files Modified
+
+- `usr/share/*/<prefix>_page_look.py`, the app's `.css`, `po/*.po`, the `.pot` and `.mo` files
+
 ## 2026.12.03
 
 ### What Changed
