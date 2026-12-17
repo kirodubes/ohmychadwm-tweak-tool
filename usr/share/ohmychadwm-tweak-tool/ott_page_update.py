@@ -100,6 +100,7 @@ class UpdatePage:
             entry.append(muted(text if len(text) < 300 else text[:297].rsplit(" ", 1)[0] + "…"))
             if item["url"]:
                 link = Gtk.LinkButton(uri=item["url"], label=_("Read more"))
+                link.connect("activate-link", _open_news_link)
                 link.set_halign(Gtk.Align.START)
                 entry.append(link)
             self._news.append(entry)
@@ -114,3 +115,9 @@ class UpdatePage:
         else:
             set_status(self._status, msg, error=True)
 
+
+def _open_news_link(button):
+    import ott_gui  # noqa: PLC0415 - ott_gui imports this module
+
+    ott_gui._open_url(button.get_root(), button.get_uri())
+    return True

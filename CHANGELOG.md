@@ -1,5 +1,29 @@
 # CHANGELOG
 
+## 2026.12.17
+
+### What Changed
+
+- **Links open on every desktop and window manager:** the Support/Ko-fi buttons and "Read more" under Update & News opened no browser in a bare tiling-WM session (seen on awesome). They went through
+  `Gtk.UriLauncher`, which asks the xdg-desktop-portal; without a working OpenURI backend nothing opened and
+  no error was shown.
+
+### Technical Details
+
+- `_open_url()` no longer uses the portal: `Gio.AppInfo.launch_default_for_uri()` (the default https handler),
+  else in a daemon thread `xdg-open` (a non-zero exit = failed, still running after 5 s = opened, it waits for
+  the browser when there is no desktop), else the first installed browser of ATT's list. Each failure is logged.
+- "Read more" (`Gtk.LinkButton`) gets an `activate-link` handler that calls the gui module's `_open_url()`
+  (imported inside the handler: the gui module imports the update page) and returns True.
+- Tested offline with fake browsers in an isolated HOME/XDG env: default handler, broken handler → xdg-open,
+  failing xdg-open → browser list, a browser that keeps running, nothing installed.
+
+### Files Modified
+
+- `usr/share/ohmychadwm-tweak-tool/ott_gui.py`
+- `usr/share/ohmychadwm-tweak-tool/ott_page_update.py`
+- `CHANGELOG.md`
+
 ## 2026.12.14
 
 ### What Changed
