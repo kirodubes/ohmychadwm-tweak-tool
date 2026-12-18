@@ -180,7 +180,8 @@ def _header_row(window):
 # Eight things moved to Kiro TWM Tweak Tool Premium (Erik, 2026-12-18). This free tool shows each as a page in words
 # with a real screenshot and the Ko-fi button, the way the free Kiro TWM Tweak Tool does. Pictures and words only:
 # no Premium code here. With Premium installed, the launcher opens Premium instead of this app.
-PREMIUM_URL = "https://ko-fi.com/erikdubois/shop"
+# The KiroTux Ohmychadwm product page (Erik, 2026-12-18): Premium on Ohmychadwm ships through that edition.
+PREMIUM_URL = "https://ko-fi.com/s/cdd60dc23c"
 PREMIUM_PICTURES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "previews", "premium")
 
 

@@ -4,6 +4,8 @@
 
 ### What Changed
 
+- **The Premium button opens the KiroTux Ohmychadwm product page** (https://ko-fi.com/s/cdd60dc23c) instead of the
+  general Ko-fi shop (Erik, 2026-12-18). `ott_gui.PREMIUM_URL`.
 - **The first-login window opens only in a virtual machine** (Erik, 2026-12-18: on real metal it isn't needed, the
   screens come up right; in a VM it sets the resolution). `main()` still does the every-login work for `--first-login`
   (screen saver off, `heal_layout`), then returns on metal before the `first_login_shown` mark; new
