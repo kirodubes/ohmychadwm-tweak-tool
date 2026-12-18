@@ -92,6 +92,20 @@ def set_theme(text, name):
     return "".join(lines)
 
 
+def theme_font(name):
+    """Return (family, size) as themes/<name>.h sets the bar font, or None."""
+    try:
+        with open(os.path.join(CHADWM_DIR, "themes", f"{name}.h"), encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        return None
+    d = {m.group(1): m.group(2) for m in map(_DEFINE_RE.match, text.splitlines()) if m}
+    try:
+        return d["THEME_FONT"].strip('"'), int(d["THEME_FONTSIZE"])
+    except (KeyError, ValueError):
+        return None
+
+
 def theme_values(name):
     """Return {option: int} as themes/<name>.h defines the bar & window options."""
     try:

@@ -1,5 +1,50 @@
 # CHANGELOG
 
+## 2026.12.18
+
+### What Changed
+
+- **Eight things moved to Kiro TWM Tweak Tool Premium** (Erik, 2026-12-18): the Look page (app theme, icons,
+  cursor, font), App placement, Mouse & touchpad, Keyboard, Startup apps, Default apps, Keys, and on Displays the
+  arranging (drag into place, on/off, primary, Identify). They are now greyed pages that show what Premium adds,
+  with a picture and a Ko-fi button. Settings you made with them stay in place: Premium reads the same files.
+- **Free stays free:** Themes (the 18 looks), Bar & windows, Wallpaper, Displays (resolution and refresh rate),
+  Update & News and Status.
+- **Bar & windows now holds the bar theme and the bar font** (they were on the Look page), with a **Kiro default**
+  button for the bar Kiro ships.
+- **One app with Premium:** when Kiro TWM Tweak Tool Premium is installed, Ctrl+Alt+X, the menu entry and the login
+  start open Premium, which has every page in one window. `ohmychadwm-tweak-tool --free` opens this app anyway.
+
+### Technical Details
+
+- Removed (now only in the private Premium, as `oc_*`): `ott_page_look`, `ott_page_placement`, `ott_placement`,
+  `ott_session`, `ott_page_input`, `ott_input`, `ott_page_keyboard`, `ott_keyboard`, `ott_page_startup`,
+  `ott_startup`, `ott_page_apps`, `ott_apps`, `ott_page_keys`, `ott_keys`, `ott_arrange`; `ott_root` loses
+  `--input`/`--keyboard`; `ott_display` loses the drag geometry (`aligned`, `snap`, `drop`, `add`, `remove`) and
+  `plan()`/`switch()` only change modes (a size change still moves the neighbours along, `resize()` without snap).
+- `ott_gui`: `PremiumFeaturePage` + `_premium_picture` (from the free Kiro TWM Tweak Tool), working pages first, then
+  the ten Premium pages in Premium's order; pictures go in `previews/premium/<id>.png`. Status lists fewer tools.
+- `ott_page_bar`: bar theme dropdown (values that still follow the old theme follow the new one), own bar font
+  (FontDialogButton, Nerd Font warning), Kiro default; `_rebuild` writes include, font and options in one go.
+  `ott_chadwm.theme_font()` reads a theme's own font.
+- Entry point: hands over to `kiro-twm-tweak-tool-premium` when it is on PATH (`--free` / `OTT_FREE=1` keep this
+  app). `usr/bin/ott-session` is a shim for run.sh's existing `ott-session --login` line: it runs Premium's helper
+  when installed, else exits.
+- Search synonyms point at the greyed pages' titles; `ott.css` drops the Identify window, adds `.premium-badge`.
+- Tests: `test_display_layout.py` keeps normalize/resize/plan/heal; `live_ohmychadwm.py` drops the moved pages' steps,
+  tests bar theme + font on Bar & windows and sets `OTT_FREE`; `live_xfce.py` (Look on XFCE) removed.
+- Translations: 12 new or changed strings in all 13 languages (greyed-page texts from the free Kiro TWM Tweak Tool
+  and Premium catalogs as compendium; 287/287 translated).
+- Recipe: depends drop `xorg-xinput` and `xorg-setxkbmap` (Premium pulls them in now).
+
+### Files Modified
+
+- `usr/share/ohmychadwm-tweak-tool/`: 15 modules removed; `ohmychadwm-tweak-tool.py`, `ott_gui.py`, `ott_page_bar.py`,
+  `ott_page_displays.py`, `ott_display.py`, `ott_chadwm.py`, `ott_root.py`, `ott_search.py`, `ott.css`
+- `usr/bin/ott-session`, `po/*`, `usr/share/locale/*`
+- `tests/test_display_layout.py`, `tests/live_ohmychadwm.py`, `tests/live_xfce.py` (removed)
+- `README.md`, `CLAUDE.md`, `~/KIRO-PKG-BUILD-APPS/ohmychadwm-tweak-tool/PKGBUILD` + `readme.install`
+
 ## 2026.12.17
 
 ### What Changed

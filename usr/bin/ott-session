@@ -1,5 +1,9 @@
 #!/bin/bash
 set -euo pipefail
 
-# Login helper of the App placement page: start workspace per screen, "go to it when it opens".
-exec python3 /usr/share/ohmychadwm-tweak-tool/ott_session.py "$@"
+# App placement moved to Kiro TWM Tweak Tool Premium (2026-12-18). This name stays because run.sh's
+# `ott-session --login` line runs it: with Premium installed it starts Premium's login helper, otherwise nothing.
+if command -v kiro-twm-premium-ohmychadwm-session >/dev/null 2>&1; then
+    exec kiro-twm-premium-ohmychadwm-session "$@"
+fi
+exit 0

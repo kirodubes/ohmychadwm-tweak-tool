@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ohmychadwm Tweak Tool — look, bar, wallpaper, displays, input, startup, apps and keys for ohmychadwm."""
+"""Ohmychadwm Tweak Tool — themes, bar, wallpaper and displays for ohmychadwm (--free: this app even with Premium)."""
 
 # ── Force Python UTF-8 mode on a non-UTF-8 locale ─────────────────────────
 # Never crash on a non-UTF-8 system locale (e.g. latin-1 fr_BE). Re-exec only
@@ -7,6 +7,7 @@
 # the guard is loop-safe.
 import codecs
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -14,6 +15,15 @@ import time
 if codecs.lookup(sys.getfilesystemencoding()).name != "utf-8":
     os.environ["PYTHONUTF8"] = "1"
     os.execv(sys.executable, [sys.executable, "-X", "utf8", *sys.argv])
+
+# With Kiro TWM Tweak Tool Premium installed, Ctrl+Alt+X, the menu entry and run.sh's --first-login open Premium,
+# which holds this app's pages plus the ones that became Premium (Erik, 2026-12-18: "one app"). --free opens this
+# app anyway; it stays in the environment, so a self-restart (theme, language) does not hand over after all.
+if "--free" in sys.argv:
+    sys.argv.remove("--free")
+    os.environ["OTT_FREE"] = "1"
+elif os.environ.get("OTT_FREE") != "1" and (premium := shutil.which("kiro-twm-tweak-tool-premium")):
+    os.execv(premium, [premium, *sys.argv[1:]])
 
 import gi  # noqa: E402
 

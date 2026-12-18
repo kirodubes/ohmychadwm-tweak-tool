@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ohmychadwm-tweak-tool\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 19:27+0100\n"
+"POT-Creation-Date: 2026-12-18 06:48+0100\n"
 "PO-Revision-Date: 2026-10-31 12:46+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: Polish\n"
@@ -15,11 +15,11 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_apply.py:53
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:121
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:152
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:190
 msgid "Recompiling Ohmychadwm…"
 msgstr "Trwa ponowna kompilacja Ohmychadwm…"
 
@@ -29,7 +29,6 @@ msgid "Ohmychadwm bar: {error}"
 msgstr "Pasek Ohmychadwm: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_apply.py:66
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:146
 msgid "Waiting for your password…"
 msgstr "Oczekiwanie na hasło…"
 
@@ -46,1414 +45,705 @@ msgstr "anulowano lub nie powiodło się: {error}"
 msgid "cancelled or failed"
 msgstr "anulowano lub nie powiodło się"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_apps.py:18
-msgid "Web browser"
-msgstr "Przeglądarka"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_apps.py:19
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:50
-msgid "File manager"
-msgstr "Menedżer plików"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_apps.py:20
-msgid "Text editor"
-msgstr "Edytor tekstu"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_apps.py:21
-msgid "Image viewer"
-msgstr "Przeglądarka obrazów"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_apps.py:22
-msgid "Video player"
-msgstr "Odtwarzacz wideo"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_apps.py:23
-msgid "Music player"
-msgstr "Odtwarzacz muzyki"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_apps.py:24
-msgid "PDF viewer"
-msgstr "Przeglądarka PDF"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_apps.py:25
-msgid "Mail"
-msgstr "Poczta"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_arrange.py:167
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:109
-msgid "Primary"
-msgstr "Główny"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_chadwm.py:226
+#: usr/share/ohmychadwm-tweak-tool/ott_chadwm.py:240
 msgid "Compile failed:"
 msgstr "Kompilacja nie powiodła się:"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:489
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:368
 #, python-brace-format
 msgid "xrandr failed: {error}"
 msgstr "Wystąpił błąd xrandr: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:493
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:231
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:372
 msgid "At least one display has to stay on."
 msgstr "Co najmniej jeden ekran musi pozostać włączony."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:497
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:376
 #, python-brace-format
 msgid "xrandr could not use this layout: {error}"
 msgstr "Nie udało się zastosować tego układu za pomocą xrandr: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:498
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:377
 msgid "Display layout changed."
 msgstr "Zmieniono układ ekranów."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:504
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:383
 msgid "There is no previous layout to go back to."
 msgstr "Nie ma poprzedniego układu, do którego można wrócić."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:506
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:385
 msgid "Display layout reverted, nothing saved."
 msgstr "Przywrócono poprzedni układ ekranów, niczego nie zapisano."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:506
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:385
 #, python-brace-format
 msgid "Revert failed: {error}"
 msgstr "Nie udało się przywrócić układu: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_display.py:524
+#: usr/share/ohmychadwm-tweak-tool/ott_display.py:403
 #, python-brace-format
 msgid "Layout kept and saved to {path}, so every login uses it."
-msgstr "Zachowano układ i zapisano go w {path}. Będzie używany przy każdym logowaniu."
+msgstr ""
+"Zachowano układ i zapisano go w {path}. Będzie używany przy każdym logowaniu."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:35
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:30
 msgid "best value — almost all goes to the project"
 msgstr "najlepszy wybór: prawie wszystko trafia do projektu"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:36
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:31
 msgid "buy a coffee — one-off tip"
 msgstr "postaw kawę: jednorazowy napiwek"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:37
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:32
 msgid "membership tiers + perks"
 msgstr "poziomy członkostwa i dodatki"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:38
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:33
 msgid "YouTube membership"
 msgstr "Wspieranie kanału na YouTube"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:38
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:33
 msgid "join on YouTube"
 msgstr "dołącz na YouTube"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:39
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:34
 msgid "direct one-off"
 msgstr "bezpośrednio, jednorazowo"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:44
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:39
 msgid "restart Ohmychadwm from the app"
 msgstr "uruchom ponownie Ohmychadwm z aplikacji"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:45
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:239
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:35
-msgid "Mouse & touchpad"
-msgstr "Mysz i touchpad"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:46
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:240
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:40
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:380
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:55
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:36
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:37
-msgid "Keyboard"
-msgstr "Klawiatura"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:47
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:238
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:56
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:33
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:34
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:38
 msgid "Displays"
 msgstr "Ekrany"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:48
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:41
 msgid "edit the saved display layout by hand"
 msgstr "edytuj ręcznie zapisany układ ekranów"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:49
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:237
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:42
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:379
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:331
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:34
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:32
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:35
 msgid "Wallpaper"
 msgstr "Tapeta"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:50
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:242
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:40
-msgid "Default apps"
-msgstr "Domyślne aplikacje"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:51
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:43
 msgid "rebuild Ohmychadwm"
 msgstr "przebuduj Ohmychadwm"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:52
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:244
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:42
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:43
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:44
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:381
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:46
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:47
 msgid "Update & News"
 msgstr "Aktualizacje i wiadomości"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:61
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:68
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:84
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:91
 msgid "Support Kiro"
 msgstr "Wesprzyj Kiro"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:72
-msgid "Kiro and its tools are built by one person, for the community — and kept free. If the Ohmychadwm Tweak Tool saves you time, a little support keeps the work going. Thank you for being here."
-msgstr "Kiro i jego narzędzia tworzy jedna osoba dla społeczności i udostępnia je bezpłatnie. Jeśli Ohmychadwm Tweak Tool oszczędza Ci czas, niewielkie wsparcie pomoże kontynuować tę pracę. Dziękujemy, że tu jesteś."
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:95
+msgid ""
+"Kiro and its tools are built by one person, for the community — and kept "
+"free. If the Ohmychadwm Tweak Tool saves you time, a little support keeps "
+"the work going. Thank you for being here."
+msgstr ""
+"Kiro i jego narzędzia tworzy jedna osoba dla społeczności i udostępnia je "
+"bezpłatnie. Jeśli Ohmychadwm Tweak Tool oszczędza Ci czas, niewielkie "
+"wsparcie pomoże kontynuować tę pracę. Dziękujemy, że tu jesteś."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:90
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:113
 msgid "Close"
 msgstr "Zamknij"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:102
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:125
 #, python-brace-format
 msgid "System ({language})"
 msgstr "Systemowy ({language})"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:105
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:128
 msgid "Language"
 msgstr "Język"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:110
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:133
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:42
 msgid "Restart now"
 msgstr "Uruchom ponownie"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:117
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:140
 msgid "Saved. The app shows the new language when it starts again."
 msgstr "Zapisano. Aplikacja pokaże nowy język przy następnym uruchomieniu."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:137
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:160
 #: po/ohmychadwm-tweak-tool.desktop.in:2
 msgid "Ohmychadwm Tweak Tool"
 msgstr "Ohmychadwm Tweak Tool"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:140
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:163
 msgid "♥ Support"
 msgstr "♥ Wesprzyj"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:141
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:164
 msgid "Support Kiro's development"
 msgstr "Wesprzyj rozwój Kiro"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:144
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:167
 msgid "Quit"
 msgstr "Zakończ"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:184
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:199
+msgid "Premium"
+msgstr "Premium"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:204
+msgid "A picture of Kiro TWM Tweak Tool Premium. Click to get it on Ko-fi."
+msgstr "Obraz Kiro TWM Tweak Tool Premium. Kliknij, aby kupić go na Ko-fi."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:210
+msgid "This page in Kiro TWM Tweak Tool Premium:"
+msgstr "Ta strona w Kiro TWM Tweak Tool Premium:"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:232
+msgid "This page works in Kiro TWM Tweak Tool Premium."
+msgstr "Ta strona działa w Kiro TWM Tweak Tool Premium."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:233
+msgid "This free tool only shows what it adds."
+msgstr "To darmowe narzędzie tylko pokazuje, co dodaje Premium."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:235
+msgid "Get Premium on Ko-fi"
+msgstr "Kup Premium na Ko-fi"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:244
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:31
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:32
+msgid "Desktop looks"
+msgstr "Wyglądy pulpitu"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:245
+msgid "A whole desktop look in one click."
+msgstr "Cały wygląd pulpitu jednym kliknięciem."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:246
+msgid ""
+"More than 200 ready-made looks: the theme of your apps, window colours, "
+"icons, cursor, wallpaper, terminal colours, all at once; on Ohmychadwm the "
+"bar and the window borders too."
+msgstr "Ponad 200 gotowych wyglądów: motyw aplikacji, kolory okien, ikony, kursor, tapeta i kolory terminala naraz; w Ohmychadwm także pasek i obramowania okien."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:248
+msgid "Looks for every season and holiday."
+msgstr "Wyglądy na każdą porę roku i święto."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:249
+msgid ""
+"Save your own look, export it to a file and import it on another computer; "
+"back to your previous look with one click."
+msgstr ""
+"Zapisz własny wygląd, wyeksportuj go do pliku i zaimportuj na innym "
+"komputerze; powrót do poprzedniego wyglądu jednym kliknięciem."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:252
+msgid "A look for every season and holiday."
+msgstr "Wygląd na każdą porę roku i święto."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:252
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:32
+msgid "Seasons"
+msgstr "Pory roku"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:253
+msgid ""
+"Winter, Valentine, Carnival, Easter, spring, summer, autumn, Halloween and "
+"Christmas each bring new ready-made looks, each with its own painting."
+msgstr ""
+"Zima, walentynki, karnawał, Wielkanoc, wiosna, lato, jesień, Halloween i "
+"Boże Narodzenie przynoszą nowe gotowe wyglądy, każdy z własnym obrazem."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:255
+msgid ""
+"One click sets the whole look, the login screen too; save a look you like to "
+"keep it after the season."
+msgstr ""
+"Jedno kliknięcie ustawia cały wygląd, także ekran logowania; zapisz wygląd, "
+"który lubisz, aby zachować go po sezonie."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:258
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:28
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:29
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:30
+msgid "App theme"
+msgstr "Motyw aplikacji"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:259
+msgid "Theme, icons, cursor and font for every app."
+msgstr "Motyw, ikony, kursor i czcionka dla każdej aplikacji."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:260
+msgid ""
+"Pick the theme, icons, cursor and font of every app, light or dark, with "
+"previews."
+msgstr ""
+"Wybierz motyw, ikony, kursor i czcionkę każdej aplikacji, jasne lub ciemne, "
+"z podglądem."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:261
+msgid ""
+"The same theme for the whole computer and the cursor on the login screen too."
+msgstr "Ten sam motyw dla całego komputera i kursor także na ekranie logowania."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:263
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:264
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:36
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:37
+msgid "More display settings"
+msgstr "Więcej ustawień ekranu"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:264
+msgid "Several screens, arranged the way they stand on your desk."
+msgstr "Kilka ekranów ułożonych tak, jak stoją na twoim biurku."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:265
+msgid "Turn a screen on or off and pick the primary one."
+msgstr "Włącz lub wyłącz ekran i wybierz główny."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:266
+msgid ""
+"Drag the screens into their places; Identify shows each screen's number on "
+"it."
+msgstr ""
+"Przeciągnij ekrany na ich miejsca; Identyfikuj pokazuje na każdym ekranie "
+"jego numer."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:268
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:39
+msgid "Mouse & touchpad"
+msgstr "Mysz i touchpad"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:269
+msgid "Pointer speed, tap to click and scrolling."
+msgstr "Szybkość wskaźnika, stuknięcie jako kliknięcie i przewijanie."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:270
+msgid "Pointer speed, natural scrolling and left-handed buttons for the mouse."
+msgstr ""
+"Dla myszy: szybkość wskaźnika, naturalne przewijanie i przyciski dla "
+"leworęcznych."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:271
+msgid "Tap to click, natural scrolling and off while typing for the touchpad."
+msgstr ""
+"Dla touchpada: stuknięcie jako kliknięcie, naturalne przewijanie i "
+"wyłączanie podczas pisania."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:272
+msgid "Used at once and kept for every login."
+msgstr "Działa od razu i zostaje przy każdym logowaniu."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:274
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:40
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:41
+msgid "Keyboard"
+msgstr "Klawiatura"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:274
+msgid "One or two keyboard layouts."
+msgstr "Jeden lub dwa układy klawiatury."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:275
+msgid ""
+"Pick the layout you type with, and a second one to switch to with Alt+Shift."
+msgstr ""
+"Wybierz układ, w którym piszesz, i drugi, na który przełączasz się skrótem "
+"Alt+Shift."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:276
+msgid "Saved for the whole computer, the login screen too."
+msgstr "Zapisane dla całego komputera, także dla ekranu logowania."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:278
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:43
+msgid "Startup apps"
+msgstr "Autostart"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:279
+msgid "The programs that start when you log in."
+msgstr "Programy uruchamiane po zalogowaniu."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:280
+msgid ""
+"Switch each program your window manager starts at login on or off, by its "
+"plain name."
+msgstr ""
+"Włączaj i wyłączaj każdy program, który menedżer okien uruchamia po "
+"zalogowaniu, według jego prostej nazwy."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:281
+msgid "Add your own program, and remove it again."
+msgstr "Dodaj własny program i usuń go z powrotem."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:283
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:44
+msgid "Default apps"
+msgstr "Domyślne aplikacje"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:284
+msgid "Your terminal, file manager and browser."
+msgstr "Twój terminal, menedżer plików i przeglądarka."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:285
+msgid ""
+"Pick the terminal and file manager that Super+Enter and Super+Shift+Enter "
+"open."
+msgstr ""
+"Wybierz terminal i menedżer plików, które otwierają Super+Enter i "
+"Super+Shift+Enter."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:286
+msgid ""
+"Pick the app for links, folders, text, pictures, video, music, PDF and mail."
+msgstr ""
+"Wybierz aplikację do linków, folderów, tekstu, obrazów, wideo, muzyki, PDF i "
+"poczty."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:288
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:41
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:42
+msgid "App placement"
+msgstr "Rozmieszczenie aplikacji"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:289
+msgid "Every app on its own workspace."
+msgstr "Każda aplikacja na własnym obszarze roboczym."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:290
+msgid ""
+"Pick an app and the workspace and screen it opens on, tiled, floating or "
+"centred."
+msgstr "Wybierz aplikację oraz obszar roboczy i ekran, na którym się otwiera: kafelkowo, pływająco lub na środku."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:291
+msgid "Go to it when it opens, and start it at login too."
+msgstr "Przejdź do niej, gdy się otworzy, i uruchamiaj ją też przy logowaniu."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:293
+msgid "Every key of your window manager."
+msgstr "Wszystkie skróty twojego menedżera okien."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:293
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:45
+msgid "Keys"
+msgstr "Skróty"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:294
+msgid "All keys of your window manager in one list, grouped and searchable."
+msgstr ""
+"Wszystkie skróty menedżera okien na jednej liście, pogrupowane i z "
+"wyszukiwaniem."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:327
 msgid "Your desktop"
 msgstr "Twój pulpit"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:186
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:329
 msgid "Session"
 msgstr "Sesja"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:187
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:330
 msgid "not an Ohmychadwm session — changes show there"
 msgstr "to nie jest sesja Ohmychadwm: zmiany będą widoczne w sesji Ohmychadwm"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:188
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:331
 msgid "Config"
 msgstr "Konfiguracja"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:188
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:331
 msgid "missing — log into Ohmychadwm once first"
 msgstr "brakuje, najpierw zaloguj się raz do Ohmychadwm"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:189
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:259
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:332
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:77
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:28
 msgid "Bar theme"
 msgstr "Motyw paska"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:189
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:332
 msgid "none"
 msgstr "brak"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:190
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:333
 msgid "Your own bar build"
 msgstr "Własna kompilacja paska"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:191
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:334
 msgid "none yet — the packaged Ohmychadwm runs"
 msgstr "jeszcze brak, działa wersja Ohmychadwm z pakietu"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:192
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:335
 msgid "Display layout"
 msgstr "Układ ekranów"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:193
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:336
 msgid "Virtual machine"
 msgstr "Maszyna wirtualna"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:193
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:336
 msgid "no"
 msgstr "nie"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:195
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:338
 msgid "Tools"
 msgstr "Narzędzia"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:197
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:340
 #, python-brace-format
 msgid "found — {why}"
 msgstr "znaleziono: {why}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:197
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:340
 #, python-brace-format
 msgid "missing — {why}"
 msgstr "nie znaleziono: {why}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:208
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:351
 #, python-brace-format
 msgid "This section could not load: {error}"
 msgstr "Nie udało się wczytać tej sekcji: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:233
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:377
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:91
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:28
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:29
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:30
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:31
 #: usr/share/ohmychadwm-tweak-tool/ott_search.py:32
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:35
 msgid "Themes"
 msgstr "Motywy"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:234
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:28
-msgid "Look"
-msgstr "Wygląd"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:235
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:51
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:30
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:31
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:378
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:60
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:33
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:34
 msgid "Bar & windows"
 msgstr "Pasek i okna"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:236
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:141
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:33
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:37
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:38
-msgid "App placement"
-msgstr "Rozmieszczenie aplikacji"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:241
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:26
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:39
-msgid "Startup apps"
-msgstr "Autostart"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:243
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:26
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:41
-msgid "Keys"
-msgstr "Skróty"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:245
+#: usr/share/ohmychadwm-tweak-tool/ott_gui.py:382
 msgid "Status"
 msgstr "Stan"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:96
-msgid "Mute"
-msgstr "Wycisz"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:33
+msgid "Border width around every window, in pixels"
+msgstr "Grubość obramowania każdego okna w pikselach"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:96
-msgid "Volume down"
-msgstr "Zmniejsz głośność"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:33
+msgid "Window border"
+msgstr "Obramowanie okna"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:96
-msgid "Volume up"
-msgstr "Zwiększ głośność"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:34
+msgid "Gaps"
+msgstr "Odstępy"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:97
-msgid "Brightness down"
-msgstr "Zmniejsz jasność"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:34
+msgid "Space between windows and around the screen edge, in pixels"
+msgstr "Odstępy między oknami i od krawędzi ekranu w pikselach"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:97
-msgid "Brightness up"
-msgstr "Zwiększ jasność"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:35
+msgid "No outer gap when only one window is open"
+msgstr "Bez odstępu zewnętrznego, gdy otwarte jest tylko jedno okno"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:100
-msgid "Fullscreen"
-msgstr "Pełny ekran"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:35
+msgid "Smart gaps"
+msgstr "Inteligentne odstępy"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:100
-msgid "Gaps on / off"
-msgstr "Odstępy: włącz / wyłącz"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:36
+msgid "Bar at the top"
+msgstr "Pasek u góry"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:100
-msgid "Show / hide the bar"
-msgstr "Pokaż / ukryj pasek"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:36
+msgid "Off puts the bar at the bottom of the screen"
+msgstr "Wyłączenie przenosi pasek na dół ekranu"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:101
-msgid "Focus next / previous window"
-msgstr "Przełącz fokus na następne / poprzednie okno"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:37
+msgid "Show the tray icons (network, volume, …) in the bar"
+msgstr "Pokaż na pasku ikony zasobnika systemowego (sieć, głośność, …)"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:101
-msgid "More / fewer masters"
-msgstr "Więcej / mniej okien głównych"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:37
+msgid "System tray"
+msgstr "Zasobnik systemowy"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:101
-msgid "Tab bar mode"
-msgstr "Tryb paska kart"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:38
+msgid "Hide the bar after"
+msgstr "Ukryj pasek po"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:102
-msgid "Master area smaller / bigger"
-msgstr "Zmniejsz / zwiększ obszar główny"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:38
+msgid "Seconds without use before the bar hides; 0 = never"
+msgstr "Liczba sekund bezczynności przed ukryciem paska; 0 = nigdy"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:102
-msgid "Previous / next tag"
-msgstr "Poprzedni / następny tag"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:64
+msgid ""
+"~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once "
+"first."
+msgstr ""
+"~/.config/ohmychadwm nie jest skonfigurowany dla tego użytkownika. Najpierw "
+"zaloguj się raz do Ohmychadwm."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:103
-msgid "Move window in the stack"
-msgstr "Przenieś okno w stosie"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:71
+msgid ""
+"Starts from what the bar theme sets; anything you change here stays when you "
+"pick another theme. Applying recompiles Ohmychadwm (asks your password once)."
+msgstr "Zaczyna od tego, co ustawia motyw paska; to, co tu zmienisz, zostaje po wybraniu innego motywu. Zastosowanie kompiluje Ohmychadwm od nowa (raz pyta o hasło)."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:103
-msgid "Window size in the stack"
-msgstr "Rozmiar okna w stosie"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:80
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:29
+msgid "Own bar font"
+msgstr "Własna czcionka paska"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:104
-msgid "Rotate the stack"
-msgstr "Obróć stos"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:82
+msgid "Off: the bar theme's own font"
+msgstr "Wyłączone: własna czcionka motywu paska"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:104
-msgid "Swap with master"
-msgstr "Zamień z oknem głównym"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:84
+msgid "Choose a font"
+msgstr "Wybierz czcionkę"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:104
-msgid "Window opacity"
-msgstr "Przezroczystość okna"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:105
-msgid "Gaps bigger / smaller"
-msgstr "Większe / mniejsze odstępy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:105
-msgid "Inner gaps"
-msgstr "Odstępy wewnętrzne"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:105
-msgid "Outer gaps"
-msgstr "Odstępy zewnętrzne"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:105
-msgid "View tag"
-msgstr "Wyświetl tag"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:106
-msgid "Inner horizontal gaps"
-msgstr "Wewnętrzne odstępy poziome"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:106
-msgid "Inner vertical gaps"
-msgstr "Wewnętrzne odstępy pionowe"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:107
-msgid "Default gaps"
-msgstr "Domyślne odstępy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:107
-msgid "Outer horizontal gaps"
-msgstr "Zewnętrzne odstępy poziome"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:107
-msgid "Outer vertical gaps"
-msgstr "Zewnętrzne odstępy pionowe"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:108
-msgid "Focus other monitor"
-msgstr "Przełącz fokus na inny monitor"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:108
-msgid "Next / previous layout"
-msgstr "Następny / poprzedni układ"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:108
-msgid "Set layout"
-msgstr "Ustaw układ"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:109
-msgid "Border width"
-msgstr "Grubość obramowania"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:109
-msgid "Close all windows"
-msgstr "Zamknij wszystkie okna"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:109
-msgid "Move window to other monitor"
-msgstr "Przenieś okno na inny monitor"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:110
-msgid "Close window"
-msgstr "Zamknij okno"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:110
-msgid "Log out"
-msgstr "Wyloguj"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:110
-msgid "Restart Ohmychadwm"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:113
+msgid "Restart Ohmychadwm now"
 msgstr "Uruchom ponownie Ohmychadwm"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:111
-msgid "Also show tag"
-msgstr "Pokaż też tag"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:116
+msgid "Kiro default"
+msgstr "Domyślne Kiro"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:111
-msgid "Floating on / off"
-msgstr "Tryb pływający: włącz / wyłącz"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:117
+msgid "The bar theme Kiro ships, with its own font and values"
+msgstr "Motyw paska dostarczany przez Kiro, z jego własną czcionką i wartościami"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:111
-msgid "Move window to tag"
-msgstr "Przenieś okno na tag"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:119
+msgid "Use the theme's values"
+msgstr "Użyj wartości motywu"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:112
-msgid "Also put window on tag"
-msgstr "Umieść też okno na tagu"
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:120
+msgid ""
+"Drop the own font and every change on this page, so the bar theme decides "
+"again"
+msgstr "Odrzuć własną czcionkę i wszystkie zmiany na tej stronie, aby znów decydował motyw paska"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:112
-msgid "Hide window"
-msgstr "Ukryj okno"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:112
-msgid "Restore window"
-msgstr "Przywróć okno"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_keys.py:182
-#, python-brace-format
-msgid "Run: {command}"
-msgstr "Uruchom: {command}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:39
-msgid "Terminal & file manager"
-msgstr "Terminal i menedżer plików"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:45
-msgid "What the keys open. Written into ~/.config/ohmychadwm/sxhkd/sxhkdrc and used right away."
-msgstr "Co uruchamiają skróty. Ustawienia są zapisywane w ~/.config/ohmychadwm/sxhkd/sxhkdrc i działają od razu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:49
-msgid "Terminal"
-msgstr "Terminal"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:63
-msgid "~/.config/ohmychadwm is not set up for this user, so the keys can't be set."
-msgstr "~/.config/ohmychadwm nie jest skonfigurowany dla tego użytkownika, więc nie można ustawić skrótów."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:65
-msgid "File types"
-msgstr "Typy plików"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:66
-msgid "Which app opens links, folders and files (xdg-mime)."
-msgstr "Która aplikacja otwiera łącza, katalogi i pliki (xdg-mime)."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:82
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:89
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:135
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:84
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:283
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:122
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:107
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:253
 msgid "Apply"
 msgstr "Zastosuj"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:96
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:133
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:147
-msgid "Nothing changed."
-msgstr "Nic się nie zmieniło."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:107
-msgid "Some defaults could not be set:"
-msgstr "Nie udało się ustawić niektórych aplikacji domyślnych:"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_apps.py:109
-msgid "Applied."
-msgstr "Zastosowano."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:27
-msgid "Border width around every window, in pixels"
-msgstr "Grubość obramowania każdego okna w pikselach"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:27
-msgid "Window border"
-msgstr "Obramowanie okna"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:28
-msgid "Gaps"
-msgstr "Odstępy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:28
-msgid "Space between windows and around the screen edge, in pixels"
-msgstr "Odstępy między oknami i od krawędzi ekranu w pikselach"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:29
-msgid "No outer gap when only one window is open"
-msgstr "Bez odstępu zewnętrznego, gdy otwarte jest tylko jedno okno"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:29
-msgid "Smart gaps"
-msgstr "Inteligentne odstępy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:30
-msgid "Bar at the top"
-msgstr "Pasek u góry"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:30
-msgid "Off puts the bar at the bottom of the screen"
-msgstr "Wyłączenie przenosi pasek na dół ekranu"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:31
-msgid "Show the tray icons (network, volume, …) in the bar"
-msgstr "Pokaż na pasku ikony zasobnika systemowego (sieć, głośność, …)"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:31
-msgid "System tray"
-msgstr "Zasobnik systemowy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:32
-msgid "Hide the bar after"
-msgstr "Ukryj pasek po"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:32
-msgid "Seconds without use before the bar hides; 0 = never"
-msgstr "Liczba sekund bezczynności przed ukryciem paska; 0 = nigdy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:55
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:247
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:146
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:31
-msgid "~/.config/ohmychadwm is not set up for this user — log into Ohmychadwm once first."
-msgstr "~/.config/ohmychadwm nie jest skonfigurowany dla tego użytkownika. Najpierw zaloguj się raz do Ohmychadwm."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:62
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:144
 #, python-brace-format
-msgid "Starts from what the bar theme “{theme}” sets; anything you change here stays when you pick another theme. Applying recompiles Ohmychadwm (asks your password once)."
-msgstr "Początkowe wartości pochodzą z motywu paska „{theme}”. Zmienione tutaj ustawienia zostaną zachowane po wybraniu innego motywu. Zastosowanie zmian ponownie kompiluje Ohmychadwm (raz poprosi o hasło)."
+msgid ""
+"“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
+msgstr ""
+"„{family}” nie jest czcionką Nerd Font. Ikony tagów na pasku mogą być "
+"wyświetlane jako puste kwadraty."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:83
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:81
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:278
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:186
-msgid "Restart Ohmychadwm now"
-msgstr "Uruchom ponownie Ohmychadwm"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:86
-msgid "Use the theme's values"
-msgstr "Użyj wartości motywu"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:87
-msgid "Drop every change on this page, so the bar theme decides again"
-msgstr "Odrzuć wszystkie zmiany na tej stronie, aby ponownie używać ustawień motywu"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:110
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:173
 msgid "The theme's values are loaded — press Apply to use them."
 msgstr "Wczytano wartości motywu. Naciśnij Zastosuj, aby ich użyć."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:135
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:164
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:178
+msgid "The Kiro default bar is loaded — press Apply to use it."
+msgstr "Wczytano domyślny pasek Kiro — naciśnij Zastosuj, aby go użyć."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:202
+msgid "Nothing changed."
+msgstr "Nic się nie zmieniło."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:204
 msgid "Applied. Restart Ohmychadwm to see it."
 msgstr "Zastosowano. Uruchom ponownie Ohmychadwm, aby zobaczyć zmiany."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:138
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:167
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:207
 msgid "Applied. Press Super+Shift+R to see it."
 msgstr "Zastosowano. Naciśnij Super+Shift+R, aby zobaczyć zmiany."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:140
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:169
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:209
 msgid "Applied. It shows at your next Ohmychadwm login."
-msgstr "Zastosowano. Zmiany będą widoczne przy następnym logowaniu do Ohmychadwm."
+msgstr ""
+"Zastosowano. Zmiany będą widoczne przy następnym logowaniu do Ohmychadwm."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:165
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:444
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:236
 #, python-brace-format
 msgid "Installing the new Ohmychadwm was cancelled or failed: {error}"
-msgstr "Instalację nowego Ohmychadwm anulowano lub nie udało się jej przeprowadzić: {error}"
+msgstr ""
+"Instalację nowego Ohmychadwm anulowano lub nie udało się jej przeprowadzić: "
+"{error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:166
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:445
+#: usr/share/ohmychadwm-tweak-tool/ott_page_bar.py:237
 msgid "Installing the new Ohmychadwm was cancelled or failed."
-msgstr "Instalację nowego Ohmychadwm anulowano lub nie udało się jej przeprowadzić."
+msgstr ""
+"Instalację nowego Ohmychadwm anulowano lub nie udało się jej przeprowadzić."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:58
-msgid "You are not in an Ohmychadwm session: a change shows right away, but the saved layout is only used at your Ohmychadwm logins. This desktop keeps its own display settings."
-msgstr "Nie jesteś w sesji Ohmychadwm. Zmiany są widoczne od razu, ale zapisany układ jest używany tylko podczas logowania do Ohmychadwm. Ten pulpit ma własne ustawienia ekranów."
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:57
+msgid ""
+"You are not in an Ohmychadwm session: a change shows right away, but the "
+"saved layout is only used at your Ohmychadwm logins. This desktop keeps its "
+"own display settings."
+msgstr ""
+"Nie jesteś w sesji Ohmychadwm. Zmiany są widoczne od razu, ale zapisany "
+"układ jest używany tylko podczas logowania do Ohmychadwm. Ten pulpit ma "
+"własne ustawienia ekranów."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:63
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:62
 #, python-brace-format
-msgid "Changes are used right away. Keep them within {seconds} seconds and they are saved to {path} (arandr format, so arandr can edit it too) for every login, otherwise the old layout comes back."
-msgstr "Zmiany są stosowane od razu. Jeśli zachowasz je w ciągu {seconds} sekund, zostaną zapisane w {path} (format arandr, można edytować także w arandr) i będą używane przy każdym logowaniu. W przeciwnym razie przywrócony zostanie poprzedni układ."
+msgid ""
+"Changes are used right away. Keep them within {seconds} seconds and they are "
+"saved to {path} (arandr format, so arandr can edit it too) for every login, "
+"otherwise the old layout comes back."
+msgstr ""
+"Zmiany są stosowane od razu. Jeśli zachowasz je w ciągu {seconds} sekund, "
+"zostaną zapisane w {path} (format arandr, można edytować także w arandr) i "
+"będą używane przy każdym logowaniu. W przeciwnym razie przywrócony zostanie "
+"poprzedni układ."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:70
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:69
 #, python-brace-format
 msgid "xrandr could not read the displays: {error}"
 msgstr "Nie udało się odczytać ekranów za pomocą xrandr: {error}"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:74
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:73
 msgid "xrandr reports no connected display."
 msgstr "xrandr nie wykrywa podłączonych ekranów."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:88
-msgid "Drag the displays into the order they have on your desk, or click one and use the arrow keys. The numbers are the ones Identify shows."
-msgstr "Przeciągnij ekrany w kolejności, w jakiej stoją na biurku, albo kliknij jeden i użyj strzałek. Numery są takie same, jakie pokazuje „Identyfikuj”."
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:101
+#, python-brace-format
+msgid ""
+"Switched off: {names}. Turning a display on or off, the primary display and "
+"arranging several displays are in Kiro TWM Tweak Tool Premium."
+msgstr "Wyłączone: {names}. Włączanie i wyłączanie ekranu, ekran główny i układanie kilku ekranów są w Kiro TWM Tweak Tool Premium."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:107
-msgid "On"
-msgstr "Włączony"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:131
-msgid "Identify"
-msgstr "Identyfikuj"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:132
-msgid "Show each display's position, model and name on that display for a few seconds"
-msgstr "Pokaż na kilka sekund na każdym ekranie jego pozycję, model i nazwę"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:236
-msgid "Every display has to touch another one: drag them together first."
-msgstr "Każdy ekran musi stykać się z innym: najpierw je zsuń."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:242
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:127
 msgid "Switching…"
 msgstr "Przełączanie…"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:258
+#: usr/share/ohmychadwm-tweak-tool/ott_page_displays.py:143
 msgid "Keep this display layout?"
 msgstr "Zachować ten układ ekranów?"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:29
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:34
-msgid "Pointer speed"
-msgstr "Szybkość wskaźnika"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:29
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:34
-msgid "Slower to the left, faster to the right"
-msgstr "Wolniej w lewo, szybciej w prawo"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:30
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:36
-msgid "Content follows your fingers, as on a phone"
-msgstr "Treść podąża za palcami, jak w telefonie"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:30
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:36
-msgid "Natural scrolling"
-msgstr "Naturalne przewijanie"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:31
-msgid "Left-handed"
-msgstr "Dla leworęcznych"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:31
-msgid "Swap the left and right buttons"
-msgstr "Zamień lewy i prawy przycisk"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:35
-msgid "A light tap counts as a click"
-msgstr "Lekkie stuknięcie oznacza kliknięcie"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:35
-msgid "Tap to click"
-msgstr "Stuknięcie jako kliknięcie"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:37
-msgid "Ignore the touchpad while you type"
-msgstr "Ignoruj touchpad podczas pisania"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:37
-msgid "Off while typing"
-msgstr "Wyłącz podczas pisania"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:40
-msgid "Mouse"
-msgstr "Mysz"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:40
-msgid "Touchpad"
-msgstr "Touchpad"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:62
-#, python-brace-format
-msgid "Changes are used right away. Save keeps them for every login ({path}, asks your password once)."
-msgstr "Zmiany są stosowane od razu. Naciśnij Zapisz, aby zachować je przy każdym logowaniu ({path}, raz poprosi o hasło)."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:66
-msgid "No mouse or touchpad was found through xinput (is xorg-xinput installed?)."
-msgstr "Nie znaleziono myszy ani touchpada przez xinput (czy zainstalowano xorg-xinput?)."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:96
-msgid "Defaults"
-msgstr "Domyślne"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:97
-msgid "libinput's own defaults — press Save to keep them"
-msgstr "Domyślne ustawienia libinput. Naciśnij Zapisz, aby je zachować."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:99
-msgid "Save"
-msgstr "Zapisz"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:130
-msgid "Some settings could not be used:"
-msgstr "Nie udało się zastosować niektórych ustawień:"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:139
-msgid "Defaults loaded and used now — press Save to keep them."
-msgstr "Wczytano i zastosowano domyślne ustawienia. Naciśnij Zapisz, aby je zachować."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:156
-msgid "Saved. Every login uses these settings now."
-msgstr "Zapisano. Te ustawienia będą używane przy każdym logowaniu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:159
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:204
-#, python-brace-format
-msgid "Saving was cancelled or failed: {error}"
-msgstr "Anulowano zapisywanie lub wystąpił błąd: {error}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_input.py:160
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:205
-msgid "Saving was cancelled or failed."
-msgstr "Anulowano zapisywanie lub wystąpił błąd."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:25
-msgid "None"
-msgstr "Brak"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:49
-msgid "Keyboard layouts"
-msgstr "Układy klawiatury"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:50
-#, python-brace-format
-msgid "Pick the layout you type with. Add a second one to switch between them with {keys}."
-msgstr "Wybierz układ, którym piszesz. Dodaj drugi, aby przełączać się między nimi skrótem: {keys}."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:55
-msgid "First layout"
-msgstr "Pierwszy układ"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:57
-msgid "Second layout"
-msgstr "Drugi układ"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:60
-msgid "Saved for the whole computer: XFCE and the login screen use it too."
-msgstr "Zapisano dla całego komputera: XFCE i ekran logowania też z tego korzystają."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:62
-msgid "Workspace keys"
-msgstr "Klawisze obszarów roboczych"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:63
-msgid "The keys Ohmychadwm listens for to switch workspaces. AZERTY keyboards have no plain number keys, so they need their own set. Changing it rebuilds Ohmychadwm."
-msgstr "Klawisze, którymi Ohmychadwm przełącza obszary robocze. Klawiatury AZERTY nie mają zwykłych klawiszy cyfr, więc potrzebują własnego zestawu. Zmiana powoduje ponowną kompilację Ohmychadwm."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:66
-msgid "QWERTY (US / world)"
-msgstr "QWERTY (USA / międzynarodowa)"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:67
-msgid "AZERTY (Belgian / French)"
-msgstr "AZERTY (belgijska / francuska)"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:130
-msgid "Your first layout and the workspace keys don't match: the workspace keys may not work."
-msgstr "Twój pierwszy układ i klawisze obszarów roboczych nie pasują do siebie: te klawisze mogą nie działać."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:139
-#, python-brace-format
-msgid "Pick two different layouts, or {none} as the second."
-msgstr "Wybierz dwa różne układy albo jako drugi: {none}."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:152
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:423
-msgid "Applying…"
-msgstr "Stosowanie…"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:171
-#, python-brace-format
-msgid "Applied: {layouts}."
-msgstr "Zastosowano: {layouts}."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keyboard.py:212
-#, python-brace-format
-msgid "Saved, but switching this session failed: {error}"
-msgstr "Zapisano, ale przełączenie w tej sesji nie powiodło się: {error}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:28
-msgid "You are not in an Ohmychadwm session: these are Ohmychadwm's keys, not the ones of the desktop you are in now."
-msgstr "Nie jesteś w sesji Ohmychadwm. To skróty Ohmychadwm, a nie skróty bieżącego pulpitu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:30
-msgid "From ~/.config/ohmychadwm/sxhkd/sxhkdrc and the keys of ~/.config/ohmychadwm/chadwm/config.def.h, as they are now."
-msgstr "Z ~/.config/ohmychadwm/sxhkd/sxhkdrc i skrótów z ~/.config/ohmychadwm/chadwm/config.def.h w ich obecnej postaci."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:34
-msgid "Search keys or actions"
-msgstr "Wyszukaj skróty lub akcje"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_keys.py:37
-msgid "No key matches."
-msgstr "Brak pasujących skrótów."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:53
-#, python-brace-format
-msgid "System default cursor: cursor = {value}"
-msgstr "Domyślny kursor systemowy: cursor = {value}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:53
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:55
-#: usr/share/ohmychadwm-tweak-tool/ott_targets.py:353
-msgid "not set"
-msgstr "nie ustawiono"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:55
-#, python-brace-format
-msgid "Login screen (SDDM): cursor = {value}"
-msgstr "Ekran logowania (SDDM): cursor = {value}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:57
-#, python-brace-format
-msgid "Login screen (SDDM): cursor size = {value}"
-msgstr "Ekran logowania (SDDM): cursor size = {value}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:155
-msgid "Some apps still use another theme. Apply sets them all to the choices below."
-msgstr "Niektóre aplikacje nadal używają innego motywu. Zastosuj ustawi je wszystkie zgodnie z wyborem poniżej."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:161
-msgid "Applications"
-msgstr "Aplikacje"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:162
-msgid "Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, cursor and font."
-msgstr "Używane przez Thunar i wszystkie aplikacje GTK 2, 3 i 4. Wspólne dla wszystkich pulpitów: Xfce4, Ohmychadwm i pozostałe korzystają z tego samego motywu, ikon, kursora i czcionki."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:177
-msgid "Theme"
-msgstr "Motyw"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:180
-msgid "Force this theme on every app (system-wide)"
-msgstr "Wymuś ten motyw we wszystkich aplikacjach (w całym systemie)"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:182
-msgid "Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your password; shows after re-login."
-msgstr "Ustawia GTK_THEME w /etc/environment, zgodnie z konfiguracją Kiro. Wymaga hasła. Zmiany będą widoczne po ponownym zalogowaniu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:193
-msgid "Also use this cursor on the login screen and as the system default"
-msgstr "Używaj tego kursora także przy logowaniu i jako domyślnego w systemie"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:196
-msgid "Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. Needs your password."
-msgstr "Ustawia /usr/share/icons/default oraz CursorTheme / CursorSize w SDDM. Wymaga hasła."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:206
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
-msgid "Icons"
-msgstr "Ikony"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:214
-msgid "Cursor size in pixels"
-msgstr "Rozmiar kursora w pikselach"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:215
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:27
-msgid "Cursor"
-msgstr "Kursor"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:219
-msgid "Choose a font"
-msgstr "Wybierz czcionkę"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:223
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:28
-msgid "Font"
-msgstr "Czcionka"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:226
-msgid "Light"
-msgstr "Jasny"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:227
-msgid "Dark"
-msgstr "Ciemny"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:234
-msgid "Preferred style for apps that follow it (GTK 4 / libadwaita)"
-msgstr "Preferowany styl dla aplikacji, które go uwzględniają (GTK 4 / libadwaita)"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:235
-msgid "Style"
-msgstr "Styl"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:243
-msgid "Ohmychadwm bar"
-msgstr "Pasek Ohmychadwm"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:253
-msgid "Colours and font of the top bar. Changing these recompiles Ohmychadwm (asks your password once)."
-msgstr "Kolory i czcionka górnego paska. Zmiana tych ustawień ponownie kompiluje Ohmychadwm (raz poprosi o hasło)."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:263
-msgid "Also use the font above for the bar"
-msgstr "Użyj także powyższej czcionki na pasku"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:281
-msgid "Reset to Kiro default"
-msgstr "Przywróć domyślne Kiro"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:298
-msgid "This theme has no GTK 4 version — GTK 4 apps will look like Adwaita."
-msgstr "Ten motyw nie ma wersji GTK 4. Aplikacje GTK 4 będą wyglądać jak Adwaita."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:302
-#, python-brace-format
-msgid "“{name}” has no dark version, so most apps stay light. Pick a dark theme above."
-msgstr "Motyw „{name}” nie ma ciemnej wersji, więc większość aplikacji pozostanie jasna. Wybierz wyżej ciemny motyw."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:303
-#, python-brace-format
-msgid "“{name}” has no light version, so most apps stay dark. Pick a light theme above."
-msgstr "Motyw „{name}” nie ma jasnej wersji, więc większość aplikacji pozostanie ciemna. Wybierz wyżej jasny motyw."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:306
-#, python-brace-format
-msgid "“{name}” is a light theme, so Style Dark changes little."
-msgstr "„{name}” to jasny motyw, więc styl Ciemny niewiele zmieni."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:307
-#, python-brace-format
-msgid "“{name}” is a dark theme, so Style Light changes little."
-msgstr "„{name}” to ciemny motyw, więc styl Jasny niewiele zmieni."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:312
-#, python-brace-format
-msgid "Use {theme}"
-msgstr "Użyj motywu {theme}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:330
-msgid "Without it, apps follow your personal settings — some GTK 4 / libadwaita apps may keep their own look."
-msgstr "Bez tego aplikacje używają ustawień osobistych. Niektóre aplikacje GTK 4 / libadwaita mogą zachować własny wygląd."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:355
-#, python-brace-format
-msgid "“{family}” is not a Nerd Font — the bar's tag icons may show as empty boxes."
-msgstr "„{family}” nie jest czcionką Nerd Font. Ikony tagów na pasku mogą być wyświetlane jako puste kwadraty."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:415
-msgid "Kiro defaults loaded for everything — press Apply to use them."
-msgstr "Wczytano domyślne ustawienia Kiro dla wszystkich opcji. Naciśnij Zastosuj, aby ich użyć."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:445
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:353
-msgid "Some settings could not be written:"
-msgstr "Nie udało się zapisać niektórych ustawień:"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:447
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:354
-msgid "Log out and back in for the system-wide theme."
-msgstr "Wyloguj się i zaloguj ponownie, aby zastosować motyw w całym systemie."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:449
-msgid "Applied. Restart Ohmychadwm to see the new bar."
-msgstr "Zastosowano. Uruchom ponownie Ohmychadwm, aby zobaczyć nowy pasek."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:452
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:361
-msgid "Applied. Press Super+Shift+R to see the new bar."
-msgstr "Zastosowano. Naciśnij Super+Shift+R, aby zobaczyć nowy pasek."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:454
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:362
-msgid "Applied. The new bar shows at your next Ohmychadwm login."
-msgstr "Zastosowano. Nowy pasek będzie widoczny przy następnym logowaniu do Ohmychadwm."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:456
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:357
-msgid "Applied. Log out and back in to see the new theme everywhere."
-msgstr "Zastosowano. Wyloguj się i zaloguj ponownie, aby zobaczyć nowy motyw wszędzie."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_look.py:458
-#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:358
-msgid "Applied. Apps you open from now on use the new look."
-msgstr "Zastosowano. Aplikacje otwierane od teraz będą miały nowy wygląd."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:38
-msgid "Floating"
-msgstr "Pływające"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:38
-msgid "Floating, in the middle"
-msgstr "Pływające, na środku"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:38
-msgid "Tiled"
-msgstr "Kafelkowe"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:78
-msgid "bottom"
-msgstr "na dole"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:78
-msgid "left"
-msgstr "po lewej"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:78
-msgid "middle"
-msgstr "na środku"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:78
-msgid "right"
-msgstr "po prawej"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:78
-msgid "top"
-msgstr "u góry"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:79
-#, python-brace-format
-msgid "number {n} from the left"
-msgstr "nr {n} od lewej"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:81
-msgid "primary"
-msgstr "główny"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:92
-#, python-brace-format
-msgid "screen {n} ({name}, {where})"
-msgstr "ekran {n} ({name}, {where})"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:93
-#, python-brace-format
-msgid "screen {n} ({name})"
-msgstr "ekran {n} ({name})"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:101
-#, python-brace-format
-msgid "screen {n}, not connected now"
-msgstr "ekran {n}, teraz niepodłączony"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:103
-msgid "current screen"
-msgstr "bieżący ekran"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:106
-#, python-brace-format
-msgid "workspace {n}"
-msgstr "obszar roboczy {n}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:108
-msgid "current workspace"
-msgstr "bieżący obszar roboczy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:110
-#, python-brace-format
-msgid "workspaces {mask}"
-msgstr "obszary robocze: {mask}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:114
-msgid "own floating settings"
-msgstr "własne ustawienia pływania"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:116
-#, python-brace-format
-msgid "only windows named “{name}”"
-msgstr "tylko okna o nazwie „{name}”"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:118
-msgid "you go there when it opens"
-msgstr "przechodzisz tam po otwarciu"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:120
-#, python-brace-format
-msgid "When {app} opens: {placement} (this rule changes nothing)"
-msgstr "Gdy otwiera się {app}: {placement} (ta reguła nic nie zmienia)"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:122
-#, python-brace-format
-msgid "When {app} opens: {placement}"
-msgstr "Gdy otwiera się {app}: {placement}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:150
-msgid "Choose on which screen and workspace an app opens, and whether it floats. Open windows are listed first. Saving a rule recompiles Ohmychadwm (asks your password); it takes effect the next time the app opens a window. Tick “Also start it at login” to have it open there by itself when you log in."
-msgstr "Wybierz, na którym ekranie i obszarze roboczym otwiera się aplikacja i czy jej okno jest pływające. Otwarte okna są na początku listy. Zapisanie reguły powoduje ponowną kompilację Ohmychadwm (prosi o hasło); reguła działa od następnego okna otwartego przez aplikację. Zaznacz „Uruchamiaj też przy logowaniu”, aby otwierała się tam sama po zalogowaniu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:158
-msgid "Reading the open windows…"
-msgstr "Odczytywanie otwartych okien…"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:162
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:220
-msgid "Current screen"
-msgstr "Bieżący ekran"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:164
-msgid "Current workspace"
-msgstr "Bieżący obszar roboczy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:166
-msgid "App"
-msgstr "Aplikacja"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:166
-msgid "Screen"
-msgstr "Ekran"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:167
-msgid "Open as"
-msgstr "Otwórz jako"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:167
-msgid "Workspace"
-msgstr "Obszar roboczy"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:171
-msgid "Also start it at login"
-msgstr "Uruchamiaj też przy logowaniu"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:174
-msgid "Go to it when it opens"
-msgstr "Przejdź tam po otwarciu"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:175
-msgid "Switches to its screen and workspace when the app opens a window, so it is in front of you; also after you log in when it starts at login."
-msgstr "Przełącza na ekran i obszar roboczy aplikacji, gdy otwiera ona okno, żeby było przed tobą; także po zalogowaniu, jeśli aplikacja uruchamia się przy logowaniu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:183
-msgid "Refresh"
-msgstr "Odśwież"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:184
-msgid "Read the open windows and the screens again"
-msgstr "Odczytaj ponownie otwarte okna i ekrany"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:189
-msgid "Save rule"
-msgstr "Zapisz regułę"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:197
-msgid "Screens are numbered the way Ohmychadwm counts them: the primary screen is screen 1, wherever it stands, so look at left and right. Rearranging your screens on the Displays page can change the numbers."
-msgstr "Ekrany są numerowane tak, jak liczy je Ohmychadwm: ekran główny to ekran 1, gdziekolwiek stoi, więc zwróć uwagę na lewo i prawo. Zmiana ułożenia ekranów na stronie Ekrany może zmienić numery."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:201
-msgid "Your workspace keys don't match your keyboard layout, so “Go to it when it opens” can't switch workspaces for you. Fix it on the Keyboard page."
-msgstr "Klawisze obszarów roboczych nie pasują do układu klawiatury, więc „Przejdź tam po otwarciu” nie może za ciebie przełączać obszarów roboczych. Popraw to na stronie Klawiatura."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:213
-#, python-brace-format
-msgid "{title}  ({window_class}, open now)"
-msgstr "{title}  ({window_class}, teraz otwarte)"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:214
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:335
-#, python-brace-format
-msgid "{title}  ({window_class})"
-msgstr "{title}  ({window_class})"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:216
-msgid "No apps found: open the app, then press Refresh"
-msgstr "Nie znaleziono aplikacji: otwórz aplikację, a potem naciśnij Odśwież"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:219
-#, python-brace-format
-msgid "Current screen (now {screen})"
-msgstr "Bieżący ekran (teraz: {screen})"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:221
-#, python-brace-format
-msgid "{screen}, {size}"
-msgstr "{screen}, {size}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:234
-#, python-brace-format
-msgid "Could not save: {error}"
-msgstr "Nie udało się zapisać: {error}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:237
-msgid "It no longer takes you there."
-msgstr "Nie przenosi cię już tam."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:237
-msgid "You go there when it opens."
-msgstr "Przechodzisz tam po otwarciu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:262
-#, python-brace-format
-msgid "Starts “{command}” when you log in; it shows on the Startup apps page too."
-msgstr "Uruchamia „{command}” przy logowaniu; widać to też na stronie Autostart."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:263
-msgid "No start command found for this app: add it on the Startup apps page."
-msgstr "Nie znaleziono polecenia uruchamiającego tę aplikację: dodaj je na stronie Autostart."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:273
-msgid "No rules yet: apps open on the current screen and workspace."
-msgstr "Brak reguł: aplikacje otwierają się na bieżącym ekranie i obszarze roboczym."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:275
-msgid "Rules now. They move an app's window when it opens; only the ones marked “starts at login” open by themselves."
-msgstr "Bieżące reguły. Przenoszą okno aplikacji po jego otwarciu; same otwierają się tylko te oznaczone „uruchamia się przy logowaniu”."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:283
-#, python-brace-format
-msgid "{rule} · starts at login"
-msgstr "{rule} · uruchamia się przy logowaniu"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:289
-msgid "Edit"
-msgstr "Edytuj"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:290
-msgid "Put this rule in the form below: change it, then press Save rule"
-msgstr "Wstaw tę regułę do formularza poniżej: zmień ją, a potem naciśnij Zapisz regułę"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:294
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:72
-msgid "Remove"
-msgstr "Usuń"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:299
-msgid "Written by hand in config.def.h: change it there."
-msgstr "Wpisano ręcznie w config.def.h: zmień to tam."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:306
-#, python-brace-format
-msgid "{screen} shows {app} (workspace {n})"
-msgstr "{screen} pokazuje: {app} (obszar roboczy {n})"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:308
-#, python-brace-format
-msgid "After you log in: {screens}."
-msgstr "Po zalogowaniu: {screens}."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:312
-msgid "No apps found: open the app, then press Refresh."
-msgstr "Nie znaleziono aplikacji: otwórz aplikację, a potem naciśnij Odśwież."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:319
-#, python-brace-format
-msgid "Choose a screen, a workspace or floating for {name}: as it is, the rule would change nothing."
-msgstr "Wybierz ekran, obszar roboczy lub tryb pływający dla: {name}. W tej postaci reguła nic by nie zmieniła."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:327
-#, python-brace-format
-msgid "Saved the rule for {name}."
-msgstr "Zapisano regułę dla: {name}."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:328
-msgid "This rule is already there."
-msgstr "Ta reguła już istnieje."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:348
-#, python-brace-format
-msgid "The rule for {name} is in the form: change it, then press Save rule."
-msgstr "Reguła dla: {name} jest w formularzu. Zmień ją, a potem naciśnij Zapisz regułę."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:356
-#, python-brace-format
-msgid "Removed the rule for {name}."
-msgstr "Usunięto regułę dla: {name}."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:357
-#, python-brace-format
-msgid "The rule for {name} was already gone."
-msgstr "Reguły dla: {name} już nie było."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:375
-#, python-brace-format
-msgid "Could not change the startup apps: {error}"
-msgstr "Nie udało się zmienić autostartu: {error}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:376
-msgid "It no longer starts at login."
-msgstr "Aplikacja nie uruchamia się już przy logowaniu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:376
-msgid "It starts at your next login."
-msgstr "Aplikacja uruchomi się przy następnym logowaniu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:399
-msgid "Recompiling Ohmychadwm… then a window asks for your password."
-msgstr "Trwa ponowna kompilacja Ohmychadwm… potem okno poprosi o hasło."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:414
-msgid "Restart Ohmychadwm to use it."
-msgstr "Uruchom ponownie Ohmychadwm, aby zastosować zmiany."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:417
-msgid "Press Super+Shift+R to use it."
-msgstr "Naciśnij Super+Shift+R, aby zastosować zmiany."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_placement.py:419
-msgid "It shows at your next Ohmychadwm login."
-msgstr "Zmiany będą widoczne przy następnym logowaniu do Ohmychadwm."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:34
-msgid "What Ohmychadwm starts when you log in (the run lines of ~/.config/ohmychadwm/scripts/run.sh). Changes show at your next login."
-msgstr "Co Ohmychadwm uruchamia po zalogowaniu (polecenia run w ~/.config/ohmychadwm/scripts/run.sh). Zmiany będą widoczne przy następnym logowaniu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:39
-#, python-brace-format
-msgid "More than one compositor is switched on — only one should run: {names}"
-msgstr "Włączono więcej niż jeden kompozytor. Powinien działać tylko jeden: {names}"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:50
-msgid "Command to start at login, e.g. redshift-gtk"
-msgstr "Polecenie uruchamiane przy logowaniu, np. redshift-gtk"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:53
-msgid "Add"
-msgstr "Dodaj"
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:83
-#, python-brace-format
-msgid "{command}: on from the next login."
-msgstr "{command}: włączone od następnego logowania."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:84
-#, python-brace-format
-msgid "{command}: off from the next login."
-msgstr "{command}: wyłączone od następnego logowania."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:86
-#, python-brace-format
-msgid "Careful: Ohmychadwm needs {program} (bar status, password prompts or notifications)."
-msgstr "Uwaga: Ohmychadwm potrzebuje {program} (stan paska, monity o hasło lub powiadomienia)."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:97
-#, python-brace-format
-msgid "{command}: saved for the next login."
-msgstr "{command}: zapisano, uruchomienie przy następnym logowaniu."
-
-#: usr/share/ohmychadwm-tweak-tool/ott_page_startup.py:104
-#, python-brace-format
-msgid "Could not write run.sh: {error}"
-msgstr "Nie udało się zapisać run.sh: {error}"
-
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:95
-msgid "Click a picture to use its whole look: wallpaper, bar colours, window border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, and your password is asked once."
-msgstr "Kliknij obraz, aby użyć całego jego wyglądu: tapety, kolorów paska, obramowania okien, motywu GTK, ikon i kursora. Ohmychadwm zostanie przekompilowany i uruchomiony ponownie, a o hasło zapytamy tylko raz."
+msgid ""
+"Click a picture to use its whole look: wallpaper, bar colours, window "
+"border, GTK theme, icons and cursor. Ohmychadwm is recompiled and restarted, "
+"and your password is asked once."
+msgstr ""
+"Kliknij obraz, aby użyć całego jego wyglądu: tapety, kolorów paska, "
+"obramowania okien, motywu GTK, ikon i kursora. Ohmychadwm zostanie "
+"przekompilowany i uruchomiony ponownie, a o hasło zapytamy tylko raz."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:97
 msgid "Also the login screen (SDDM): the same wallpaper and cursor"
@@ -1468,8 +758,12 @@ msgid "This login screen theme can't show another wallpaper."
 msgstr "Ten motyw ekranu logowania nie może pokazać innej tapety."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:107
-msgid "Some parts of the looks are not installed. The looks still work: for a missing part they keep what you have now."
-msgstr "Niektóre części wyglądów nie są zainstalowane. Wyglądy i tak działają: w miejsce brakującej części zostaje to, co masz teraz."
+msgid ""
+"Some parts of the looks are not installed. The looks still work: for a "
+"missing part they keep what you have now."
+msgstr ""
+"Niektóre części wyglądów nie są zainstalowane. Wyglądy i tak działają: w "
+"miejsce brakującej części zostaje to, co masz teraz."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:109
 msgid "Install what's missing…"
@@ -1492,8 +786,12 @@ msgid "Install what's missing"
 msgstr "Zainstaluj brakujące"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:160
-msgid "Tick what to install. A terminal opens: you see every step and type your password there."
-msgstr "Zaznacz, co zainstalować. Otworzy się terminal: widzisz każdy krok i tam wpisujesz hasło."
+msgid ""
+"Tick what to install. A terminal opens: you see every step and type your "
+"password there."
+msgstr ""
+"Zaznacz, co zainstalować. Otworzy się terminal: widzisz każdy krok i tam "
+"wpisujesz hasło."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:170
 msgid "Cancel"
@@ -1504,8 +802,11 @@ msgid "Install"
 msgstr "Zainstaluj"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:198
-msgid "A terminal window opened. The looks use each part as soon as it is installed."
-msgstr "Otwarto okno terminala. Wyglądy używają każdej części, gdy tylko zostanie zainstalowana."
+msgid ""
+"A terminal window opened. The looks use each part as soon as it is installed."
+msgstr ""
+"Otwarto okno terminala. Wyglądy używają każdej części, gdy tylko zostanie "
+"zainstalowana."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:218
 msgid "Installed. The looks use the new parts from now on."
@@ -1567,6 +868,34 @@ msgstr "Nie zainstalowano: {what}"
 msgid "Applying “{name}”…"
 msgstr "Stosowanie „{name}”…"
 
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:353
+msgid "Some settings could not be written:"
+msgstr "Nie udało się zapisać niektórych ustawień:"
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:354
+msgid "Log out and back in for the system-wide theme."
+msgstr "Wyloguj się i zaloguj ponownie, aby zastosować motyw w całym systemie."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:357
+msgid "Applied. Log out and back in to see the new theme everywhere."
+msgstr ""
+"Zastosowano. Wyloguj się i zaloguj ponownie, aby zobaczyć nowy motyw "
+"wszędzie."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:358
+msgid "Applied. Apps you open from now on use the new look."
+msgstr "Zastosowano. Aplikacje otwierane od teraz będą miały nowy wygląd."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:361
+msgid "Applied. Press Super+Shift+R to see the new bar."
+msgstr "Zastosowano. Naciśnij Super+Shift+R, aby zobaczyć nowy pasek."
+
+#: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:362
+msgid "Applied. The new bar shows at your next Ohmychadwm login."
+msgstr ""
+"Zastosowano. Nowy pasek będzie widoczny przy następnym logowaniu do "
+"Ohmychadwm."
+
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:364
 msgid "Restarting Ohmychadwm…"
 msgstr "Ponowne uruchamianie Ohmychadwm…"
@@ -1576,8 +905,11 @@ msgid "Applied. Ohmychadwm restarted with the new bar."
 msgstr "Zastosowano. Ohmychadwm uruchomiono ponownie z nowym paskiem."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_themes.py:373
-msgid "Applied. Log out and back in once to see the new bar and window borders."
-msgstr "Zastosowano. Wyloguj się i zaloguj ponownie raz, aby zobaczyć nowy pasek i obramowania okien."
+msgid ""
+"Applied. Log out and back in once to see the new bar and window borders."
+msgstr ""
+"Zastosowano. Wyloguj się i zaloguj ponownie raz, aby zobaczyć nowy pasek i "
+"obramowania okien."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:28
 msgid "Updates"
@@ -1601,8 +933,12 @@ msgid "Look again"
 msgstr "Sprawdź ponownie"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:49
-msgid "A new kernel is installed. Restart to use it; until then some devices may not work."
-msgstr "Zainstalowano nowe jądro. Uruchom ponownie, aby go używać; do tego czasu niektóre urządzenia mogą nie działać."
+msgid ""
+"A new kernel is installed. Restart to use it; until then some devices may "
+"not work."
+msgstr ""
+"Zainstalowano nowe jądro. Uruchom ponownie, aby go używać; do tego czasu "
+"niektóre urządzenia mogą nie działać."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:57
 msgid "Kiro News"
@@ -1610,7 +946,9 @@ msgstr "Kiro News"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:76
 msgid "Could not reach the package mirrors. Check the internet connection."
-msgstr "Nie udało się połączyć z serwerami lustrzanymi. Sprawdź połączenie z internetem."
+msgstr ""
+"Nie udało się połączyć z serwerami lustrzanymi. Sprawdź połączenie z "
+"internetem."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:79
 msgid "Everything is up to date."
@@ -1633,11 +971,11 @@ msgstr "… i jeszcze {n}."
 msgid "Read more"
 msgstr "Czytaj dalej"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:107
+#: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:108
 msgid "No news yet."
 msgstr "Brak wiadomości."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:113
+#: usr/share/ohmychadwm-tweak-tool/ott_page_update.py:114
 msgid "A terminal window opened. Look again when it is done."
 msgstr "Otworzyło się okno terminala. Sprawdź ponownie, gdy skończy."
 
@@ -1667,7 +1005,9 @@ msgstr "Następna (Variety)"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:86
 msgid "fill: cover the screen · scale: stretch · center · max: fit · tile"
-msgstr "fill: wypełnia ekran · scale: rozciąga · center: wyśrodkowuje · max: dopasowuje · tile: kafelkuje"
+msgstr ""
+"fill: wypełnia ekran · scale: rozciąga · center: wyśrodkowuje · max: "
+"dopasowuje · tile: kafelkuje"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:87
 msgid "Apply wallpaper"
@@ -1679,7 +1019,8 @@ msgstr "Wybierz katalog z tapetami"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:141
 msgid "No images here yet. Variety fills this folder while it runs."
-msgstr "Nie ma tu jeszcze obrazów. Variety wypełnia ten katalog podczas działania."
+msgstr ""
+"Nie ma tu jeszcze obrazów. Variety wypełnia ten katalog podczas działania."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:142
 msgid "No images here yet."
@@ -1707,14 +1048,17 @@ msgid "Variety is not installed."
 msgstr "Variety nie jest zainstalowane."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_page_wallpaper.py:215
-msgid "Variety started. Pick this source again in a minute to see its downloads."
-msgstr "Uruchomiono Variety. Wybierz to źródło ponownie za minutę, aby zobaczyć pobrane tapety."
+msgid ""
+"Variety started. Pick this source again in a minute to see its downloads."
+msgstr ""
+"Uruchomiono Variety. Wybierz to źródło ponownie za minutę, aby zobaczyć "
+"pobrane tapety."
 
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:174
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:178
 msgid "Search settings"
 msgstr "Szukaj ustawień"
 
-#: usr/share/ohmychadwm-tweak-tool/ott_search.py:218
+#: usr/share/ohmychadwm-tweak-tool/ott_search.py:222
 msgid "Nothing found."
 msgstr "Nic nie znaleziono."
 
@@ -1773,6 +1117,10 @@ msgstr "jasny"
 msgid "{target}: {field} = {value}"
 msgstr "{target}: {field} = {value}"
 
+#: usr/share/ohmychadwm-tweak-tool/ott_targets.py:353
+msgid "not set"
+msgstr "nie ustawiono"
+
 #: usr/share/ohmychadwm-tweak-tool/ott_targets.py:394
 msgid "gsettings not installed, skipped"
 msgstr "gsettings nie jest zainstalowane, pominięto"
@@ -1796,7 +1144,8 @@ msgstr "Wygląd, z którym przychodzi Kiro."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:47
 msgid "A frozen lake in art deco, cool blue, thin borders."
-msgstr "Zamarznięte jezioro w stylu art déco, chłodny błękit, cienkie obramowania."
+msgstr ""
+"Zamarznięte jezioro w stylu art déco, chłodny błękit, cienkie obramowania."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:47
 msgid "Nord Frost"
@@ -1836,7 +1185,8 @@ msgstr "Everforest"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:66
 msgid "A car in a monsoon desert, deep brown with red borders."
-msgstr "Samochód na monsunowej pustyni, głęboki brąz z czerwonymi obramowaniami."
+msgstr ""
+"Samochód na monsunowej pustyni, głęboki brąz z czerwonymi obramowaniami."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:66
 msgid "Desert Dusk"
@@ -1880,7 +1230,8 @@ msgstr "Celestial Ocean"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:90
 msgid "Psychedelic sea swirls, deep sea blue and teal borders."
-msgstr "Psychodeliczne morskie wiry, głęboki morski błękit i morskie obramowania."
+msgstr ""
+"Psychodeliczne morskie wiry, głęboki morski błękit i morskie obramowania."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:94
 msgid "Bright Moon"
@@ -1912,7 +1263,8 @@ msgstr "Dragon Fire"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:109
 msgid "A ball of fire on the sea, orange on plum, very wide borders."
-msgstr "Kula ognia na morzu, pomarańcz na śliwkowym, bardzo szerokie obramowania."
+msgstr ""
+"Kula ognia na morzu, pomarańcz na śliwkowym, bardzo szerokie obramowania."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_themes.py:113
 msgid "Neptune Deep"
@@ -1987,8 +1339,12 @@ msgid "feh failed: {error}"
 msgstr "Wystąpił błąd feh: {error}"
 
 #: usr/share/ohmychadwm-tweak-tool/ott_widgets.py:42
-msgid "You are not in an Ohmychadwm session: this part is for your Ohmychadwm desktop. You see it at your next Ohmychadwm login, not here."
-msgstr "Nie jesteś w sesji Ohmychadwm. Ta część dotyczy pulpitu Ohmychadwm. Zobaczysz ją przy następnym logowaniu do Ohmychadwm, nie tutaj."
+msgid ""
+"You are not in an Ohmychadwm session: this part is for your Ohmychadwm "
+"desktop. You see it at your next Ohmychadwm login, not here."
+msgstr ""
+"Nie jesteś w sesji Ohmychadwm. Ta część dotyczy pulpitu Ohmychadwm. "
+"Zobaczysz ją przy następnym logowaniu do Ohmychadwm, nie tutaj."
 
 #: usr/share/ohmychadwm-tweak-tool/ott_widgets.py:134
 msgid "Keep this change?"
@@ -2016,12 +1372,851 @@ msgid "Desktop Settings"
 msgstr "Ustawienia pulpitu"
 
 #: po/ohmychadwm-tweak-tool.desktop.in:4
-msgid "Look, bar, wallpaper, displays, mouse, startup apps, default apps and keys for Ohmychadwm"
-msgstr "Wygląd, pasek, tapeta, ekrany, mysz, autostart, domyślne aplikacje i skróty dla Ohmychadwm"
+msgid ""
+"Look, bar, wallpaper, displays, mouse, startup apps, default apps and keys "
+"for Ohmychadwm"
+msgstr ""
+"Wygląd, pasek, tapeta, ekrany, mysz, autostart, domyślne aplikacje i skróty "
+"dla Ohmychadwm"
 
 #: po/ohmychadwm-tweak-tool.desktop.in:10
 msgid "theme;icons;cursor;font;appearance;gtk;lxappearance;chadwm;ohmychadwm;bar;gaps;wallpaper;display;mouse;touchpad;startup;keys"
 msgstr "motyw;ikony;kursor;czcionka;wygląd;GTK;lxappearance;chadwm;Ohmychadwm;pasek;odstępy;tapeta;ekrany;mysz;touchpad;autostart;skróty"
+
+#~ msgid "Web browser"
+#~ msgstr "Przeglądarka"
+
+#~ msgid "File manager"
+#~ msgstr "Menedżer plików"
+
+#~ msgid "Text editor"
+#~ msgstr "Edytor tekstu"
+
+#~ msgid "Image viewer"
+#~ msgstr "Przeglądarka obrazów"
+
+#~ msgid "Video player"
+#~ msgstr "Odtwarzacz wideo"
+
+#~ msgid "Music player"
+#~ msgstr "Odtwarzacz muzyki"
+
+#~ msgid "PDF viewer"
+#~ msgstr "Przeglądarka PDF"
+
+#~ msgid "Mail"
+#~ msgstr "Poczta"
+
+#~ msgid "Primary"
+#~ msgstr "Główny"
+
+#~ msgid "Look"
+#~ msgstr "Wygląd"
+
+#~ msgid "Mute"
+#~ msgstr "Wycisz"
+
+#~ msgid "Volume down"
+#~ msgstr "Zmniejsz głośność"
+
+#~ msgid "Volume up"
+#~ msgstr "Zwiększ głośność"
+
+#~ msgid "Brightness down"
+#~ msgstr "Zmniejsz jasność"
+
+#~ msgid "Brightness up"
+#~ msgstr "Zwiększ jasność"
+
+#~ msgid "Fullscreen"
+#~ msgstr "Pełny ekran"
+
+#~ msgid "Gaps on / off"
+#~ msgstr "Odstępy: włącz / wyłącz"
+
+#~ msgid "Show / hide the bar"
+#~ msgstr "Pokaż / ukryj pasek"
+
+#~ msgid "Focus next / previous window"
+#~ msgstr "Przełącz fokus na następne / poprzednie okno"
+
+#~ msgid "More / fewer masters"
+#~ msgstr "Więcej / mniej okien głównych"
+
+#~ msgid "Tab bar mode"
+#~ msgstr "Tryb paska kart"
+
+#~ msgid "Master area smaller / bigger"
+#~ msgstr "Zmniejsz / zwiększ obszar główny"
+
+#~ msgid "Previous / next tag"
+#~ msgstr "Poprzedni / następny tag"
+
+#~ msgid "Move window in the stack"
+#~ msgstr "Przenieś okno w stosie"
+
+#~ msgid "Window size in the stack"
+#~ msgstr "Rozmiar okna w stosie"
+
+#~ msgid "Rotate the stack"
+#~ msgstr "Obróć stos"
+
+#~ msgid "Swap with master"
+#~ msgstr "Zamień z oknem głównym"
+
+#~ msgid "Window opacity"
+#~ msgstr "Przezroczystość okna"
+
+#~ msgid "Gaps bigger / smaller"
+#~ msgstr "Większe / mniejsze odstępy"
+
+#~ msgid "Inner gaps"
+#~ msgstr "Odstępy wewnętrzne"
+
+#~ msgid "Outer gaps"
+#~ msgstr "Odstępy zewnętrzne"
+
+#~ msgid "View tag"
+#~ msgstr "Wyświetl tag"
+
+#~ msgid "Inner horizontal gaps"
+#~ msgstr "Wewnętrzne odstępy poziome"
+
+#~ msgid "Inner vertical gaps"
+#~ msgstr "Wewnętrzne odstępy pionowe"
+
+#~ msgid "Default gaps"
+#~ msgstr "Domyślne odstępy"
+
+#~ msgid "Outer horizontal gaps"
+#~ msgstr "Zewnętrzne odstępy poziome"
+
+#~ msgid "Outer vertical gaps"
+#~ msgstr "Zewnętrzne odstępy pionowe"
+
+#~ msgid "Focus other monitor"
+#~ msgstr "Przełącz fokus na inny monitor"
+
+#~ msgid "Next / previous layout"
+#~ msgstr "Następny / poprzedni układ"
+
+#~ msgid "Set layout"
+#~ msgstr "Ustaw układ"
+
+#~ msgid "Border width"
+#~ msgstr "Grubość obramowania"
+
+#~ msgid "Close all windows"
+#~ msgstr "Zamknij wszystkie okna"
+
+#~ msgid "Move window to other monitor"
+#~ msgstr "Przenieś okno na inny monitor"
+
+#~ msgid "Close window"
+#~ msgstr "Zamknij okno"
+
+#~ msgid "Log out"
+#~ msgstr "Wyloguj"
+
+#~ msgid "Restart Ohmychadwm"
+#~ msgstr "Uruchom ponownie Ohmychadwm"
+
+#~ msgid "Also show tag"
+#~ msgstr "Pokaż też tag"
+
+#~ msgid "Floating on / off"
+#~ msgstr "Tryb pływający: włącz / wyłącz"
+
+#~ msgid "Move window to tag"
+#~ msgstr "Przenieś okno na tag"
+
+#~ msgid "Also put window on tag"
+#~ msgstr "Umieść też okno na tagu"
+
+#~ msgid "Hide window"
+#~ msgstr "Ukryj okno"
+
+#~ msgid "Restore window"
+#~ msgstr "Przywróć okno"
+
+#, python-brace-format
+#~ msgid "Run: {command}"
+#~ msgstr "Uruchom: {command}"
+
+#~ msgid "Terminal & file manager"
+#~ msgstr "Terminal i menedżer plików"
+
+#~ msgid ""
+#~ "What the keys open. Written into ~/.config/ohmychadwm/sxhkd/sxhkdrc and "
+#~ "used right away."
+#~ msgstr ""
+#~ "Co uruchamiają skróty. Ustawienia są zapisywane w ~/.config/ohmychadwm/"
+#~ "sxhkd/sxhkdrc i działają od razu."
+
+#~ msgid "Terminal"
+#~ msgstr "Terminal"
+
+#~ msgid ""
+#~ "~/.config/ohmychadwm is not set up for this user, so the keys can't be "
+#~ "set."
+#~ msgstr ""
+#~ "~/.config/ohmychadwm nie jest skonfigurowany dla tego użytkownika, więc "
+#~ "nie można ustawić skrótów."
+
+#~ msgid "File types"
+#~ msgstr "Typy plików"
+
+#~ msgid "Which app opens links, folders and files (xdg-mime)."
+#~ msgstr "Która aplikacja otwiera łącza, katalogi i pliki (xdg-mime)."
+
+#~ msgid "Some defaults could not be set:"
+#~ msgstr "Nie udało się ustawić niektórych aplikacji domyślnych:"
+
+#~ msgid "Applied."
+#~ msgstr "Zastosowano."
+
+#~ msgid ""
+#~ "Drag the displays into the order they have on your desk, or click one and "
+#~ "use the arrow keys. The numbers are the ones Identify shows."
+#~ msgstr ""
+#~ "Przeciągnij ekrany w kolejności, w jakiej stoją na biurku, albo kliknij "
+#~ "jeden i użyj strzałek. Numery są takie same, jakie pokazuje „Identyfikuj”."
+
+#~ msgid "On"
+#~ msgstr "Włączony"
+
+#~ msgid "Identify"
+#~ msgstr "Identyfikuj"
+
+#~ msgid ""
+#~ "Show each display's position, model and name on that display for a few "
+#~ "seconds"
+#~ msgstr "Pokaż na kilka sekund na każdym ekranie jego pozycję, model i nazwę"
+
+#~ msgid "Every display has to touch another one: drag them together first."
+#~ msgstr "Każdy ekran musi stykać się z innym: najpierw je zsuń."
+
+#~ msgid "Pointer speed"
+#~ msgstr "Szybkość wskaźnika"
+
+#~ msgid "Slower to the left, faster to the right"
+#~ msgstr "Wolniej w lewo, szybciej w prawo"
+
+#~ msgid "Content follows your fingers, as on a phone"
+#~ msgstr "Treść podąża za palcami, jak w telefonie"
+
+#~ msgid "Natural scrolling"
+#~ msgstr "Naturalne przewijanie"
+
+#~ msgid "Left-handed"
+#~ msgstr "Dla leworęcznych"
+
+#~ msgid "Swap the left and right buttons"
+#~ msgstr "Zamień lewy i prawy przycisk"
+
+#~ msgid "A light tap counts as a click"
+#~ msgstr "Lekkie stuknięcie oznacza kliknięcie"
+
+#~ msgid "Tap to click"
+#~ msgstr "Stuknięcie jako kliknięcie"
+
+#~ msgid "Ignore the touchpad while you type"
+#~ msgstr "Ignoruj touchpad podczas pisania"
+
+#~ msgid "Off while typing"
+#~ msgstr "Wyłącz podczas pisania"
+
+#~ msgid "Mouse"
+#~ msgstr "Mysz"
+
+#~ msgid "Touchpad"
+#~ msgstr "Touchpad"
+
+#, python-brace-format
+#~ msgid ""
+#~ "Changes are used right away. Save keeps them for every login ({path}, "
+#~ "asks your password once)."
+#~ msgstr ""
+#~ "Zmiany są stosowane od razu. Naciśnij Zapisz, aby zachować je przy każdym "
+#~ "logowaniu ({path}, raz poprosi o hasło)."
+
+#~ msgid ""
+#~ "No mouse or touchpad was found through xinput (is xorg-xinput installed?)."
+#~ msgstr ""
+#~ "Nie znaleziono myszy ani touchpada przez xinput (czy zainstalowano xorg-"
+#~ "xinput?)."
+
+#~ msgid "Defaults"
+#~ msgstr "Domyślne"
+
+#~ msgid "libinput's own defaults — press Save to keep them"
+#~ msgstr "Domyślne ustawienia libinput. Naciśnij Zapisz, aby je zachować."
+
+#~ msgid "Save"
+#~ msgstr "Zapisz"
+
+#~ msgid "Some settings could not be used:"
+#~ msgstr "Nie udało się zastosować niektórych ustawień:"
+
+#~ msgid "Defaults loaded and used now — press Save to keep them."
+#~ msgstr ""
+#~ "Wczytano i zastosowano domyślne ustawienia. Naciśnij Zapisz, aby je "
+#~ "zachować."
+
+#~ msgid "Saved. Every login uses these settings now."
+#~ msgstr "Zapisano. Te ustawienia będą używane przy każdym logowaniu."
+
+#, python-brace-format
+#~ msgid "Saving was cancelled or failed: {error}"
+#~ msgstr "Anulowano zapisywanie lub wystąpił błąd: {error}"
+
+#~ msgid "Saving was cancelled or failed."
+#~ msgstr "Anulowano zapisywanie lub wystąpił błąd."
+
+#~ msgid "None"
+#~ msgstr "Brak"
+
+#~ msgid "Keyboard layouts"
+#~ msgstr "Układy klawiatury"
+
+#, python-brace-format
+#~ msgid ""
+#~ "Pick the layout you type with. Add a second one to switch between them "
+#~ "with {keys}."
+#~ msgstr ""
+#~ "Wybierz układ, którym piszesz. Dodaj drugi, aby przełączać się między "
+#~ "nimi skrótem: {keys}."
+
+#~ msgid "First layout"
+#~ msgstr "Pierwszy układ"
+
+#~ msgid "Second layout"
+#~ msgstr "Drugi układ"
+
+#~ msgid "Saved for the whole computer: XFCE and the login screen use it too."
+#~ msgstr ""
+#~ "Zapisano dla całego komputera: XFCE i ekran logowania też z tego "
+#~ "korzystają."
+
+#~ msgid "Workspace keys"
+#~ msgstr "Klawisze obszarów roboczych"
+
+#~ msgid ""
+#~ "The keys Ohmychadwm listens for to switch workspaces. AZERTY keyboards "
+#~ "have no plain number keys, so they need their own set. Changing it "
+#~ "rebuilds Ohmychadwm."
+#~ msgstr ""
+#~ "Klawisze, którymi Ohmychadwm przełącza obszary robocze. Klawiatury AZERTY "
+#~ "nie mają zwykłych klawiszy cyfr, więc potrzebują własnego zestawu. Zmiana "
+#~ "powoduje ponowną kompilację Ohmychadwm."
+
+#~ msgid "QWERTY (US / world)"
+#~ msgstr "QWERTY (USA / międzynarodowa)"
+
+#~ msgid "AZERTY (Belgian / French)"
+#~ msgstr "AZERTY (belgijska / francuska)"
+
+#~ msgid ""
+#~ "Your first layout and the workspace keys don't match: the workspace keys "
+#~ "may not work."
+#~ msgstr ""
+#~ "Twój pierwszy układ i klawisze obszarów roboczych nie pasują do siebie: "
+#~ "te klawisze mogą nie działać."
+
+#, python-brace-format
+#~ msgid "Pick two different layouts, or {none} as the second."
+#~ msgstr "Wybierz dwa różne układy albo jako drugi: {none}."
+
+#~ msgid "Applying…"
+#~ msgstr "Stosowanie…"
+
+#, python-brace-format
+#~ msgid "Applied: {layouts}."
+#~ msgstr "Zastosowano: {layouts}."
+
+#, python-brace-format
+#~ msgid "Saved, but switching this session failed: {error}"
+#~ msgstr "Zapisano, ale przełączenie w tej sesji nie powiodło się: {error}"
+
+#~ msgid ""
+#~ "You are not in an Ohmychadwm session: these are Ohmychadwm's keys, not "
+#~ "the ones of the desktop you are in now."
+#~ msgstr ""
+#~ "Nie jesteś w sesji Ohmychadwm. To skróty Ohmychadwm, a nie skróty "
+#~ "bieżącego pulpitu."
+
+#~ msgid ""
+#~ "From ~/.config/ohmychadwm/sxhkd/sxhkdrc and the keys of ~/.config/"
+#~ "ohmychadwm/chadwm/config.def.h, as they are now."
+#~ msgstr ""
+#~ "Z ~/.config/ohmychadwm/sxhkd/sxhkdrc i skrótów z ~/.config/ohmychadwm/"
+#~ "chadwm/config.def.h w ich obecnej postaci."
+
+#~ msgid "Search keys or actions"
+#~ msgstr "Wyszukaj skróty lub akcje"
+
+#~ msgid "No key matches."
+#~ msgstr "Brak pasujących skrótów."
+
+#, python-brace-format
+#~ msgid "System default cursor: cursor = {value}"
+#~ msgstr "Domyślny kursor systemowy: cursor = {value}"
+
+#, python-brace-format
+#~ msgid "Login screen (SDDM): cursor = {value}"
+#~ msgstr "Ekran logowania (SDDM): cursor = {value}"
+
+#, python-brace-format
+#~ msgid "Login screen (SDDM): cursor size = {value}"
+#~ msgstr "Ekran logowania (SDDM): cursor size = {value}"
+
+#~ msgid ""
+#~ "Some apps still use another theme. Apply sets them all to the choices "
+#~ "below."
+#~ msgstr ""
+#~ "Niektóre aplikacje nadal używają innego motywu. Zastosuj ustawi je "
+#~ "wszystkie zgodnie z wyborem poniżej."
+
+#~ msgid "Applications"
+#~ msgstr "Aplikacje"
+
+#~ msgid ""
+#~ "Used by Thunar and every GTK 2, 3 and 4 application. Shared with all your "
+#~ "desktops: Xfce4, Ohmychadwm and the rest get the same theme, icons, "
+#~ "cursor and font."
+#~ msgstr ""
+#~ "Używane przez Thunar i wszystkie aplikacje GTK 2, 3 i 4. Wspólne dla "
+#~ "wszystkich pulpitów: Xfce4, Ohmychadwm i pozostałe korzystają z tego "
+#~ "samego motywu, ikon, kursora i czcionki."
+
+#~ msgid "Theme"
+#~ msgstr "Motyw"
+
+#~ msgid "Force this theme on every app (system-wide)"
+#~ msgstr "Wymuś ten motyw we wszystkich aplikacjach (w całym systemie)"
+
+#~ msgid ""
+#~ "Sets GTK_THEME in /etc/environment, as Kiro ships it. Needs your "
+#~ "password; shows after re-login."
+#~ msgstr ""
+#~ "Ustawia GTK_THEME w /etc/environment, zgodnie z konfiguracją Kiro. Wymaga "
+#~ "hasła. Zmiany będą widoczne po ponownym zalogowaniu."
+
+#~ msgid "Also use this cursor on the login screen and as the system default"
+#~ msgstr ""
+#~ "Używaj tego kursora także przy logowaniu i jako domyślnego w systemie"
+
+#~ msgid ""
+#~ "Sets /usr/share/icons/default and the SDDM CursorTheme / CursorSize. "
+#~ "Needs your password."
+#~ msgstr ""
+#~ "Ustawia /usr/share/icons/default oraz CursorTheme / CursorSize w SDDM. "
+#~ "Wymaga hasła."
+
+#~ msgid "Icons"
+#~ msgstr "Ikony"
+
+#~ msgid "Cursor size in pixels"
+#~ msgstr "Rozmiar kursora w pikselach"
+
+#~ msgid "Cursor"
+#~ msgstr "Kursor"
+
+#~ msgid "Font"
+#~ msgstr "Czcionka"
+
+#~ msgid "Light"
+#~ msgstr "Jasny"
+
+#~ msgid "Dark"
+#~ msgstr "Ciemny"
+
+#~ msgid "Preferred style for apps that follow it (GTK 4 / libadwaita)"
+#~ msgstr ""
+#~ "Preferowany styl dla aplikacji, które go uwzględniają (GTK 4 / libadwaita)"
+
+#~ msgid "Style"
+#~ msgstr "Styl"
+
+#~ msgid "Ohmychadwm bar"
+#~ msgstr "Pasek Ohmychadwm"
+
+#~ msgid ""
+#~ "Colours and font of the top bar. Changing these recompiles Ohmychadwm "
+#~ "(asks your password once)."
+#~ msgstr ""
+#~ "Kolory i czcionka górnego paska. Zmiana tych ustawień ponownie kompiluje "
+#~ "Ohmychadwm (raz poprosi o hasło)."
+
+#~ msgid "Also use the font above for the bar"
+#~ msgstr "Użyj także powyższej czcionki na pasku"
+
+#~ msgid "This theme has no GTK 4 version — GTK 4 apps will look like Adwaita."
+#~ msgstr ""
+#~ "Ten motyw nie ma wersji GTK 4. Aplikacje GTK 4 będą wyglądać jak Adwaita."
+
+#, python-brace-format
+#~ msgid ""
+#~ "“{name}” has no dark version, so most apps stay light. Pick a dark theme "
+#~ "above."
+#~ msgstr ""
+#~ "Motyw „{name}” nie ma ciemnej wersji, więc większość aplikacji pozostanie "
+#~ "jasna. Wybierz wyżej ciemny motyw."
+
+#, python-brace-format
+#~ msgid ""
+#~ "“{name}” has no light version, so most apps stay dark. Pick a light theme "
+#~ "above."
+#~ msgstr ""
+#~ "Motyw „{name}” nie ma jasnej wersji, więc większość aplikacji pozostanie "
+#~ "ciemna. Wybierz wyżej jasny motyw."
+
+#, python-brace-format
+#~ msgid "“{name}” is a light theme, so Style Dark changes little."
+#~ msgstr "„{name}” to jasny motyw, więc styl Ciemny niewiele zmieni."
+
+#, python-brace-format
+#~ msgid "“{name}” is a dark theme, so Style Light changes little."
+#~ msgstr "„{name}” to ciemny motyw, więc styl Jasny niewiele zmieni."
+
+#, python-brace-format
+#~ msgid "Use {theme}"
+#~ msgstr "Użyj motywu {theme}"
+
+#~ msgid ""
+#~ "Without it, apps follow your personal settings — some GTK 4 / libadwaita "
+#~ "apps may keep their own look."
+#~ msgstr ""
+#~ "Bez tego aplikacje używają ustawień osobistych. Niektóre aplikacje GTK "
+#~ "4 / libadwaita mogą zachować własny wygląd."
+
+#~ msgid "Applied. Restart Ohmychadwm to see the new bar."
+#~ msgstr "Zastosowano. Uruchom ponownie Ohmychadwm, aby zobaczyć nowy pasek."
+
+#~ msgid "Floating"
+#~ msgstr "Pływające"
+
+#~ msgid "Floating, in the middle"
+#~ msgstr "Pływające, na środku"
+
+#~ msgid "Tiled"
+#~ msgstr "Kafelkowe"
+
+#~ msgid "bottom"
+#~ msgstr "na dole"
+
+#~ msgid "left"
+#~ msgstr "po lewej"
+
+#~ msgid "middle"
+#~ msgstr "na środku"
+
+#~ msgid "right"
+#~ msgstr "po prawej"
+
+#~ msgid "top"
+#~ msgstr "u góry"
+
+#, python-brace-format
+#~ msgid "number {n} from the left"
+#~ msgstr "nr {n} od lewej"
+
+#~ msgid "primary"
+#~ msgstr "główny"
+
+#, python-brace-format
+#~ msgid "screen {n} ({name}, {where})"
+#~ msgstr "ekran {n} ({name}, {where})"
+
+#, python-brace-format
+#~ msgid "screen {n} ({name})"
+#~ msgstr "ekran {n} ({name})"
+
+#, python-brace-format
+#~ msgid "screen {n}, not connected now"
+#~ msgstr "ekran {n}, teraz niepodłączony"
+
+#~ msgid "current screen"
+#~ msgstr "bieżący ekran"
+
+#, python-brace-format
+#~ msgid "workspace {n}"
+#~ msgstr "obszar roboczy {n}"
+
+#~ msgid "current workspace"
+#~ msgstr "bieżący obszar roboczy"
+
+#, python-brace-format
+#~ msgid "workspaces {mask}"
+#~ msgstr "obszary robocze: {mask}"
+
+#~ msgid "own floating settings"
+#~ msgstr "własne ustawienia pływania"
+
+#, python-brace-format
+#~ msgid "only windows named “{name}”"
+#~ msgstr "tylko okna o nazwie „{name}”"
+
+#~ msgid "you go there when it opens"
+#~ msgstr "przechodzisz tam po otwarciu"
+
+#, python-brace-format
+#~ msgid "When {app} opens: {placement} (this rule changes nothing)"
+#~ msgstr "Gdy otwiera się {app}: {placement} (ta reguła nic nie zmienia)"
+
+#, python-brace-format
+#~ msgid "When {app} opens: {placement}"
+#~ msgstr "Gdy otwiera się {app}: {placement}"
+
+#~ msgid ""
+#~ "Choose on which screen and workspace an app opens, and whether it floats. "
+#~ "Open windows are listed first. Saving a rule recompiles Ohmychadwm (asks "
+#~ "your password); it takes effect the next time the app opens a window. "
+#~ "Tick “Also start it at login” to have it open there by itself when you "
+#~ "log in."
+#~ msgstr ""
+#~ "Wybierz, na którym ekranie i obszarze roboczym otwiera się aplikacja i "
+#~ "czy jej okno jest pływające. Otwarte okna są na początku listy. Zapisanie "
+#~ "reguły powoduje ponowną kompilację Ohmychadwm (prosi o hasło); reguła "
+#~ "działa od następnego okna otwartego przez aplikację. Zaznacz „Uruchamiaj "
+#~ "też przy logowaniu”, aby otwierała się tam sama po zalogowaniu."
+
+#~ msgid "Reading the open windows…"
+#~ msgstr "Odczytywanie otwartych okien…"
+
+#~ msgid "Current screen"
+#~ msgstr "Bieżący ekran"
+
+#~ msgid "Current workspace"
+#~ msgstr "Bieżący obszar roboczy"
+
+#~ msgid "App"
+#~ msgstr "Aplikacja"
+
+#~ msgid "Screen"
+#~ msgstr "Ekran"
+
+#~ msgid "Open as"
+#~ msgstr "Otwórz jako"
+
+#~ msgid "Workspace"
+#~ msgstr "Obszar roboczy"
+
+#~ msgid "Also start it at login"
+#~ msgstr "Uruchamiaj też przy logowaniu"
+
+#~ msgid ""
+#~ "Switches to its screen and workspace when the app opens a window, so it "
+#~ "is in front of you; also after you log in when it starts at login."
+#~ msgstr ""
+#~ "Przełącza na ekran i obszar roboczy aplikacji, gdy otwiera ona okno, żeby "
+#~ "było przed tobą; także po zalogowaniu, jeśli aplikacja uruchamia się przy "
+#~ "logowaniu."
+
+#~ msgid "Refresh"
+#~ msgstr "Odśwież"
+
+#~ msgid "Read the open windows and the screens again"
+#~ msgstr "Odczytaj ponownie otwarte okna i ekrany"
+
+#~ msgid "Save rule"
+#~ msgstr "Zapisz regułę"
+
+#~ msgid ""
+#~ "Screens are numbered the way Ohmychadwm counts them: the primary screen "
+#~ "is screen 1, wherever it stands, so look at left and right. Rearranging "
+#~ "your screens on the Displays page can change the numbers."
+#~ msgstr ""
+#~ "Ekrany są numerowane tak, jak liczy je Ohmychadwm: ekran główny to ekran "
+#~ "1, gdziekolwiek stoi, więc zwróć uwagę na lewo i prawo. Zmiana ułożenia "
+#~ "ekranów na stronie Ekrany może zmienić numery."
+
+#~ msgid ""
+#~ "Your workspace keys don't match your keyboard layout, so “Go to it when "
+#~ "it opens” can't switch workspaces for you. Fix it on the Keyboard page."
+#~ msgstr ""
+#~ "Klawisze obszarów roboczych nie pasują do układu klawiatury, więc "
+#~ "„Przejdź tam po otwarciu” nie może za ciebie przełączać obszarów "
+#~ "roboczych. Popraw to na stronie Klawiatura."
+
+#, python-brace-format
+#~ msgid "{title}  ({window_class}, open now)"
+#~ msgstr "{title}  ({window_class}, teraz otwarte)"
+
+#, python-brace-format
+#~ msgid "{title}  ({window_class})"
+#~ msgstr "{title}  ({window_class})"
+
+#~ msgid "No apps found: open the app, then press Refresh"
+#~ msgstr ""
+#~ "Nie znaleziono aplikacji: otwórz aplikację, a potem naciśnij Odśwież"
+
+#, python-brace-format
+#~ msgid "Current screen (now {screen})"
+#~ msgstr "Bieżący ekran (teraz: {screen})"
+
+#, python-brace-format
+#~ msgid "{screen}, {size}"
+#~ msgstr "{screen}, {size}"
+
+#, python-brace-format
+#~ msgid "Could not save: {error}"
+#~ msgstr "Nie udało się zapisać: {error}"
+
+#~ msgid "It no longer takes you there."
+#~ msgstr "Nie przenosi cię już tam."
+
+#~ msgid "You go there when it opens."
+#~ msgstr "Przechodzisz tam po otwarciu."
+
+#, python-brace-format
+#~ msgid ""
+#~ "Starts “{command}” when you log in; it shows on the Startup apps page too."
+#~ msgstr ""
+#~ "Uruchamia „{command}” przy logowaniu; widać to też na stronie Autostart."
+
+#~ msgid ""
+#~ "No start command found for this app: add it on the Startup apps page."
+#~ msgstr ""
+#~ "Nie znaleziono polecenia uruchamiającego tę aplikację: dodaj je na "
+#~ "stronie Autostart."
+
+#~ msgid "No rules yet: apps open on the current screen and workspace."
+#~ msgstr ""
+#~ "Brak reguł: aplikacje otwierają się na bieżącym ekranie i obszarze "
+#~ "roboczym."
+
+#~ msgid ""
+#~ "Rules now. They move an app's window when it opens; only the ones marked "
+#~ "“starts at login” open by themselves."
+#~ msgstr ""
+#~ "Bieżące reguły. Przenoszą okno aplikacji po jego otwarciu; same otwierają "
+#~ "się tylko te oznaczone „uruchamia się przy logowaniu”."
+
+#, python-brace-format
+#~ msgid "{rule} · starts at login"
+#~ msgstr "{rule} · uruchamia się przy logowaniu"
+
+#~ msgid "Edit"
+#~ msgstr "Edytuj"
+
+#~ msgid "Put this rule in the form below: change it, then press Save rule"
+#~ msgstr ""
+#~ "Wstaw tę regułę do formularza poniżej: zmień ją, a potem naciśnij Zapisz "
+#~ "regułę"
+
+#~ msgid "Remove"
+#~ msgstr "Usuń"
+
+#~ msgid "Written by hand in config.def.h: change it there."
+#~ msgstr "Wpisano ręcznie w config.def.h: zmień to tam."
+
+#, python-brace-format
+#~ msgid "{screen} shows {app} (workspace {n})"
+#~ msgstr "{screen} pokazuje: {app} (obszar roboczy {n})"
+
+#, python-brace-format
+#~ msgid "After you log in: {screens}."
+#~ msgstr "Po zalogowaniu: {screens}."
+
+#~ msgid "No apps found: open the app, then press Refresh."
+#~ msgstr ""
+#~ "Nie znaleziono aplikacji: otwórz aplikację, a potem naciśnij Odśwież."
+
+#, python-brace-format
+#~ msgid ""
+#~ "Choose a screen, a workspace or floating for {name}: as it is, the rule "
+#~ "would change nothing."
+#~ msgstr ""
+#~ "Wybierz ekran, obszar roboczy lub tryb pływający dla: {name}. W tej "
+#~ "postaci reguła nic by nie zmieniła."
+
+#, python-brace-format
+#~ msgid "Saved the rule for {name}."
+#~ msgstr "Zapisano regułę dla: {name}."
+
+#~ msgid "This rule is already there."
+#~ msgstr "Ta reguła już istnieje."
+
+#, python-brace-format
+#~ msgid "The rule for {name} is in the form: change it, then press Save rule."
+#~ msgstr ""
+#~ "Reguła dla: {name} jest w formularzu. Zmień ją, a potem naciśnij Zapisz "
+#~ "regułę."
+
+#, python-brace-format
+#~ msgid "Removed the rule for {name}."
+#~ msgstr "Usunięto regułę dla: {name}."
+
+#, python-brace-format
+#~ msgid "The rule for {name} was already gone."
+#~ msgstr "Reguły dla: {name} już nie było."
+
+#, python-brace-format
+#~ msgid "Could not change the startup apps: {error}"
+#~ msgstr "Nie udało się zmienić autostartu: {error}"
+
+#~ msgid "It no longer starts at login."
+#~ msgstr "Aplikacja nie uruchamia się już przy logowaniu."
+
+#~ msgid "It starts at your next login."
+#~ msgstr "Aplikacja uruchomi się przy następnym logowaniu."
+
+#~ msgid "Recompiling Ohmychadwm… then a window asks for your password."
+#~ msgstr "Trwa ponowna kompilacja Ohmychadwm… potem okno poprosi o hasło."
+
+#~ msgid "Restart Ohmychadwm to use it."
+#~ msgstr "Uruchom ponownie Ohmychadwm, aby zastosować zmiany."
+
+#~ msgid "Press Super+Shift+R to use it."
+#~ msgstr "Naciśnij Super+Shift+R, aby zastosować zmiany."
+
+#~ msgid "It shows at your next Ohmychadwm login."
+#~ msgstr "Zmiany będą widoczne przy następnym logowaniu do Ohmychadwm."
+
+#~ msgid ""
+#~ "What Ohmychadwm starts when you log in (the run lines of ~/.config/"
+#~ "ohmychadwm/scripts/run.sh). Changes show at your next login."
+#~ msgstr ""
+#~ "Co Ohmychadwm uruchamia po zalogowaniu (polecenia run w ~/.config/"
+#~ "ohmychadwm/scripts/run.sh). Zmiany będą widoczne przy następnym logowaniu."
+
+#, python-brace-format
+#~ msgid ""
+#~ "More than one compositor is switched on — only one should run: {names}"
+#~ msgstr ""
+#~ "Włączono więcej niż jeden kompozytor. Powinien działać tylko jeden: "
+#~ "{names}"
+
+#~ msgid "Command to start at login, e.g. redshift-gtk"
+#~ msgstr "Polecenie uruchamiane przy logowaniu, np. redshift-gtk"
+
+#~ msgid "Add"
+#~ msgstr "Dodaj"
+
+#, python-brace-format
+#~ msgid "{command}: on from the next login."
+#~ msgstr "{command}: włączone od następnego logowania."
+
+#, python-brace-format
+#~ msgid "{command}: off from the next login."
+#~ msgstr "{command}: wyłączone od następnego logowania."
+
+#, python-brace-format
+#~ msgid ""
+#~ "Careful: Ohmychadwm needs {program} (bar status, password prompts or "
+#~ "notifications)."
+#~ msgstr ""
+#~ "Uwaga: Ohmychadwm potrzebuje {program} (stan paska, monity o hasło lub "
+#~ "powiadomienia)."
+
+#, python-brace-format
+#~ msgid "{command}: saved for the next login."
+#~ msgstr "{command}: zapisano, uruchomienie przy następnym logowaniu."
+
+#, python-brace-format
+#~ msgid "Could not write run.sh: {error}"
+#~ msgstr "Nie udało się zapisać run.sh: {error}"
 
 #~ msgid "Your settings are out of sync"
 #~ msgstr "Twoje ustawienia są niespójne"
@@ -2032,8 +2227,12 @@ msgstr "motyw;ikony;kursor;czcionka;wygląd;GTK;lxappearance;chadwm;Ohmychadwm;p
 #~ msgid "Write the choices below to every settings file"
 #~ msgstr "Zapisz poniższe wybory w każdym pliku ustawień"
 
-#~ msgid "The wallpapers are not installed: the pictures are previews and the looks can't be used yet."
-#~ msgstr "Tapety nie są zainstalowane: obrazy to podglądy i wyglądów nie można jeszcze użyć."
+#~ msgid ""
+#~ "The wallpapers are not installed: the pictures are previews and the looks "
+#~ "can't be used yet."
+#~ msgstr ""
+#~ "Tapety nie są zainstalowane: obrazy to podglądy i wyglądów nie można "
+#~ "jeszcze użyć."
 
 #~ msgid "Install the wallpapers"
 #~ msgstr "Zainstaluj tapety"
@@ -2045,8 +2244,10 @@ msgstr "motyw;ikony;kursor;czcionka;wygląd;GTK;lxappearance;chadwm;Ohmychadwm;p
 #~ msgid "Position {number} from the left"
 #~ msgstr "Pozycja {number} od lewej"
 
-#~ msgid "Two displays have the same position: give each display its own place."
-#~ msgstr "Dwa ekrany mają tę samą pozycję: daj każdemu ekranowi jego własne miejsce."
+#~ msgid ""
+#~ "Two displays have the same position: give each display its own place."
+#~ msgstr ""
+#~ "Dwa ekrany mają tę samą pozycję: daj każdemu ekranowi jego własne miejsce."
 
 #~ msgid "the wallpaper (kiro-atelier-wallpapers)"
 #~ msgstr "tapeta (kiro-atelier-wallpapers)"
@@ -2054,5 +2255,9 @@ msgstr "motyw;ikony;kursor;czcionka;wygląd;GTK;lxappearance;chadwm;Ohmychadwm;p
 #~ msgid "Rosé Pine Moon"
 #~ msgstr "Rosé Pine Moon"
 
-#~ msgid "The app follows your system language. Pick another one to use that one instead."
-#~ msgstr "Aplikacja używa języka systemu. Wybierz inny język, aby używać go zamiast języka systemu."
+#~ msgid ""
+#~ "The app follows your system language. Pick another one to use that one "
+#~ "instead."
+#~ msgstr ""
+#~ "Aplikacja używa języka systemu. Wybierz inny język, aby używać go zamiast "
+#~ "języka systemu."

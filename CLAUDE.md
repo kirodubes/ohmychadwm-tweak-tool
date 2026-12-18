@@ -8,18 +8,31 @@ Ohmychadwm Tweak Tool is a GTK4 Python settings app for the **ohmychadwm** X11 d
 ♥ Support, Quit) and a `Gtk.StackSidebar` with one page per area, the same layout as the KIROTUX premium apps. It is
 **free** and ships in `nemesis_repo` (Kiro and Kiro-next get it through `ohmychadwm`'s depends).
 
-It **replaces `ohmychadwm-appearance` (OMA)**. OMA's single page is the Look page here. The PKGBUILD carries
+It **replaces `ohmychadwm-appearance` (OMA)**. OMA's single page became the Look page (Premium since 2026-12-18). The PKGBUILD carries
 `provides/conflicts/replaces=('ohmychadwm-appearance')`, so `pacman -Syu` offers the swap and `ohmychadwm`'s old
 dependency stays satisfied. Keep all three.
+
+**Free vs Premium (Erik, 2026-12-18).** Eight things moved to the private Kiro TWM Tweak Tool Premium: Look (app
+theme), App placement, Mouse & touchpad, Keyboard, Startup apps, Default apps, Keys and the Displays arranging
+(canvas, on/off, primary, Identify). Their code lives **only** in Premium now (as `oc_*` copies); **never put any of
+it back here** (no premium code in public repos). This app keeps Themes, Bar & windows (now also the bar theme and
+bar font, which came from Look), Wallpaper, Displays (mode and rate), Update & News and Status, and shows the Premium
+pages greyed: `PremiumFeaturePage` (words + `previews/premium/<id>.png` + Ko-fi button, copied from the free Kiro TWM
+Tweak Tool), working pages first, then Premium's order. A new Premium page for Ohmychadwm gets its greyed page here.
+**Handover:** with `kiro-twm-tweak-tool-premium` on PATH the entry point execs it (every argument passed on,
+`--first-login` too); `--free` (kept in `OTT_FREE`) opens this app anyway. Premium copies this app's six free pages
+(`oc_page_themes` etc.): a change to one of them here is copied into Premium by hand (see Premium's CLAUDE.md).
 
 - **Language**: Python 3, GTK4 + PyGObject.
 - **Entry point**: `usr/share/ohmychadwm-tweak-tool/ohmychadwm-tweak-tool.py` (`--debug`, `--page NAME`,
   `--first-login`: ohmychadwm's `run.sh` runs it every login; opens on Displays only while prefs.json lacks
   `first_login_shown`. Every self-restart (`execv`) must drop `--first-login` from argv, or the window closes.)
-- **Launchers**: `usr/bin/ohmychadwm-tweak-tool` + relative symlinks `ott` and `oma`. `usr/bin/ott-session` starts the App placement login helper. **`oma` must stay**: existing
+- **Launchers**: `usr/bin/ohmychadwm-tweak-tool` + relative symlinks `ott` and `oma`. `usr/bin/ott-session` is a shim: run.sh's
+  `ott-session --login` line (written by App placement) runs Premium's login helper when Premium is installed, else
+  nothing. **`oma` must stay**: existing
   users keep their own sxhkdrc (skel is copied once), and theirs runs `oma` on Ctrl+Alt+X.
 - **Runs as the normal user.** All root work goes through ONE helper, `ott_root.py` (`run_root()` calls it via
-  `pkexec`): `GTK_THEME` in `/etc/environment`, the system/SDDM cursor, the SDDM wallpaper, the xorg.conf.d input file and installing
+  `pkexec`): `GTK_THEME` in `/etc/environment`, the system/SDDM cursor, the SDDM wallpaper and installing
   the rebuilt binary. One prompt per Apply/Save. Never add other root escalation.
 - **Design study** (offline, in Kiro-HQ): `STUDIES/OHMYCHADWM-APPEARANCE-STUDY.md` (the Look page's reasons).
 
@@ -28,70 +41,47 @@ dependency stays satisfied. Keep all three.
 ```
 usr/share/ohmychadwm-tweak-tool/
 ├── ohmychadwm-tweak-tool.py  # Gtk.Application + window, CSS, follows color-scheme, prefs window size
-├── ott_gui.py                # header row, support dialog, StackSidebar, Status page, _BrokenPage/_safe
+├── ott_gui.py                # header row, support dialog, StackSidebar, Status page, _BrokenPage/_safe, PremiumFeaturePage
 ├── ott_widgets.py            # section / muted / warning / dropdown / settings_grid / status / run_async / ask_keep
 ├── ott_page_themes.py        # Themes: 18 tiles (FlowBox, Apply + spinner each), one click = ott_apply.apply_look + feh + restart
-├── ott_page_look.py          # Look (OMA's page): drift banner, pickers, force GTK_THEME, system cursor, bar theme+font
-├── ott_page_bar.py           # Bar & windows: THEME_BORDER/GAPS/SMARTGAPS/TOPBAR/SHOWSYSTRAY/AUTOHIDE → rebuild
-├── ott_page_placement.py     # App placement: per app screen / workspace / floating (rules[]), Save rule / Remove → rebuild at once
+├── ott_page_bar.py           # Bar & windows: bar theme, own bar font, THEME_BORDER/GAPS/SMARTGAPS/TOPBAR/SHOWSYSTRAY/AUTOHIDE → rebuild
 ├── ott_page_wallpaper.py     # Wallpaper (KHP layout): sources, thumbnails, preview, Variety prev/next, feh
-├── ott_page_displays.py      # Displays: per output mode/rate/on/primary, 15 s keep/revert, save
-├── ott_page_input.py         # Mouse & touchpad: live xinput (debounced), Save → pkexec --input
-├── ott_page_keyboard.py      # Keyboard: 1–2 layouts (pkexec --keyboard → localectl, then setxkbmap) + KIRO_AZERTY rebuild
+├── ott_page_displays.py      # Displays: mode/rate per screen that is on, 15 s keep/revert, save
 ├── ott_page_update.py        # Update & News: checkupdates, Update now in a terminal, restart after a new kernel, Kiro News
-├── ott_page_startup.py       # Startup apps: run lines of run.sh on/off, add/remove own
-├── ott_page_apps.py          # Default apps: terminal/file manager in sxhkdrc, xdg-mime per category
-├── ott_page_keys.py          # Keys: searchable read-only list
 ├── ott_themes.py             # the 18 looks (ISO packages only) + resolve_all(): installed names, missing parts
-├── ott_apply.py              # apply_look(): user files, bar rebuild, ONE pkexec (used by Look and Themes)
-├── ott_targets.py            # Look targets: read_all / current / drift / apply  (toolkit-free, from OMA)
+├── ott_apply.py              # apply_look(): user files, bar rebuild, ONE pkexec (used by Themes)
+├── ott_targets.py            # GTK targets of a look: read_all / current / apply  (toolkit-free, from OMA)
 ├── ott_chadwm.py             # config.def.h: theme include, managed block (font + options), rebuild, restart
-├── ott_placement.py          # rules[] parse/set/remove, xrandr --listmonitors (dwm order), open windows via xprop
-├── ott_session.py            # `ott-session` helper: go to an app's screen + workspace when it opens, also at login (xdotool)
 ├── ott_scan.py ott_env.py ott_system.py   # from OMA: theme scan, GTK_THEME line, system/SDDM cursor
-├── ott_display.py            # xrandr parse / plan / arandr script / switch / revert / save
-├── ott_input.py              # libinput props via xinput, validate(), build_conf() for xorg.conf.d
+├── ott_display.py            # xrandr parse / plan (mode changes) / arandr script / switch / revert / save / heal
 ├── ott_wallpaper.py          # sources, list_images, ~/.fehbg, feh, variety
-├── ott_startup.py            # run.sh run-line transforms
-├── ott_apps.py               # .desktop scan, xdg-mime, sxhkdrc key commands
 ├── ott_search.py             # search above the sidebar (Ctrl+F): page texts + English synonyms (from khp_search)
-├── ott_keyboard.py           # layouts (evdev.lst, setxkbmap -query, 00-keyboard.conf), options, KIRO_AZERTY define
 ├── ott_update.py             # checkupdates, kernel-restart check, /usr/share/kiro-news/feed.json, open a terminal
-├── ott_keys.py               # sxhkdrc parser + chadwm keys[] parser (KIRO_AZERTY macros resolved)
-├── ott_root.py               # the pkexec helper: --gtk-theme / --release-gtk-theme / --system-cursor / --sddm-background / --input / --keyboard / --install
+├── ott_root.py               # the pkexec helper: --gtk-theme / --release-gtk-theme / --system-cursor / --sddm-background / --install
 ├── ott_config.py             # prefs (~/.config/ohmychadwm-tweak-tool/prefs.json; falls back to OMA's)
 ├── log.py
 └── ott.css
 ```
 
 Module prefix `ott_` = **o**hmychadwm **t**weak **t**ool. Pages expose `.widget` and usually `refresh()`; the
-sidebar calls `refresh()` on every visit (not Wallpaper or Update & News), because the Look page changes what Bar & windows shows.
-Look's `refresh()` reloads its pickers only when the files changed since it filled them (`_files_now()`), so a Themes
-click shows on the Look page while unsaved Look edits survive a visit.
-A page with `own_scroll = True` (Look, which keeps its Apply footer visible) is not wrapped in a ScrolledWindow.
+sidebar calls `refresh()` on every visit (not Wallpaper or Update & News), because Themes changes what Bar & windows shows.
+A page with `own_scroll = True` is not wrapped in a ScrolledWindow.
 
 ## Write targets
 
 | Target | Page | Fields |
 |---|---|---|
-| `/etc/environment` `GTK_THEME` (root) | Look | theme. **Beats every file below** for GTK 3 and 4; shows after re-login |
-| `/usr/share/icons/default/index.theme` + SDDM conf (root, optional) | Look | `Inherits=` cursor; SDDM `[Theme] CursorTheme`/`CursorSize` in the conf that already sets it. SDDM ignores icons/default once CursorTheme is set, so write BOTH |
+| `/etc/environment` `GTK_THEME` (root) | Themes | theme. **Beats every file below** for GTK 3 and 4; shows after re-login |
+| `/usr/share/icons/default/index.theme` + SDDM conf (root, optional) | Themes | `Inherits=` cursor; SDDM `[Theme] CursorTheme`/`CursorSize` in the conf that already sets it. SDDM ignores icons/default once CursorTheme is set, so write BOTH |
 | `/usr/share/sddm/themes/edu-simplicity/theme.conf.user` (root, optional) | Themes | `[General] background=` an image under `/usr/share/backgrounds` only (the `sddm` user must read it). Only themes in `ott_system.BACKGROUND_THEMES` read it (kiro-sddm-simplicity 2026.11.20+ reads `config.background`); no package owns the file |
-| `~/.config/gtk-3.0/settings.ini`, `gtk-4.0/settings.ini`, `~/.gtkrc-2.0` | Look | theme, icons, cursor, size, font (+ prefer-dark in gtk-4.0). **Thunar reads gtk-3.0**: xfsettingsd is NOT running |
-| gsettings `org.gnome.desktop.interface`, xfconf `xsettings` | Look | theme, icons, cursor, size, font, color-scheme |
-| `~/.icons/default/index.theme`, `~/.Xresources` | Look | cursor (`xrdb -merge` + `xsetroot -cursor_name left_ptr`) |
-| `~/.config/ohmychadwm/chadwm/config.def.h` | Look, Bar | theme include; one managed block with font and bar & window options |
-| `config.def.h` `rules[]` | App placement | plain rules only (class, NULL, NULL, `0`/`1 << n`, centred, floating, monitor) |
+| `~/.config/gtk-3.0/settings.ini`, `gtk-4.0/settings.ini`, `~/.gtkrc-2.0` | Themes | theme, icons, cursor, size, font (+ prefer-dark in gtk-4.0). **Thunar reads gtk-3.0**: xfsettingsd is NOT running |
+| gsettings `org.gnome.desktop.interface`, xfconf `xsettings` | Themes | theme, icons, cursor, size, font, color-scheme |
+| `~/.icons/default/index.theme`, `~/.Xresources` | Themes | cursor (`xrdb -merge` + `xsetroot -cursor_name left_ptr`) |
+| `~/.config/ohmychadwm/chadwm/config.def.h` | Themes, Bar | theme include; one managed block with font and bar & window options |
 | `~/.fehbg` | Wallpaper | written by feh itself |
 | `~/.screenlayout/<user>.sh` | Displays | arandr format, written only after **Keep** |
-| `/etc/X11/xorg.conf.d/40-ohmychadwm-input.conf` (root) | Mouse & touchpad | InputClass `MatchIsPointer` then `MatchIsTouchpad` |
-| `/etc/X11/xorg.conf.d/00-keyboard.conf` via `localectl set-x11-keymap` (root) | Keyboard | 1–2 layouts + options; `grp:alt_shift_toggle` only with two layouts, other options kept |
-| `config.def.h` `#define KIRO_AZERTY` | Keyboard | workspace keys; rebuild + `--install`, then `keybindings-<set>.txt` → `keybindings.txt` |
-| `~/.config/ohmychadwm/scripts/run.sh` | Startup apps, App placement | only `run …` / `#run …` lines |
-| `~/.config/ohmychadwm/sxhkd/sxhkdrc` + xdg-mime | Default apps | single-word commands on the terminal/file-manager keys |
-| `~/.config/ohmychadwm-tweak-tool/prefs.json` `placement` | App placement | `goto` rule names; read by `ott-session` |
 
-`current()` (Look) takes an active `GTK_THEME` first for the theme, then GTK 3 (what Thunar shows), then gsettings,
+`current()` (ott_targets) takes an active `GTK_THEME` first for the theme, then GTK 3 (what Thunar shows), then gsettings,
 then the Kiro default from `/etc/skel`. The cursor size is the exception: GTK 3 `0` means "X default", so
 `Xcursor.size` wins.
 
@@ -107,21 +97,21 @@ then the Kiro default from `/etc/skel`. The cursor size is the exception: GTK 3 
   - `ott_config` reads `~/.config/ohmychadwm-appearance/prefs.json` until it has written its own.
   - `usr/bin/oma` stays (see Launchers).
 - **`GTK_THEME` is Kiro's real theme switch.** The ISO ships `GTK_THEME=Arc-Dawn-Dark` in `/etc/environment`, and
-  ATT's themes page toggles that exact line. The "force" checkbox keeps it (rewrites it); unticking comments it out
-  (`#GTK_THEME=…`, kept so it can be re-enabled, and ATT still recognises it). `ott_env.force` keeps the line's
+  ATT's themes page toggles that exact line. Themes rewrites it only while it is active; releasing it comments it out
+  (`#GTK_THEME=…`, kept so it can be re-enabled, and ATT still recognises it; the switch is on Premium's App theme). `ott_env.force` keeps the line's
   quoting style and rejects unsafe names. Never drop the line, and never set the theme only in `settings.ini` while
   the line is active, because nothing would change.
 - `/usr/share/icons/default/index.theme` belongs to `default-cursors` but is a pacman **backup** file: edits survive
   upgrades (as `.pacnew`). Don't "protect" it some other way.
-- **Reset covers its whole page.** Look's **Reset to Kiro default**: GTK pickers from `/etc/skel`, force back on,
-  system cursor checkbox on, the bar theme from the skel `config.def.h`, the bar font removed. Bar & windows' **Use
-  the theme's values** removes every option override. Keep both complete when adding a setting.
+- **Reset covers its whole page.** Bar & windows' **Kiro default**: the bar theme from the skel `config.def.h`, the
+  own bar font off and every option override removed; **Use the theme's values** keeps the theme and removes the font
+  and option overrides. Keep both complete when adding a setting.
 - **xfconf: always use `xfconf-query`, never edit `xsettings.xml`.** xfconfd caches the channel and overwrites hand
   edits.
 - **One managed block after the last theme include** holds the bar font and the bar & window options. Every
   `themes/*.h` defines its own `THEME_*` values (all 45 define the six options), so the `#ifndef` fallbacks in
-  config.def.h never fire. The block `#undef`s first (no redefinition warnings) and is regenerated whole; the Look
-  page keeps the options and the Bar page keeps the font. Bar & windows writes only values that differ from the
+  config.def.h never fire. The block `#undef`s first (no redefinition warnings) and is regenerated whole; Bar &
+  windows writes font and options together, Themes keeps the font. Bar & windows writes only values that differ from the
   active theme, so the theme still decides the rest.
 - **Rebuild must `make clean` first.** The Makefile only copies config.def.h → config.h when config.h is missing.
 - **Restart = `xdotool key super+shift+r`.** dwm's `restart()` exits 0 and the `run.sh` loop relaunches it. Don't
@@ -136,38 +126,19 @@ then the Kiro default from `/etc/skel`. The cursor size is the exception: GTK 3 
 - **Displays**: changes run now, and only **Keep** (15 s countdown, else revert) writes `~/.screenlayout/<user>.sh`,
   the file `run.sh` runs at login, in arandr's format. `--rate` is only written when it isn't the mode's default,
   because arandr itself never writes one.
-  **Canvas (2026-11-30, replaced the "Position N from the left" menus):** `ott_arrange.Arrangement` draws numbered
-  boxes; Apply passes `canvas.positions()` to `plan(positions=…)`. All geometry is toolkit-free in `ott_display`
-  (`aligned/normalize/snap/drop/resize/remove/add`) and tested by `tests/test_display_layout.py` (run it after any
-  change there). Rules, from XFCE's `keep_output_snapped` and Plasma's `maintainSnapping`: no overlap, **one
-  connected block** (Apply refuses otherwise: chadwm can't move the pointer across a gap), top-left at 0,0 (xrandr
-  refuses negative `--pos`), a drop across a row inserts by the box centre and closes the row up, a size change moves
-  the screens right of / below the changed one along (a stack survives a mode change). The box number = Identify's
-  number = the number in front of the row, fixed while the page is open; keep all three in step. Arrow keys move the
-  selected box one place (non-mouse path; the 2026-11-30 nouveau cursor offset made the mouse useless there).
-  Row labels carry the EDID model (`parse_models()` on `xrandr --prop`). Saved layouts carry `# ott-monitor <output> <EDID id>`
-  lines, and every `--first-login` start runs `heal_layout()`: two GPUs get their connector names in driver load order,
-  which changes between boots (riker: BenQ `HDMI-1-3` ↔ `HDMI-1-1`), so a saved screen is found again by its id. The same start runs `screensaver_off()` (`xset s off`):
-  X's blank skips screens on a second GPU, DPMS sleep reaches all (riker 2026-11-28). **Identify**: chadwm opens a new window on
-  the screen under the pointer and ignores `fullscreen_on_monitor`, so each card is opened after
-  `ott_session.select_screen()` moved the pointer there (worker thread, `_busy`), and the pointer goes back after.
-  Any future "show a window on screen N" needs the same.
+  Only mode and refresh rate of the screens that are on (2026-12-18): a size change moves the screens right of /
+  below it along (`ott_display.resize`), positions, primary and off screens stay. The canvas, on/off, primary and
+  Identify are Premium. Saved layouts carry `# ott-monitor <output> <EDID id>` lines, and every `--first-login` start
+  runs `heal_layout()`: two GPUs get their connector names in driver load order, which changes between boots (riker:
+  BenQ `HDMI-1-3` ↔ `HDMI-1-1`), so a saved screen is found again by its id. The same start runs `screensaver_off()`
+  (`xset s off`): X's blank skips screens on a second GPU, DPMS sleep reaches all (riker 2026-11-28).
+  `tests/test_display_layout.py` covers the geometry (run it after any change there).
 - **One-time migrations run at the top of `main()`**, before the `--first-login` early return (run.sh starts the app
   at every login), each guarded by its own prefs.json mark set only after a real check. First one: `dpms_sleep_15`
   (`ott_display.dpms_sleep_to_15()`, power-manager sleep 30 → 15 only where blank 15 / sleep 30 is untouched).
-- **Mouse & touchpad**: `ott_root --input` takes JSON and runs `ott_input.validate()` **as root** before writing,
-  so the helper only writes text it built itself. Keyboards with RGB/media drivers register a pointer; they are
-  skipped by name.
-- **Startup apps** only touch `run`/`#run` lines; the xrandr run line belongs to Displays. Lines it adds carry
-  `# added by ohmychadwm-tweak-tool` and only those can be removed.
-- **Default apps**: sxhkdrc hard-codes alacritty/thunar, so xdg-mime alone changes nothing on Super+Enter. Only
-  single-word commands on those keys are rewritten (`alacritty -e claude` stays); then `pkill -USR1 -x sxhkd`.
-- **Keyboard**: the save (pkexec) runs **before** `setxkbmap`, so a cancelled password prompt changes nothing. On a
-  failed compile or install `config.def.h` gets its old `KIRO_AZERTY` back, so the page never shows keys the installed
-  binary doesn't have. `ott_keyboard` is imported by the root helper: keep it free of `ott_i18n`.
-- **Search** (`ott_search`) walks the visible labels/buttons of each page. The Look page has its own scroller
-  (`own_scroll`), so `_scroller_of()` scrolls the ScrolledWindow around the hit there. Synonym targets must be texts a
-  page really shows, or the synonym finds nothing.
+- **Search** (`ott_search`) walks the visible labels/buttons of each page, the greyed Premium pages too (their titles
+  and points), so "touchpad" still finds Mouse & touchpad. A page with its own scroller (`own_scroll`) gets
+  `_scroller_of()`. Synonym targets must be texts a page really shows, or the synonym finds nothing.
 - **Update & News** never runs root itself: Update now opens `sudo pacman -Syu` in a terminal. It loads in a thread
   and only reloads on Look again (`on_switch` skips it, like Wallpaper). Recovery (keys, boot problems) is ATT's.
 - **Themes** (2026-11-20): written fresh for this free app; **never copy code from the paid KiroTux premium apps'
@@ -209,31 +180,6 @@ then the Kiro default from `/etc/skel`. The cursor size is the exception: GTK 3 
   stylesheet with `@media (prefers-color-scheme: dark)`; prefer-dark from settings.ini leaves the scheme DEFAULT (light).
   Setting it reloads the theme, and GTK 4.24 unregisters an Arc theme's `gtk.gresource` during that reload, so the
   window goes see-through even on a fresh start. `_pin_gresource()` registers it a second time first: never drop it.
-- **App placement** (2026-11-21) edits the `rules[]` table in place, no managed block: the shipped Gimp/Firefox
-  rules are the user's to change too. It replaces or removes only *plain* rules (instance and title `NULL`) for the
-  exact class; rules with an instance, a title or a tag mask other than `0`/`1 << n` are listed, marked as hand
-  written, and never touched. chadwm ORs the tags of every matching rule (`strstr` on the class, case-sensitive),
-  so one plain rule per class is kept. Monitor numbers are dwm's `m->num`: Xinerama order, the primary first, the
-  same order as `xrandr --listmonitors`. **Save rule** and **Remove** each rebuild at once (one pkexec), always from
-  the file on disk, and put the old file back on a failed compile/install. No separate Add + Apply: on riker
-  (2026-11-21) the choices were made and Apply pressed without Add, which said "Nothing changed". Classes go into C source: `CLASS_OK` only.
-  Open windows come from `xprop` (`_NET_CLIENT_LIST`, WM_CLASS); `xorg-xprop` is pulled in by at-spi2-core.
-  C forbids an empty `rules[]`: `remove_rule()` leaves `ott_placement.PLACEHOLDER` when the last rule goes, `rules()`
-  hides it and `set_rule()` drops it. Never write an empty table.
-  "Go to it" lives in prefs.json (`placement.goto`), not in config.def.h, and needs no rebuild:
-  `ott-session` switches with the pointer + Super+Left/Right (see the CHANGELOG 2026.11.21 for why). Never send the
-  number keys when `keys_match()` is False: xdotool adds Shift and chadwm MOVES the window instead.
-  Every screen label names its place (`ott_placement._places()`: left/right…, primary): dwm's screen 1 is the
-  PRIMARY screen, which is often not the left one (riker: right), and people read "screen 1" as left.
-  A menu entry's StartupWMClass is only a hint (Vivaldi: `vivaldi` vs class `Vivaldi-stable`): rules for apps that
-  aren't open are written on class AND instance (`set_rule(both=True)`), shown as one rule. chadwm's motionnotify
-  ignores the first motion of a session, so `ott_session._select_screen()` moves target → other → target.
-  No per-screen "login workspace" setting: tried and removed (2026-11-21) because it contradicted the rules. After
-  login, the "go to it" rules of the apps that start at login decide (`ott_session.login_plan()`).
-  "Also start it at login" writes the same `run …` line as Startup apps (`ott_startup`, tagged `added by`); Remove
-  only drops a line this app added. Erik first read the rule list as apps that start at login: keep the wording
-  explicit about which rules start at login.
-- **Keys** parses sxhkdrc and `keys[]` directly, never `keybindings.txt` (can be stale).
 - ohmychadwm's own terminal scripts `scripts/apply-font-globally.sh` / `generate-chadwm-theme.sh` touch rofi/terminal
   fonts and theme generation. They are a different scope, so don't merge them in here.
 

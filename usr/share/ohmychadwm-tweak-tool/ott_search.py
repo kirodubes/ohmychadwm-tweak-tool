@@ -24,13 +24,17 @@ _FILE_EXTS = (".jpg", ".jpeg", ".png", ".webp")
 def _synonyms():
     # English terms people know from other tools -> the words this app uses (already translated catalog entries)
     return {
-        "gtk": [_("Look")], "theme": [_("Themes"), _("Look"), _("Bar theme")], "icon": [_("Icons")], "cursor": [_("Cursor")],
-        "font": [_("Font")], "dark": [_("Look")], "sddm": [_("Look"), _("Themes")], "login": [_("Look"), _("Themes")],
-        "preset": [_("Themes")], "rice": [_("Themes")],
+        # App theme and the other Premium pages are greyed pages here: their titles still show, so a search finds them
+        "gtk": [_("App theme")], "theme": [_("Themes"), _("App theme"), _("Bar theme")], "icon": [_("App theme")],
+        "cursor": [_("App theme")], "font": [_("Own bar font"), _("App theme")], "dark": [_("App theme")],
+        "sddm": [_("Themes"), _("App theme")], "login": [_("Themes"), _("App theme")],
+        "preset": [_("Themes"), _("Desktop looks")], "rice": [_("Themes"), _("Desktop looks")],
+        "look": [_("Themes"), _("Desktop looks")], "season": [_("Seasons")], "christmas": [_("Seasons")],
         "bar": [_("Bar & windows")], "gaps": [_("Bar & windows")], "border": [_("Bar & windows")],
         "systray": [_("Bar & windows")], "tray": [_("Bar & windows")],
         "variety": [_("Wallpaper")], "background": [_("Wallpaper"), _("Themes")], "feh": [_("Wallpaper")],
-        "monitor": [_("Displays"), _("App placement")], "screen": [_("Displays"), _("App placement")], "resolution": [_("Displays")],
+        "monitor": [_("Displays"), _("More display settings")], "screen": [_("Displays"), _("More display settings")],
+        "resolution": [_("Displays")], "primary": [_("More display settings")],
         "xrandr": [_("Displays")], "arandr": [_("Displays")],
         "touchpad": [_("Mouse & touchpad")], "mouse": [_("Mouse & touchpad")], "libinput": [_("Mouse & touchpad")],
         "layout": [_("Keyboard")], "xkb": [_("Keyboard")], "setxkbmap": [_("Keyboard")],
