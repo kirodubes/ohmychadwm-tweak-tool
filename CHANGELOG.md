@@ -12,8 +12,15 @@
   Update & News and Status.
 - **Bar & windows now holds the bar theme and the bar font** (they were on the Look page), with a **Kiro default**
   button for the bar Kiro ships.
-- **One app with Premium:** when Kiro TWM Tweak Tool Premium is installed, Ctrl+Alt+X, the menu entry and the login
+- **One app with Premium:** when Kiro TWM Tweak Tool Premium is installed, Ctrl+Alt+H, the menu entry and the login
   start open Premium, which has every page in one window. `ohmychadwm-tweak-tool --free` opens this app anyway.
+- **Fix: hand over only to a Premium that knows Ohmychadwm** (riker, 2026-12-18): with Premium 26.12-45 installed,
+  the login start handed over, the old Premium ignored `--first-login` and stayed running without a window. The
+  launcher now hands over only when Premium ships its Ohmychadwm pages (26.12-46 and later).
+- **Tested on riker** (KiroTux Leftwm v26.12.18 install, three screens): Ohmychadwm installed through ATT's Desktop
+  page; with Premium 26.12-47 Ctrl+Alt+H opens Premium, the first login opens it once on Displays (three screens on
+  the canvas), the second login opens nothing; a look downloaded its packages after one real password prompt and
+  rebuilt the bar.
 
 ### Technical Details
 

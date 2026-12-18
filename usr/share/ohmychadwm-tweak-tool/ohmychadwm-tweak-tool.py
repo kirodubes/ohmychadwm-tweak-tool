@@ -16,13 +16,17 @@ if codecs.lookup(sys.getfilesystemencoding()).name != "utf-8":
     os.environ["PYTHONUTF8"] = "1"
     os.execv(sys.executable, [sys.executable, "-X", "utf8", *sys.argv])
 
-# With Kiro TWM Tweak Tool Premium installed, Ctrl+Alt+X, the menu entry and run.sh's --first-login open Premium,
+# With Kiro TWM Tweak Tool Premium installed, Ctrl+Alt+H, the menu entry and run.sh's --first-login open Premium,
 # which holds this app's pages plus the ones that became Premium (Erik, 2026-12-18: "one app"). --free opens this
 # app anyway; it stays in the environment, so a self-restart (theme, language) does not hand over after all.
+# Only a Premium that knows Ohmychadwm (26.12-46 and later ship its Ohmychadwm pages): an older one ignored
+# --first-login and stayed running without a window at every login (riker, 2026-12-18).
+PREMIUM_OHMYCHADWM = "/usr/share/kiro-twm-tweak-tool-premium/oc_gui.py"
 if "--free" in sys.argv:
     sys.argv.remove("--free")
     os.environ["OTT_FREE"] = "1"
-elif os.environ.get("OTT_FREE") != "1" and (premium := shutil.which("kiro-twm-tweak-tool-premium")):
+elif (os.environ.get("OTT_FREE") != "1" and os.path.isfile(PREMIUM_OHMYCHADWM)
+      and (premium := shutil.which("kiro-twm-tweak-tool-premium"))):
     os.execv(premium, [premium, *sys.argv[1:]])
 
 import gi  # noqa: E402

@@ -30,7 +30,10 @@ Tweak Tool), working pages first, then Premium's order. A new Premium page for O
 - **Launchers**: `usr/bin/ohmychadwm-tweak-tool` + relative symlinks `ott` and `oma`. `usr/bin/ott-session` is a shim: run.sh's
   `ott-session --login` line (written by App placement) runs Premium's login helper when Premium is installed, else
   nothing. **`oma` must stay**: existing
-  users keep their own sxhkdrc (skel is copied once), and theirs runs `oma` on Ctrl+Alt+X.
+  users keep their own sxhkdrc (skel is copied once), and theirs runs `oma` on Ctrl+Alt+X. Today's skel binds
+  **Ctrl+Alt+H** to `ohmychadwm-tweak-tool` (the same key as the other Kiro TWMs); say Ctrl+Alt+H in any text.
+- **Handover only to a Premium with Ohmychadwm pages** (`PREMIUM_OHMYCHADWM`, Premium's `oc_gui.py`): Premium
+  26.12-45 and older ignored `--first-login` and stayed running without a window at every login (riker, 2026-12-18).
 - **Runs as the normal user.** All root work goes through ONE helper, `ott_root.py` (`run_root()` calls it via
   `pkexec`): `GTK_THEME` in `/etc/environment`, the system/SDDM cursor, the SDDM wallpaper and installing
   the rebuilt binary. One prompt per Apply/Save. Never add other root escalation.

@@ -6,11 +6,12 @@ gaps, border, position), the wallpaper and the resolution of your displays, plus
 **Kiro TWM Tweak Tool Premium** adds the rest: more than 200 desktop looks and seasonal looks, the theme of your
 apps (GTK theme, icons, cursor, font), arranging several displays, mouse and touchpad, keyboard layouts, startup
 apps, default apps, app placement and a list of every key. This app shows each of those pages with a picture and a
-Ko-fi button. With Premium installed, Ctrl+Alt+X and the menu entry open Premium, which has every page in one
+Ko-fi button. With Premium installed, Ctrl+Alt+H and the menu entry open Premium, which has every page in one
 window; `ohmychadwm-tweak-tool --free` still opens this app.
 
 It replaced **Ohmychadwm Appearance**. When you upgrade, pacman asks to replace `ohmychadwm-appearance` with
-`ohmychadwm-tweak-tool`. Answer **Y**. The `oma` command keeps working, so Ctrl+Alt+X still opens it.
+`ohmychadwm-tweak-tool`. Answer **Y**. Ctrl+Alt+H opens it; the `oma` command keeps working, so Ctrl+Alt+X in
+older configs still opens it too.
 
 ## Pages
 
