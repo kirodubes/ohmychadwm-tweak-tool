@@ -4,6 +4,10 @@
 
 ### What Changed
 
+- **The first-login window opens only in a virtual machine** (Erik, 2026-12-18: on real metal it isn't needed, the
+  screens come up right; in a VM it sets the resolution). `main()` still does the every-login work for `--first-login`
+  (screen saver off, `heal_layout`), then returns on metal before the `first_login_shown` mark; new
+  `ott_display.is_vm()` (`systemd-detect-virt --vm --quiet`). Premium got the same change (`oc_login`).
 - **Eight things moved to Kiro TWM Tweak Tool Premium** (Erik, 2026-12-18): the Look page (app theme, icons,
   cursor, font), App placement, Mouse & touchpad, Keyboard, Startup apps, Default apps, Keys, and on Displays the
   arranging (drag into place, on/off, primary, Identify). They are now greyed pages that show what Premium adds,

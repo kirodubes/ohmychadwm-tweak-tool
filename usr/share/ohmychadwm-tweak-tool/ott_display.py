@@ -60,6 +60,14 @@ def is_virtualbox():
         return False
 
 
+def is_vm():
+    """Return True when running in a virtual machine (any hypervisor)."""
+    try:
+        return subprocess.run(["systemd-detect-virt", "--vm", "--quiet"], check=False).returncode == 0
+    except OSError:
+        return False
+
+
 def layout_path():
     """Return the layout file run.sh runs on login: ~/.screenlayout/<user>.sh."""
     return os.path.join(LAYOUT_DIR, f"{getpass.getuser()}.sh")

@@ -259,6 +259,9 @@ def main():
         if renamed:
             log.log_info("Screen layout follows renamed outputs: "
                          + ", ".join(f"{old} -> {new}" for old, new in renamed.items()))
+        # The window is there to set a VM's resolution; real screens come up right (Erik, 2026-12-18)
+        if not ott_display.is_vm():
+            return
         # run.sh starts this at every login; only the first one opens the window. Checked after the UTF-8 re-exec,
         # so the mark written here can't make the re-exec'd process quit.
         if ott_config.load_prefs().get(_FIRST_LOGIN_MARK):
