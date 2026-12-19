@@ -41,7 +41,7 @@ class Output:
     x: int = 0
     y: int = 0
     rotate: str = "normal"
-    modes: dict = field(default_factory=dict)  # WxH -> [rate, ...] in xrandr's order
+    modes: dict = field(default_factory=dict)  # WxH -> [rate, ...], widest first, then tallest
     preferred: str | None = None
 
 
@@ -73,6 +73,12 @@ def layout_path():
     return os.path.join(LAYOUT_DIR, f"{getpass.getuser()}.sh")
 
 
+def _mode_key(mode):
+    """Width first, then height, both big to small (xrandr lists the current mode first, then by area)."""
+    w, h = mode.split("x")
+    return (-int(w), -int(h))
+
+
 def parse(xrandr_query):
     """Return [Output] from `xrandr --query` text, connected and disconnected."""
     outputs, current = [], None
@@ -97,6 +103,8 @@ def parse(xrandr_query):
                 current.rate = rate
             if "+" in flags and current.preferred is None:
                 current.preferred = mode[1]
+    for out in outputs:
+        out.modes = dict(sorted(out.modes.items(), key=lambda kv: _mode_key(kv[0])))
     return outputs
 
 

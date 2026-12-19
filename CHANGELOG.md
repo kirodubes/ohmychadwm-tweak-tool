@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 2026.12.19
+
+### What Changed
+
+- **Displays: resolutions big to small again** (Erik, 2026-12-19: "first number defines order then the second"; same
+  fix in Kiro TWM Tweak Tool Premium for every TWM). The list showed xrandr's order: the current mode first, then by
+  area.
+
+### Technical Details
+
+- `ott_display.parse()` sorts each output's `modes` dict by the new `_mode_key` (width, then height, both
+  descending). The current mode, rate and preferred mode are read before the sort.
+
+### Files Modified
+
+- `usr/share/ohmychadwm-tweak-tool/ott_display.py`
+
 ## 2026.12.18
 
 ### What Changed
