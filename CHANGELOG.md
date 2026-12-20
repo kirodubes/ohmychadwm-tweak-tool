@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026.12.20
+
+### What Changed
+- **Status names the virtual machine.** The Status page said "Virtual machine: no" on KVM/QEMU, because it only
+  knew VirtualBox. It now names the hypervisor (KVM, QEMU, VirtualBox, VMware, Hyper-V) and says "no" only on real
+  hardware. Same change in KiroTux Ohmychadwm Premium's copy of this page.
+
+### Technical Details
+- `ott_display.vm_name()` maps `systemd-detect-virt --vm` (oracle → VirtualBox, kvm → KVM, …; "none" → "");
+  `ott_gui` shows it or "no". No new strings.
+
+### Files Modified
+- `usr/share/ohmychadwm-tweak-tool/ott_display.py`
+- `usr/share/ohmychadwm-tweak-tool/ott_gui.py`
+
 ## 2026.12.19
 
 ### What Changed

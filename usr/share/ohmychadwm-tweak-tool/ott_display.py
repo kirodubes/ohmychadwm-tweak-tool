@@ -68,6 +68,17 @@ def is_vm():
         return False
 
 
+def vm_name():
+    """Return the hypervisor's name (VirtualBox, KVM, ...), or "" on real hardware."""
+    try:
+        out = subprocess.run(["systemd-detect-virt", "--vm"], capture_output=True, text=True).stdout.strip()
+    except OSError:
+        return ""
+    if out in ("", "none"):
+        return ""
+    return {"oracle": "VirtualBox", "kvm": "KVM", "qemu": "QEMU", "vmware": "VMware", "microsoft": "Hyper-V"}.get(out, out)
+
+
 def layout_path():
     """Return the layout file run.sh runs on login: ~/.screenlayout/<user>.sh."""
     return os.path.join(LAYOUT_DIR, f"{getpass.getuser()}.sh")

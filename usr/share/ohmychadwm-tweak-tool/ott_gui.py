@@ -334,7 +334,7 @@ class StatusPage:
             (_("Your own bar build"), ott_root.INSTALL_PATH if installed
              else _("none yet — the packaged Ohmychadwm runs"), True),
             (_("Display layout"), ott_display.layout_path(), True),
-            (_("Virtual machine"), "VirtualBox" if ott_display.is_virtualbox() else _("no"), True),
+            (_("Virtual machine"), ott_display.vm_name() or _("no"), True),
         ]))
         self.widget.append(section(_("Tools")))
         self.widget.append(_status_grid([
