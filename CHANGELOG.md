@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 2026.12.31
+
+### What Changed
+- **Flameshot keeps its tray icon.** After a change of icon theme the flameshot icon could disappear from the bar (an empty gap), when the
+  new icon theme, such as Numix, has no `flameshot-tray` icon. Flameshot is now restarted when the icon theme changes,
+  if it is running, and then falls back to its own icon.
+
+### Technical Details
+- A running Qt app keeps the icon name and loses its fallback on a live theme switch; a fresh start
+  picks the fallback again. `apply()` compares the old qt6ct icon theme with the new one and calls
+  `_restart_flameshot()` (`setsid -f`, so it outlives the app). Tested on riker with Surfn-Kiro and Numix.
+
+### Files Modified
+- `usr/share/ohmychadwm-tweak-tool/ott_targets.py`
+
 ## 2026.12.20
 
 ### What Changed

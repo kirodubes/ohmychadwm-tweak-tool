@@ -10,6 +10,7 @@ import os
 import re
 import shutil
 import subprocess
+import time
 from dataclasses import dataclass
 
 import ott_env
@@ -464,8 +465,24 @@ _WRITERS = [
 ]
 
 
+def _restart_flameshot():
+    # a running flameshot keeps the icon name of the old theme: its tray icon goes blank when the new theme lacks it
+    mine = ["-u", str(os.getuid()), "-x", "flameshot"]
+    if _run(["pgrep", *mine])[0] != 0:
+        return
+    _run(["pkill", *mine])
+    for _attempt in range(30):
+        if _run(["pgrep", *mine])[0] != 0:
+            # -f: no child of this app, so it outlives the window and leaves no zombie for the pgrep above
+            subprocess.run(["setsid", "-f", "flameshot"], cwd=os.path.expanduser("~"), stdin=subprocess.DEVNULL,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False)
+            return
+        time.sleep(0.1)
+
+
 def apply(sel):
     """Write sel to every target; return [(label, ok, message)]."""
+    old_icons = (_read_qtct(QT6CT) or {}).get("icons")
     results = []
     for label, writer in _WRITERS:
         try:
@@ -473,4 +490,6 @@ def apply(sel):
             results.append((label, True, note or "written"))
         except (OSError, RuntimeError) as e:
             results.append((label, False, str(e)))
+    if old_icons and old_icons != sel.icons:
+        _restart_flameshot()
     return results
